@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "3669f8b974575b293317b435884b95c540be7631",
-    "ref_type": "tag",
-    "ref_name": "v0.1.7",
-    "run_id": 46175250707,
+    "sha": "5ba95020d29f2325723036e8094b62e3ed2cd671",
+    "ref_type": "branch",
+    "ref_name": "ao/fix-attachment-ingestion/fix/thread-attachment-paths",
+    "run_id": 46235438341,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
