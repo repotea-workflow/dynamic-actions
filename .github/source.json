@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "5ba95020d29f2325723036e8094b62e3ed2cd671",
+    "sha": "f17dcd6be82b6a105c23ed33b2463d0a5bf15650",
     "ref_type": "branch",
-    "ref_name": "ao/fix-attachment-ingestion/fix/thread-attachment-paths",
-    "run_id": 46235438341,
+    "ref_name": "main",
+    "run_id": 46236173615,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
