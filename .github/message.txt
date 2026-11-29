@@ -1,1 +1,1 @@
-feat(gateway): add shared canonical agent foundation
+fix(gateway): align canonical product wire contracts
