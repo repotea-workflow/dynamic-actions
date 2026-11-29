@@ -1,1 +1,1 @@
-fix(attachments): accept comments after PDF EOF (#11)
+feat(gateway): add shared canonical agent foundation
