@@ -1,1 +1,3 @@
-fix(gateway): align canonical product wire contracts
+feat(gateway): add shared canonical agent foundation
+
+Add canonical Snowflake identities and v2 compatibility, trusted runtime context and pinned platform skills, and turn-scoped artifact, image, and navigation tools. Preserve the legacy UUID workflow during rollout.

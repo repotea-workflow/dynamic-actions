@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "2ee3adbadf4c927607da993933a85532b2d3e4ac",
+    "sha": "82b8bd89e3ef9c0c7b237c2a979cfebfdb24a3c3",
     "ref_type": "branch",
-    "ref_name": "feat/shared-agent-foundation",
-    "run_id": 46295936700,
+    "ref_name": "main",
+    "run_id": 46296730288,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
