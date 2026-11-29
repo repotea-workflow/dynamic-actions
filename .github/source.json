@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "f17dcd6be82b6a105c23ed33b2463d0a5bf15650",
-    "ref_type": "tag",
-    "ref_name": "v0.1.8",
-    "run_id": 46236233552,
+    "sha": "5005edf04f39705d1a23cdd9a9b406761cd17a49",
+    "ref_type": "branch",
+    "ref_name": "fix/pdf-trailer",
+    "run_id": 46243214980,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null

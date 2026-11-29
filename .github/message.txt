@@ -1,1 +1,1 @@
-fix(attachments): stage cited uploads and retain vision support (#10)
+fix(attachments): accept comments after PDF EOF
