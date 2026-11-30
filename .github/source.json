@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "b629669e5a29005167ea2de3ec0628860a386a8f",
-    "ref_type": "tag",
-    "ref_name": "v0.2.2",
-    "run_id": 46369597810,
+    "sha": "4adb56564476964dc4661702c3f89d7cbedff25f",
+    "ref_type": "branch",
+    "ref_name": "feat/mid-turn-steer",
+    "run_id": 46420020934,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
