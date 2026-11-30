@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f4728e9049d352a8dc36f880fb692c96c3c7fc82"
+  sha: "e42149f9f54926aa76bad9fc46bff9404c69ed40"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46460231696
+  run_id: 46460269026
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ztoms-worker): archive products deleted by cleanup tasks (#365)"
+  message: "ops(omsk): add manual legacy backup migration and cleanup (#366)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T16:18:01Z"
+  created_at: "2026-11-30T16:18:10Z"
