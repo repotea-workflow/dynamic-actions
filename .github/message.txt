@@ -1,1 +1,1 @@
-fix(artifacts): repair workspace SVG uploads
+fix(workspace): stream snapshots up to 32 GiB (#13)

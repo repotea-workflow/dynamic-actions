@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "0e49866259ee97cf16807e8657817bcf863fd4f3",
+    "sha": "b06aa85b5d3eb9e5160fb51000a5a47c798d549d",
     "ref_type": "branch",
-    "ref_name": "fix/flying-turtle-upload",
-    "run_id": 46340491500,
+    "ref_name": "main",
+    "run_id": 46340772906,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
