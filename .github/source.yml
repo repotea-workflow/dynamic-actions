@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "84c5bd048c70fc25b930b9d47722717fd1a55b8e"
+  sha: "c418cfac8736baa477a69d53cc6a2f20d8887ec3"
   ref_type: "branch"
   ref_name: "feat/omsk-product-trash-api"
-  run_id: 46427316590
+  run_id: 46428820262
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): archive and restore deleted products"
+  message: "fix(omsk): restore products with nullable descriptions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T13:20:19Z"
+  created_at: "2026-11-30T13:29:07Z"
