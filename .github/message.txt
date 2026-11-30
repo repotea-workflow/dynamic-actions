@@ -1,1 +1,1 @@
-feat(gateway): add canonical mid-turn steering
+feat(gateway): add canonical mid-turn steering (#16)

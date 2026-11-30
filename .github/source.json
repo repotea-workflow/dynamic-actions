@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "4adb56564476964dc4661702c3f89d7cbedff25f",
+    "sha": "7ca60f3004ede9d913b0ae27bca22aa189a73a6a",
     "ref_type": "branch",
-    "ref_name": "feat/mid-turn-steer",
-    "run_id": 46420020934,
+    "ref_name": "main",
+    "run_id": 46425372499,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
