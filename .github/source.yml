@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "8826713f97e1b92919af0c58d62c31f157550135"
-  ref_type: "tag"
-  ref_name: "v0.0.144"
-  run_id: 45672077834
+  sha: "84c5bd048c70fc25b930b9d47722717fd1a55b8e"
+  ref_type: "branch"
+  ref_name: "feat/omsk-product-trash-api"
+  run_id: 46427316590
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Bound ZTO-INTL order reads and clarify invalid order JSON (#358)\n\n* fix(omsj): return third-party order failures\n\n* fix(omsj): bound carrier reads and validate third-party order JSON\n\n* fix(omsj): reject trailing third-party order JSON"
+  message: "feat(omsk): archive and restore deleted products"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-25T18:08:56Z"
+  created_at: "2026-11-30T13:20:19Z"
