@@ -1,3 +1,1 @@
-feat(gateway): add shared canonical agent foundation
-
-Add canonical Snowflake identities and v2 compatibility, trusted runtime context and pinned platform skills, and turn-scoped artifact, image, and navigation tools. Preserve the legacy UUID workflow during rollout.
+fix(workspace): stream snapshots up to 32 GiB
