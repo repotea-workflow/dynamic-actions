@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "95f12da4a17862dde3535d2c02f931cac672e2ab"
+  sha: "f4728e9049d352a8dc36f880fb692c96c3c7fc82"
   ref_type: "branch"
-  ref_name: "feat/omsk-cusco-product-trash-ui"
-  run_id: 46433238492
+  ref_name: "main"
+  run_id: 46460231696
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-cusco): add product recycle bin and delete reasons"
+  message: "feat(ztoms-worker): archive products deleted by cleanup tasks (#365)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-30T13:55:04Z"
+  created_at: "2026-11-30T16:18:01Z"
