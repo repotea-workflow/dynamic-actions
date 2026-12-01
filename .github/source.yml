@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "11c213cf52816d386368cbd6b56568670a09e07a"
+  sha: "e3683f1fec0128dfc50ff91485c7dc01f8c38e9d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46728493534
+  ref_name: "feat/1146-unified-region-resolution"
+  run_id: 46730064175
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk,robin): resolve account regions with GeoIP (#1163)\n\n* feat(hawk,robin): resolve account regions with GeoIP\n\n* fix(hawk): address GeoIP caching and transaction review\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(region): skip persisting fallback shells on disk and force profile refresh on mismatch reconciliation"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T19:38:12Z"
+  created_at: "2026-12-01T19:46:25Z"
