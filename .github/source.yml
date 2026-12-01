@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "e3683f1fec0128dfc50ff91485c7dc01f8c38e9d"
+  sha: "a679b8c030507b6942fd6e9314811d8adeba6c6c"
   ref_type: "branch"
   ref_name: "feat/1146-unified-region-resolution"
-  run_id: 46730064175
+  run_id: 46733397387
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(region): skip persisting fallback shells on disk and force profile refresh on mismatch reconciliation"
+  message: "fix(region): probe unhinted runtime config with geoip source guard and defer reconciliation while profile load is active"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T19:46:25Z"
+  created_at: "2026-12-01T20:03:59Z"
