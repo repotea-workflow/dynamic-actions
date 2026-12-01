@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "860690786880d7ab657052cd4943d2122c7b1824"
+  sha: "0926bd98eed997dbbe095b51827ba74d677dc52f"
   ref_type: "branch"
-  ref_name: "feat/1148-hawk-platform-regions-shell"
-  run_id: 46689249177
+  ref_name: "main"
+  run_id: 46690260285
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): tighten regional delivery and migration privileges"
+  message: "feat(hawk): add platform regions and regional shell delivery (#1158)\n\n* feat(hawk): add platform regions and regional shell delivery\n\n* fix(robin): redact geographic management route parameters\n\n* fix(hawk): tighten regional delivery and migration privileges\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T16:17:10Z"
+  created_at: "2026-12-01T16:22:16Z"
