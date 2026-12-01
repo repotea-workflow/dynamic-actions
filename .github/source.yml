@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5929bf8cc1de770c55e4b3551d2a588bc4f24b5c"
+  sha: "2041fd5bce352b8d371b81720446a44ac05d9b13"
   ref_type: "branch"
-  ref_name: "feat/1146-unified-region-resolution"
-  run_id: 46658966718
+  ref_name: "fix/1156-manifest-304-public-covers"
+  run_id: 46669019916
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): unify Region resolution decoupled from Language"
+  message: "fix(swan): accept manifest 304 and load signed-out covers"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T13:41:29Z"
+  created_at: "2026-12-01T14:35:27Z"
