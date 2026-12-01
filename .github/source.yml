@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "07750ba3914dcc421bf012aff7ab5bb866b90a14"
+  sha: "702ebf149413001835d2612ea6b7bfe5781506b1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46724069909
+  ref_name: "fix/472-cold-start-black-gap"
+  run_id: 46726249253
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): allow learning print A4 fallback and overlay print settings panel (#475)"
+  message: "fix(mobile): eliminate cold-start black screen gap and initial locale flash"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:15:05Z"
+  created_at: "2026-12-01T19:26:33Z"
