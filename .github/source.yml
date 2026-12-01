@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a679b8c030507b6942fd6e9314811d8adeba6c6c"
+  sha: "c2e5a225b4831d7c0ffeaffd9eaf250f6a83a95d"
   ref_type: "branch"
   ref_name: "feat/1146-unified-region-resolution"
-  run_id: 46733397387
+  run_id: 46736105741
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(region): probe unhinted runtime config with geoip source guard and defer reconciliation while profile load is active"
+  message: "fix(region): resolve app slug before runtime config GeoIP probe and require source guard on liveness"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T20:03:59Z"
+  created_at: "2026-12-01T20:18:12Z"
