@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ec8ffd299b61ad8659a20315c5ee844567146b6d"
+  sha: "b971a8c24c8c7e8a2712d28d3190b8f405b6f02b"
   ref_type: "branch"
-  ref_name: "fix/1166-composer-template-l10n-scope"
-  run_id: 46759377032
+  ref_name: "main"
+  run_id: 46760933216
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(composer): preserve host localization for native templates"
+  message: "fix(composer): preserve host localization for native templates (#1167)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T22:24:48Z"
+  created_at: "2026-12-01T22:33:27Z"
