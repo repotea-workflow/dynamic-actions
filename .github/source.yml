@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ff811a5c9dc799e8f356dd2ab0ccf22c851b1519"
+  sha: "e7074d80d884137522f292ea79ffeeacbe967776"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46590612874
+  ref_name: "ao/1149-dev-assembly/runtime-manifest-dev-assembly"
+  run_id: 46623523962
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): preserve feedback drafts across photo picker resume (#1144)\n\n* fix(swan): preserve feedback drafts across photo picker resume\n\n* fix(swan): keep the router mounted while localization loads\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(hawk): derive development assembly from build configuration"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T06:28:01Z"
+  created_at: "2026-12-01T10:08:29Z"
