@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0744a23f117f8ea931cf181fc2a19396903230df"
+  sha: "11c213cf52816d386368cbd6b56568670a09e07a"
   ref_type: "branch"
-  ref_name: "feat/1162-geoip-sidecar-users-region"
-  run_id: 46727935297
+  ref_name: "main"
+  run_id: 46728493534
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): address GeoIP caching and transaction review"
+  message: "feat(hawk,robin): resolve account regions with GeoIP (#1163)\n\n* feat(hawk,robin): resolve account regions with GeoIP\n\n* fix(hawk): address GeoIP caching and transaction review\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T19:35:42Z"
+  created_at: "2026-12-01T19:38:12Z"
