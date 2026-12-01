@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d9cc98769635d04254d662a4090a195f8a6210c4"
+  sha: "5929bf8cc1de770c55e4b3551d2a588bc4f24b5c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46653577662
+  ref_name: "feat/1146-unified-region-resolution"
+  run_id: 46658966718
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(clarity): require legal consent before authentication (#1154)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(swan): unify Region resolution decoupled from Language"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T13:10:51Z"
+  created_at: "2026-12-01T13:41:29Z"
