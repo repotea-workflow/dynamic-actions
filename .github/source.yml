@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "052e6976885bfe26db46307e2f156ba4bcdf7560"
+  sha: "5190702799263944126cbc1f1abf59db2724b5f2"
   ref_type: "branch"
   ref_name: "feat/1146-unified-region-resolution"
-  run_id: 46714283320
+  run_id: 46717285710
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(region): partition shell snapshots by region, probe unhinted home GeoIP, and retry failed profile preload"
+  message: "fix(region): reload account profile on region refresh and isolate logout GeoIP refresh"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T18:24:21Z"
+  created_at: "2026-12-01T18:39:38Z"
