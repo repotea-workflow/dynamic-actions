@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "2decd84b3c52b84f23e16f27402db503117c3f15"
+  sha: "30f5a982830d95c41e090a9232e556ca7d9bcb64"
   ref_type: "branch"
   ref_name: "feat/1148-robin-platform-regions-shell"
-  run_id: 46697496627
+  run_id: 46698208647
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(robin): add geographic distribution and shell targeting"
+  message: "test(robin): expect current shell save status"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T16:58:09Z"
+  created_at: "2026-12-01T17:01:53Z"
