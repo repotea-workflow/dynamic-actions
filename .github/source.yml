@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "78ab429c89c895e6e571444ea76fbf23f7747fe4"
+  sha: "65b6b72e61e579c43bc3a53f8c0a983160d2ffeb"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46726498752
+  ref_name: "fix/473-editor-save-and-zoom-l10n"
+  run_id: 46727594760
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): eliminate cold-start black screen gap and initial locale flash (#476)"
+  message: "fix(mobile): persist Graphic Editor Back-save to personal templates and localize zoom tooltips"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:27:38Z"
+  created_at: "2026-12-01T19:33:21Z"
