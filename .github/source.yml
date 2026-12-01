@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "68fa1c8d7069f7ac422b5d58033795b4eba104e9"
+  sha: "ddda0ac2a00b847ce3539e5d6e93128762cd4f69"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46586503072
+  ref_name: "fix/1143-feedback-picker-state"
+  run_id: 46589199577
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Fix Swan Home cold-start hydration and enable the debug banner (#1142)\n\n* fix(swan): hydrate Home before the first frame\n\n* fix(swan): guard Home refresh state across retries\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): preserve feedback drafts across photo picker resume"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T05:55:35Z"
+  created_at: "2026-12-01T06:17:02Z"
