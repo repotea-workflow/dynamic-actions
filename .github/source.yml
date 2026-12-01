@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "04710410f4bd300986076acaec231fb2fa13e583"
+  sha: "838a8b4d3bd119d49c32a54dff2a1e3d87f50ea6"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46124636251
+  ref_name: "fix/bluetooth-location-prompt-and-home-pill"
+  run_id: 46685635561
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): fix Tier 5 post-merge scrollable containers and compact-viewport overflows (#465)\n\n* fix(mobile): fix nested ListView failure, offline plaza overflow, and entry card header overflow\n\n* fix(mobile): make centered loading, error, and empty views scrollable on compact viewports"
+  message: "fix(mobile): prompt for Android location service on scan and fix home device pill"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-11-28T08:11:40Z"
+  created_at: "2026-12-01T15:59:19Z"
