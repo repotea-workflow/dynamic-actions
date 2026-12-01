@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f85ad9fd2a87b1223cfa1dad15eecffb4614460d"
+  sha: "3e5896d29454b3e745db8d482ce96850f9e560d5"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46630723108
+  ref_name: "refactor/1147-remove-guest-account"
+  run_id: 46638675774
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): sync Follow System language before first frame (#1151)\n\n* fix(swan): sync Follow System language before first frame\n\n* fix(swan): address startup localization audit findings\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): preserve upgrade storage compatibility and cross-account isolation"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T10:51:38Z"
+  created_at: "2026-12-01T11:40:39Z"
