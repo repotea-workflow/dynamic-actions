@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "9d1834d7e51e7950b5310108b0e354d0d957f235"
+  sha: "6f904055326cabbe868e372d2d2e4f423c81ebb8"
   ref_type: "branch"
-  ref_name: "fix/469-records-clear-scope"
-  run_id: 46710428594
+  ref_name: "main"
+  run_id: 46711111722
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): scope Print Records Clear action to active tab"
+  message: "fix(mobile): scope Print Records Clear action to active tab (#470)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T18:04:28Z"
+  created_at: "2026-12-01T18:07:59Z"
