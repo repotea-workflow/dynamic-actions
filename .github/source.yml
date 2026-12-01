@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f65e45b148007ca370511efe132c68387d66ddba"
+  sha: "77544f00c4a6b8cc8b5eeca1cbde1aef7eb6bb11"
   ref_type: "branch"
-  ref_name: "feat/1148-swan-regional-app-shell"
-  run_id: 46741390267
+  ref_name: "main"
+  run_id: 46743798749
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): reconcile region-filtered app shell"
+  message: "feat(swan): reconcile region-filtered app shell (#1164)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T20:46:27Z"
+  created_at: "2026-12-01T20:59:22Z"
