@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "9206c6550c92c0fc08b149c2f3196f1043467781"
+  sha: "69073bab21f176e6f3c85b9436341c20b89d51ea"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46628204981
+  ref_name: "refactor/1147-remove-guest-account"
+  run_id: 46629712771
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): derive development assembly from build configuration (#1150)\n\n* fix(hawk): derive development assembly from build configuration\n\n* fix(hawk): handle missing and historical development catalogs\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "refactor(aviary): remove guest account, guest-merge flows, and guest copy"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T10:36:24Z"
+  created_at: "2026-12-01T10:45:33Z"
