@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d4472f75f2041ddc95e86ed657e7ff93fc59b860"
+  sha: "6e789f3f66b36f6ee0ae9777d88e9a7543d7cd7f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46541510688
+  ref_name: "fix/1141-home-coldstart-debug-banner"
+  run_id: 46583265294
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): render Hawk help locale fallbacks (#1140)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): hydrate Home before the first frame"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T00:00:43Z"
+  created_at: "2026-12-01T05:29:12Z"
