@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "0370b9ffaa06782d4ac5d55e829752ae3d90e8d8"
+  sha: "2c91b414c76d3953113cf397427992f6549c5c00"
   ref_type: "branch"
-  ref_name: "fix/474-auth-l10n-and-scan-camera"
-  run_id: 46729453498
+  ref_name: "main"
+  run_id: 46729713599
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): fix auth/onboarding locale, scan camera first-grant init, and sessions/password handling"
+  message: "fix(mobile): fix auth/onboarding l10n, HTTP keep-alive abort, and scan camera first-grant init (#478)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:43:20Z"
+  created_at: "2026-12-01T19:44:34Z"
