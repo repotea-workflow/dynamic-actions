@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "65b6b72e61e579c43bc3a53f8c0a983160d2ffeb"
+  sha: "33eabe5b3679475c681d2c78c539d96e2791d596"
   ref_type: "branch"
-  ref_name: "fix/473-editor-save-and-zoom-l10n"
-  run_id: 46727594760
+  ref_name: "main"
+  run_id: 46727842326
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): persist Graphic Editor Back-save to personal templates and localize zoom tooltips"
+  message: "fix(mobile): persist Graphic Editor save on back confirmation and localize zoom tooltips (#477)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:33:21Z"
+  created_at: "2026-12-01T19:34:43Z"
