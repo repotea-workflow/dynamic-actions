@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "48b148e62821afd9bcc68c1c4ea2cee932292652"
+  sha: "9d1834d7e51e7950b5310108b0e354d0d957f235"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46686503523
+  ref_name: "fix/469-records-clear-scope"
+  run_id: 46710428594
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): prompt for Android location service on scan and fix home device pill (#467)"
+  message: "fix(mobile): scope Print Records Clear action to active tab"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T16:03:39Z"
+  created_at: "2026-12-01T18:04:28Z"
