@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ddda0ac2a00b847ce3539e5d6e93128762cd4f69"
+  sha: "1c4d76b37c2b6726c7fb31040cc0427cbf66944d"
   ref_type: "branch"
   ref_name: "fix/1143-feedback-picker-state"
-  run_id: 46589199577
+  run_id: 46590126658
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): preserve feedback drafts across photo picker resume"
+  message: "fix(swan): keep the router mounted while localization loads"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T06:17:02Z"
+  created_at: "2026-12-01T06:24:18Z"
