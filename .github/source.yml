@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "702ebf149413001835d2612ea6b7bfe5781506b1"
+  sha: "78ab429c89c895e6e571444ea76fbf23f7747fe4"
   ref_type: "branch"
-  ref_name: "fix/472-cold-start-black-gap"
-  run_id: 46726249253
+  ref_name: "main"
+  run_id: 46726498752
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): eliminate cold-start black screen gap and initial locale flash"
+  message: "fix(mobile): eliminate cold-start black screen gap and initial locale flash (#476)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T19:26:33Z"
+  created_at: "2026-12-01T19:27:38Z"
