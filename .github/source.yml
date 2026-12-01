@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ff4beaee3e84a5f3f685c1ec327f4a311bf64ab6"
+  sha: "ec8ffd299b61ad8659a20315c5ee844567146b6d"
   ref_type: "branch"
-  ref_name: "feat/1159-silent-local-adoption"
-  run_id: 46759219943
+  ref_name: "fix/1166-composer-template-l10n-scope"
+  run_id: 46759377032
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): resolve silent local adoption audit P1/P2 findings"
+  message: "fix(composer): preserve host localization for native templates"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T22:23:53Z"
+  created_at: "2026-12-01T22:24:48Z"
