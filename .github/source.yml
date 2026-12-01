@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "679862a27e637cd9bc7fce1a566bd0286796bad4"
+  sha: "d9cc98769635d04254d662a4090a195f8a6210c4"
   ref_type: "branch"
-  ref_name: "fix/1153-clarity-legal-consent"
-  run_id: 46650328857
+  ref_name: "main"
+  run_id: 46653577662
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(clarity): require legal consent before authentication"
+  message: "fix(clarity): require legal consent before authentication (#1154)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T12:51:52Z"
+  created_at: "2026-12-01T13:10:51Z"
