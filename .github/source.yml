@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "dd64883bbb3665adfa05c2975baebd9a40f57c23"
+  sha: "68fa1c8d7069f7ac422b5d58033795b4eba104e9"
   ref_type: "branch"
-  ref_name: "fix/1141-home-coldstart-debug-banner"
-  run_id: 46586145206
+  ref_name: "main"
+  run_id: 46586503072
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): guard Home refresh state across retries"
+  message: "Fix Swan Home cold-start hydration and enable the debug banner (#1142)\n\n* fix(swan): hydrate Home before the first frame\n\n* fix(swan): guard Home refresh state across retries\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T05:52:36Z"
+  created_at: "2026-12-01T05:55:35Z"
