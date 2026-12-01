@@ -41,44 +41,45 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Checkout source repository
+        id: checkout
         uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
         with:
           repository: boxliy/aviary
           token: "${{ secrets.GH_TOKEN_0X128BIT }}"
+          source_context: "true"
+          image_name: aviary-hawk
+          acr_namespace: xoohub
 
       - name: Docker login (GHCR)
         uses: docker/login-action@v3
         with:
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          username: '0x128bit'
+          password: ${{ secrets.GH_TOKEN_0X128BIT }}
           registry: ${{ env.DOCKER_REGISTRY }}
 
-      - name: Docker login (Aliyun Hong Kong)
+      - name: Docker login (Aliyun)
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
           password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
           registry: ${{ env.DOCKER_REGISTRY_ALI }}
 
-      - uses: benjlevesque/short-sha@v3.0
-
-      - name: Set image tags
-        id: tags
-        run: |
-          echo "ghcr_sha=${{ env.DOCKER_REGISTRY }}/${{ github.repository }}/aviary-hawk:sha-${{ env.SHA }}" >> "$GITHUB_OUTPUT"
-          echo "ali_sha=${{ env.DOCKER_REGISTRY_ALI }}/${{ env.DOCKER_NAMESPACE_ALI }}/aviary-hawk:sha-${{ env.SHA }}" >> "$GITHUB_OUTPUT"
-
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
       - name: Build and push docker image
         uses: docker/build-push-action@v6
+        id: image
         with:
           push: true
+          provenance: mode=min
+          sbom: false
           context: .
           file: raptors/hawk/Dockerfile
           platforms: linux/amd64
-          tags: ${{ steps.tags.outputs.ghcr_sha }}
+          tags: ${{ steps.checkout.outputs.ghcr_tags }}
+          labels: ${{ steps.checkout.outputs.oci_labels }}
+          annotations: index:org.opencontainers.image.source=${{ steps.checkout.outputs.oci_source }}
 
       - name: Push to Aliyun ACR (with retry)
         uses: nick-fields/retry@v3
@@ -87,9 +88,14 @@ jobs:
           max_attempts: 5
           retry_wait_seconds: 30
           command: |
-            docker pull ${{ steps.tags.outputs.ghcr_sha }}
-            docker tag ${{ steps.tags.outputs.ghcr_sha }} ${{ steps.tags.outputs.ali_sha }}
-            docker push ${{ steps.tags.outputs.ali_sha }}
+            source_image="${{ steps.checkout.outputs.ghcr_image }}@${{ steps.image.outputs.digest }}"
+            docker pull "$source_image"
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_image }}:sha-${{ env.SHORT_SHA }}-${{ github.run_number }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_sha }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_staging }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_image }}:sha-${{ env.SHORT_SHA }}-${{ github.run_number }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_sha }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_staging }}
 
   build-robin:
     name: Build admin image
@@ -101,44 +107,47 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Checkout source repository
+        id: checkout
         uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
         with:
           repository: boxliy/aviary
           token: "${{ secrets.GH_TOKEN_0X128BIT }}"
+          source_context: "true"
+          image_name: aviary-robin
+          acr_namespace: xoohub
 
       - name: Docker login (GHCR)
         uses: docker/login-action@v3
         with:
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          username: '0x128bit'
+          password: ${{ secrets.GH_TOKEN_0X128BIT }}
           registry: ${{ env.DOCKER_REGISTRY }}
 
-      - name: Docker login (Aliyun Hong Kong)
+      - name: Docker login (Aliyun)
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
           password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
           registry: ${{ env.DOCKER_REGISTRY_ALI }}
 
-      - uses: benjlevesque/short-sha@v3.0
-
-      - name: Set image tags
-        id: tags
-        run: |
-          echo "ghcr_sha=${{ env.DOCKER_REGISTRY }}/${{ github.repository }}/aviary-robin:sha-${{ env.SHA }}" >> "$GITHUB_OUTPUT"
-          echo "ali_sha=${{ env.DOCKER_REGISTRY_ALI }}/${{ env.DOCKER_NAMESPACE_ALI }}/aviary-robin:sha-${{ env.SHA }}" >> "$GITHUB_OUTPUT"
-
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
       - name: Build and push docker image
         uses: docker/build-push-action@v6
+        id: image
         with:
           push: true
+          provenance: mode=min
+          sbom: false
           context: .
           file: songbirds/apps/robin/Dockerfile
+          secrets: |
+            plate_git_token=${{ secrets.GH_TOKEN_0X128BIT }}
           platforms: linux/amd64
-          tags: ${{ steps.tags.outputs.ghcr_sha }}
+          tags: ${{ steps.checkout.outputs.ghcr_tags }}
+          labels: ${{ steps.checkout.outputs.oci_labels }}
+          annotations: index:org.opencontainers.image.source=${{ steps.checkout.outputs.oci_source }}
 
       - name: Push to Aliyun ACR (with retry)
         uses: nick-fields/retry@v3
@@ -147,36 +156,11 @@ jobs:
           max_attempts: 5
           retry_wait_seconds: 30
           command: |
-            docker pull ${{ steps.tags.outputs.ghcr_sha }}
-            docker tag ${{ steps.tags.outputs.ghcr_sha }} ${{ steps.tags.outputs.ali_sha }}
-            docker push ${{ steps.tags.outputs.ali_sha }}
-
-  deploy:
-    name: Deploy staging
-    runs-on: ubuntu-latest
-    needs:
-      - build-hawk
-      - build-robin
-    steps:
-      - uses: actions/checkout@v6
-
-      - uses: benjlevesque/short-sha@v3.0
-
-      - name: Deploy
-        uses: repotea-workspace/kangumi/github-actions/gitops-deploy@main
-        with:
-          repository: repotea-workflow/gitops-fes
-          deploy_key: "${{ secrets.DEPLOY_KEY_GITOPS_FES }}"
-          argocd_server: ${{ secrets.ARGOCD_FES_SERVER }}
-          argocd_api_token: ${{ secrets.ARGOCD_FES_API_TOKEN }}
-          app_name: work-staging-aviary-qshz
-          wait_health: true
-          changes: |
-            {
-              "argocd/work/aviary-qshz/overlays/staging/aviary/values.yaml": {
-                "images.hawk.repository": "${{ env.DOCKER_REGISTRY_ALI }}/${{ env.DOCKER_NAMESPACE_ALI }}/aviary-hawk",
-                "images.hawk.tag": "sha-${{ env.SHA }}",
-                "images.robin.repository": "${{ env.DOCKER_REGISTRY_ALI }}/${{ env.DOCKER_NAMESPACE_ALI }}/aviary-robin",
-                "images.robin.tag": "sha-${{ env.SHA }}"
-              }
-            }
+            source_image="${{ steps.checkout.outputs.ghcr_image }}@${{ steps.image.outputs.digest }}"
+            docker pull "$source_image"
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_image }}:sha-${{ env.SHORT_SHA }}-${{ github.run_number }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_sha }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_staging }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_image }}:sha-${{ env.SHORT_SHA }}-${{ github.run_number }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_sha }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_staging }}

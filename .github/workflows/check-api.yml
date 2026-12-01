@@ -45,6 +45,12 @@ jobs:
       # taiki-e/install-action just
       - uses: taiki-e/install-action@782607f383d1c9d72a26177e2594cd8dad0f3840
 
+      - name: Check Rust and build API binaries
+        run: just check-rust
+
+      - name: Run API unit tests
+        run: just test-rust
+
       # pnpm/action-setup v6
       - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271
         with:
@@ -88,19 +94,13 @@ jobs:
         with:
           repository: boxliy/buildbox
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
-          ref: 528d2ab2673bd3d9410170bc1845ca69f58f7eb2
+          ref: 704b32ed435303cde233747cd3a5ea82377ec4c0
           path: .contract-buildbox
           persist-credentials: false
 
       - name: Resolve Dart build tool contracts
         run: |
           (cd .contract-buildbox && dart pub get --enforce-lockfile)
-
-      - name: Check Rust and build API binaries
-        run: just check-rust
-
-      - name: Run API unit tests
-        run: just test-rust
 
       - name: Verify OpenAPI and generated clients
         working-directory: waterfowl

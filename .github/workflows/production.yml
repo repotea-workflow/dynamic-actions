@@ -1,0 +1,145 @@
+name: "[aviary] Production publication"
+
+on:
+  push:
+    tags:
+      - "v*-aviary"
+
+env:
+  DOCKER_REGISTRY: ghcr.io
+  DOCKER_REGISTRY_ALI: registry.cn-hongkong.aliyuncs.com
+  DOCKER_NAMESPACE_ALI: xoohub
+
+permissions:
+  actions: write
+  contents: read
+  packages: write
+
+jobs:
+  build-hawk:
+    name: Build API image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Checkout source repository
+        id: checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/aviary
+          token: "${{ secrets.GH_TOKEN_0X128BIT }}"
+          source_context: "true"
+          image_name: aviary-hawk
+          acr_namespace: xoohub
+
+      - name: Docker login (GHCR)
+        uses: docker/login-action@v3
+        with:
+          username: '0x128bit'
+          password: ${{ secrets.GH_TOKEN_0X128BIT }}
+          registry: ${{ env.DOCKER_REGISTRY }}
+
+      - name: Docker login (Aliyun)
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
+          password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+          registry: ${{ env.DOCKER_REGISTRY_ALI }}
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build and push docker image
+        uses: docker/build-push-action@v6
+        id: image
+        with:
+          push: true
+          provenance: mode=min
+          sbom: false
+          context: .
+          file: raptors/hawk/Dockerfile
+          platforms: linux/amd64
+          tags: ${{ steps.checkout.outputs.ghcr_tags }}
+          labels: ${{ steps.checkout.outputs.oci_labels }}
+          annotations: index:org.opencontainers.image.source=${{ steps.checkout.outputs.oci_source }}
+
+      - name: Push to Aliyun ACR (with retry)
+        uses: nick-fields/retry@v3
+        with:
+          timeout_minutes: 10
+          max_attempts: 5
+          retry_wait_seconds: 30
+          command: |
+            source_image="${{ steps.checkout.outputs.ghcr_image }}@${{ steps.image.outputs.digest }}"
+            docker pull "$source_image"
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_image }}:${{ env.SOURCE_TAG }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_sha }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_latest }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_image }}:${{ env.SOURCE_TAG }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_sha }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_latest }}
+
+  build-robin:
+    name: Build admin image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Checkout source repository
+        id: checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/aviary
+          token: "${{ secrets.GH_TOKEN_0X128BIT }}"
+          source_context: "true"
+          image_name: aviary-robin
+          acr_namespace: xoohub
+
+      - name: Docker login (GHCR)
+        uses: docker/login-action@v3
+        with:
+          username: '0x128bit'
+          password: ${{ secrets.GH_TOKEN_0X128BIT }}
+          registry: ${{ env.DOCKER_REGISTRY }}
+
+      - name: Docker login (Aliyun)
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
+          password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+          registry: ${{ env.DOCKER_REGISTRY_ALI }}
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build and push docker image
+        uses: docker/build-push-action@v6
+        id: image
+        with:
+          push: true
+          provenance: mode=min
+          sbom: false
+          context: .
+          file: songbirds/apps/robin/Dockerfile
+          secrets: |
+            plate_git_token=${{ secrets.GH_TOKEN_0X128BIT }}
+          platforms: linux/amd64
+          tags: ${{ steps.checkout.outputs.ghcr_tags }}
+          labels: ${{ steps.checkout.outputs.oci_labels }}
+          annotations: index:org.opencontainers.image.source=${{ steps.checkout.outputs.oci_source }}
+
+      - name: Push to Aliyun ACR (with retry)
+        uses: nick-fields/retry@v3
+        with:
+          timeout_minutes: 10
+          max_attempts: 5
+          retry_wait_seconds: 30
+          command: |
+            source_image="${{ steps.checkout.outputs.ghcr_image }}@${{ steps.image.outputs.digest }}"
+            docker pull "$source_image"
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_image }}:${{ env.SOURCE_TAG }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_sha }}
+            docker tag "$source_image" ${{ steps.checkout.outputs.ali_latest }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_image }}:${{ env.SOURCE_TAG }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_sha }}
+            docker push --platform linux/amd64 ${{ steps.checkout.outputs.ali_latest }}
