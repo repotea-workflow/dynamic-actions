@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "2041fd5bce352b8d371b81720446a44ac05d9b13"
+  sha: "bc2c4c98aa14bc9fa15892d9234bf7652bf86749"
   ref_type: "branch"
-  ref_name: "fix/1156-manifest-304-public-covers"
-  run_id: 46669019916
+  ref_name: "main"
+  run_id: 46672815091
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): accept manifest 304 and load signed-out covers"
+  message: "fix(swan): accept manifest 304 and load signed-out covers (#1157)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T14:35:27Z"
+  created_at: "2026-12-01T14:54:52Z"
