@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d331286e16aad2f89c724fe5e995049a9405774a"
+  sha: "f65e45b148007ca370511efe132c68387d66ddba"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46736986134
+  ref_name: "feat/1148-swan-regional-app-shell"
+  run_id: 46741390267
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): unify Region resolution decoupled from Language (#1155)\n\n* feat(swan): unify Region resolution decoupled from Language\n\n* fix(region): resolve Hawk wire tags, startup GeoIP gate, and account lifecycle\n\n* fix(region): align ISO wire tags with Hawk #1148, first-frame sync, and account isolation\n\n* fix(region): isolate preload bearer, pass manifest and creative X-Region, and harden startup\n\n* fix(region): partition shell snapshots by region, probe unhinted home GeoIP, and retry failed profile preload\n\n* fix(region): reload account profile on region refresh and isolate logout GeoIP refresh\n\n* fix(region): accept Hawk fallback delivery shell and allow avatar upload during background profile reload\n\n* fix(region): validate cached fallback against GeoIP travel, defer mismatch dedupe during upload, and guard load during upload\n\n* fix(region): skip persisting fallback shells on disk and force profile refresh on mismatch reconciliation\n\n* fix(region): probe unhinted runtime config with geoip source guard and defer reconciliation while profile load is active\n\n* fix(region): resolve app slug before runtime config GeoIP probe and require source guard on liveness\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(swan): reconcile region-filtered app shell"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T20:22:52Z"
+  created_at: "2026-12-01T20:46:27Z"
