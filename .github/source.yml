@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6de9778a931846edd2c892d72c1f127dc92f4a09"
+  sha: "e0b001650a62662fe4e527fb41841cad0f4e5fd8"
   ref_type: "branch"
-  ref_name: "fix/468-dialog-dependents-crash"
-  run_id: 46712482526
+  ref_name: "main"
+  run_id: 46712922508
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): own dialog TextEditingControllers in State and stabilize compact dialog content"
+  message: "fix(mobile): prevent dialog dismissal _dependents.isEmpty crash (#471)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T18:15:07Z"
+  created_at: "2026-12-01T18:17:27Z"
