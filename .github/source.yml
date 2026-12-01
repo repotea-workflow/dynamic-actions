@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "7daee443a694c88adad48c7cf92a59415d0f7813"
+  sha: "052e6976885bfe26db46307e2f156ba4bcdf7560"
   ref_type: "branch"
   ref_name: "feat/1146-unified-region-resolution"
-  run_id: 46704697677
+  run_id: 46714283320
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(region): isolate preload bearer, pass manifest and creative X-Region, and harden startup"
+  message: "fix(region): partition shell snapshots by region, probe unhinted home GeoIP, and retry failed profile preload"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T17:34:46Z"
+  created_at: "2026-12-01T18:24:21Z"
