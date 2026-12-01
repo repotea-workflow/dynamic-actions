@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "8d6411a9324b4e0d53b6ecbc99890575ec9160e4"
+  sha: "9206c6550c92c0fc08b149c2f3196f1043467781"
   ref_type: "branch"
-  ref_name: "ao/1149-dev-assembly/runtime-manifest-dev-assembly"
-  run_id: 46627631824
+  ref_name: "main"
+  run_id: 46628204981
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): handle missing and historical development catalogs"
+  message: "fix(hawk): derive development assembly from build configuration (#1150)\n\n* fix(hawk): derive development assembly from build configuration\n\n* fix(hawk): handle missing and historical development catalogs\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T10:33:02Z"
+  created_at: "2026-12-01T10:36:24Z"
