@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d105889593287c4e0c80e2fb615d987285e62a2f"
+  sha: "ff4beaee3e84a5f3f685c1ec327f4a311bf64ab6"
   ref_type: "branch"
   ref_name: "feat/1159-silent-local-adoption"
-  run_id: 46749622751
+  run_id: 46759219943
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): silently adopt local data into signed-in account"
+  message: "fix(swan): resolve silent local adoption audit P1/P2 findings"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T21:30:54Z"
+  created_at: "2026-12-01T22:23:53Z"
