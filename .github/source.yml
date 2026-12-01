@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "2d59a86bcfb41075f123ddf8f8164aa1a1375e97"
+  sha: "e260e55b53e9ef7b202fea0c13c07beb86c2129d"
   ref_type: "branch"
   ref_name: "feat/1159-silent-local-adoption"
-  run_id: 46767848080
+  run_id: 46773462261
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): enforce claim payload validation, printer drain, paper backup, and AR handoff ownership"
+  message: "fix(swan): fail-close printer drain, preserve custom paper backup, lock unverified AR buckets, and label paper alternates"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T23:14:50Z"
+  created_at: "2026-12-01T23:50:22Z"
