@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "838a8b4d3bd119d49c32a54dff2a1e3d87f50ea6"
+  sha: "48b148e62821afd9bcc68c1c4ea2cee932292652"
   ref_type: "branch"
-  ref_name: "fix/bluetooth-location-prompt-and-home-pill"
-  run_id: 46685635561
+  ref_name: "main"
+  run_id: 46686503523
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): prompt for Android location service on scan and fix home device pill"
+  message: "fix(mobile): prompt for Android location service on scan and fix home device pill (#467)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T15:59:19Z"
+  created_at: "2026-12-01T16:03:39Z"
