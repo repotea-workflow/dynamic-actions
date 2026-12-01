@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "3e5896d29454b3e745db8d482ce96850f9e560d5"
+  sha: "aa5cf8607e8b3f8817a871c8f00c7bf13f36b3ba"
   ref_type: "branch"
   ref_name: "refactor/1147-remove-guest-account"
-  run_id: 46638675774
+  run_id: 46644570132
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): preserve upgrade storage compatibility and cross-account isolation"
+  message: "fix(swan): fail closed on legacy print history and harden paper scope transitions"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-01T11:40:39Z"
+  created_at: "2026-12-01T12:17:10Z"
