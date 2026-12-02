@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "36fc26fcf775b7d58988cd20b8a7d1643e9877ba"
+  sha: "f7bf59e7c7f7825391137de0005d18a1ab5591f8"
   ref_type: "branch"
-  ref_name: "feat/17-rust-allblue-transports"
-  run_id: 46907122204
+  ref_name: "feat/19-ts-allblue-transports"
+  run_id: 46908088472
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rust): migrate libusb discovery and test transport contracts"
+  message: "test(webusb): cover device identity and recoverable pull reads"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T14:49:45Z"
+  created_at: "2026-12-02T14:55:05Z"
