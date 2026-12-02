@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "931712507370473953813a8a52402408dc8a347d"
+  sha: "5189fe81b33546d7ab94f8d109c2b1d882fd94c7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46933998245
+  ref_name: "fix/747-store-param-migration"
+  run_id: 46938985736
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): use the compiled catalog for development manifests (#1209)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(hawk): diagnose and serialize legacy store parameter recovery"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:37:32Z"
+  created_at: "2026-12-02T18:21:44Z"
