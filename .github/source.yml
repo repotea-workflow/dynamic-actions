@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "1793bcad89c3d2624611a83e60e0f0e113d10540"
+  sha: "e9a4ff047dd50383bdcde9097635bd28b8b8b593"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46932756386
+  run_id: 46933701233
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rust): migrate libusb discovery and test transport contracts (#29)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "test(webusb): cover device identity and recoverable pull reads (#31)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:18:33Z"
+  created_at: "2026-12-02T17:33:08Z"
