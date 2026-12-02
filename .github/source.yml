@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "9e6d28fadeda3f560a0325f2fc44816d2cfcf466"
+  sha: "f1ec3b3cc9991d9e7ea0ef5dbcfd3409ce4527cd"
   ref_type: "branch"
-  ref_name: "feat/1175-region-binding-and-users"
-  run_id: 46863086255
+  ref_name: "main"
+  run_id: 46865343697
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk,robin): unify delivery regions and expose scoped catalog metadata"
+  message: "feat(hawk,robin): unify delivery regions and expose scoped catalog metadata (#1193)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T10:38:43Z"
+  created_at: "2026-12-02T10:51:25Z"
