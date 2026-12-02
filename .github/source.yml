@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "095bf183952bd72e559f2d28ef01720497290621"
+  sha: "de720c7942d6827a20ff50597b0405eaf41a25c7"
   ref_type: "branch"
   ref_name: "feat/1181-font-disk-cache"
-  run_id: 46866662013
+  run_id: 46867198894
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): persist scoped runtime fonts for offline editing"
+  message: "style(plume): clarify the category refresh guard"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T10:59:24Z"
+  created_at: "2026-12-02T11:02:55Z"
