@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "11d80dfff8c85c3cdb541249f1ab00364057ec84"
+  sha: "d4e1c13e28727bb32bd974b75ffe3a9fa7f86a91"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46880185999
+  ref_name: "feat/1180-device-support-dual-tabs"
+  run_id: 46882710824
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): scope Template Plaza favorites to the selected category (#1198)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): gate device support on live features and isolate catalog generations"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T12:21:14Z"
+  created_at: "2026-12-02T12:36:20Z"
