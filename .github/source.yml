@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "5afe545780fe19b06d716685eb7d56256f18d7ab"
+  sha: "bfe523edb429243b4b3f8c6b0e8119bc9e565014"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46992758127
+  run_id: 46992774797
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(usb): update discovery to ALLBlue 0.2.0 and cover bulk IN closure (#44)"
+  message: "fix(network): preserve short TCP reads during receive bursts (#45)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T23:14:47Z"
+  created_at: "2026-12-02T23:14:52Z"
