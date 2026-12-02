@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "dc655f4d1367b7ecfad3522b947ec831e1a34de4"
+  sha: "ed5aae5511da0e1e4f31640acdfc1b4f5134ca2d"
   ref_type: "branch"
-  ref_name: "fix/1186-settings-entry-flash"
-  run_id: 46869794275
+  ref_name: "main"
+  run_id: 46869967849
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): render only verified social settings rows"
+  message: "feat(swan): persist runtime fonts and show downloaded faces offline (#1195)\n\n* feat(swan): persist scoped runtime fonts for offline editing\n\n* style(plume): clarify the category refresh guard\n\n* fix(swan): recover malformed font grants and align offline picker scopes\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T11:18:08Z"
+  created_at: "2026-12-02T11:19:15Z"
