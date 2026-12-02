@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d9c70bc34b60547c6ceb96a5b9ce7936ef8974b2"
+  sha: "b7168f480a30756dc2755531cbb4177a9cebf168"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46885518390
+  ref_name: "feat/1180-device-support-dual-tabs"
+  run_id: 46885696207
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "perf(swan): isolate Template Plaza grid and favorite updates (#1200)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "chore(swan): merge origin/main (#1177 region/locale decoupling) into #1180"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T12:52:51Z"
+  created_at: "2026-12-02T12:53:49Z"
