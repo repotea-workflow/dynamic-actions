@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0be5485110541e60e8c4cbc439fc9865c514acb2"
+  sha: "ab3ed35a45e386b74321610f3bdf7fefa179e16e"
   ref_type: "branch"
   ref_name: "fix/910-runtime-config-perms"
-  run_id: 46931294533
+  run_id: 46932355941
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): publish nginx-readable runtime config atomically"
+  message: "test(robin): cover failed runtime config publication"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:05:04Z"
+  created_at: "2026-12-02T17:12:46Z"
