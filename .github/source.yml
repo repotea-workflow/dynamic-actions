@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "c9123ad8862ce57721f442ca129471cafd6425d1"
+  sha: "5de87d3c7ec1aff3fe21efd98afeee3baba77080"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46910717128
+  ref_name: "fix/1179-shell-fluent-labels"
+  run_id: 46912066158
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): improve saved printer interaction (#1204)\n\n* feat(swan): improve saved printer interaction\n\n* fix(swan): isolate saved printer presence and identity\n\n* fix(swan): preserve the Home paper shortcut\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): reconcile localized Home labels with Bento layout"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T15:07:39Z"
+  created_at: "2026-12-02T15:14:48Z"
