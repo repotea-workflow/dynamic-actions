@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "74200c10feed799caaec02976041248be9cc38a6"
+  sha: "d3f57ac3c1a4ee533fd6862d255a053695d2f0b3"
   ref_type: "branch"
-  ref_name: "feat/1135-ar-photo-feature-and-api"
-  run_id: 46939211667
+  ref_name: "main"
+  run_id: 46940744482
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): guard clip feedback after the album closes"
+  message: "fix(hawk): diagnose and serialize legacy store parameter recovery (#1211)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T18:22:52Z"
+  created_at: "2026-12-02T18:29:40Z"
