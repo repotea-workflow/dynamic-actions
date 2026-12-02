@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4ecdffdea68dacc8821767ce4d45befc504d2dda"
+  sha: "2ea163825c832ec2494904a748fb090828618ad3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46849334697
+  ref_name: "fix/1185-transparent-disabled-button"
+  run_id: 46858329783
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): drive editor font pickers from admin custom font categories (#1173)\n\n* feat(swan): browse runtime fonts by admin category\n\n* fix(swan): share the catalog pagination fallback\n\n* fix(swan): cancel superseded font queries and localize frozen editors\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): keep transparent and outlined disabled buttons transparent"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T09:16:45Z"
+  created_at: "2026-12-02T10:10:08Z"
