@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ecdecff9fbdebd23efddb4fb18825cba5683b7f8"
+  sha: "728bcb1f8be1f267d2f1a16ae155f33e828d34dd"
   ref_type: "branch"
-  ref_name: "feat/1171-swan-font-categories"
-  run_id: 46848700712
+  ref_name: "main"
+  run_id: 46849002179
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): cancel superseded font queries and localize frozen editors"
+  message: "feat(robin): manage custom font categories across font workspaces (#1174)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T09:13:05Z"
+  created_at: "2026-12-02T09:14:56Z"
