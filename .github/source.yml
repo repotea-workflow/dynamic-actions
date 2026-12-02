@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "d1778c1a46d24525178ddfb42c6f5aaa19c2f817"
+  sha: "df6a9d84129102b0410d1e35fcd2a382735be735"
   ref_type: "branch"
-  ref_name: "feat/20-java-allblue-v020"
-  run_id: 46990871547
+  ref_name: "main"
+  run_id: 46992734842
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(network): preserve short TCP reads during receive bursts"
+  message: "test(ts): pin USB transfer and MiniApp write boundaries (#43)"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T23:02:49Z"
+  created_at: "2026-12-02T23:14:34Z"
