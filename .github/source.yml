@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "3208f97739fd6e81bbf13f0cd8a3e70ad0e8b166"
+  sha: "1793bcad89c3d2624611a83e60e0f0e113d10540"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46932027572
+  run_id: 46932756386
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ts): resolve Gprinter workspace types through package declarations (#41)"
+  message: "feat(rust): migrate libusb discovery and test transport contracts (#29)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:09:53Z"
+  created_at: "2026-12-02T17:18:33Z"
