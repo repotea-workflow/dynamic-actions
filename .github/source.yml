@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a48c5c34494c0f2424a1e94dedef468989ae1007"
+  sha: "a579ade2dc677d4e3865c8654bea675eedb3d7b0"
   ref_type: "branch"
-  ref_name: "refactor/1029-drop-legacy-native-catalog-table"
-  run_id: 46933497516
+  ref_name: "main"
+  run_id: 46933577413
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(hawk): drop the legacy native capability catalog"
+  message: "fix(hawk): persist browser sessions after login projection (#1208)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:30:20Z"
+  created_at: "2026-12-02T17:31:07Z"
