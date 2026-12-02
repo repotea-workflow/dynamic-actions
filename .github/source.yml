@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d451acf6301f9f712e5e3206a6412d1fd3b89f9d"
+  sha: "59524031077a5b9883dacea0d972614f668fc704"
   ref_type: "branch"
-  ref_name: "fix/909-orphan-platform-session"
-  run_id: 46932901021
+  ref_name: "fix/1029-remove-manifest-catalog-reader"
+  run_id: 46933214290
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): persist browser sessions after login projection"
+  message: "fix(hawk): use the compiled catalog for development manifests"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:20:31Z"
+  created_at: "2026-12-02T17:25:27Z"
