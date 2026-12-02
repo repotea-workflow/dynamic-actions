@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "bda7d0fc222d4d8428451969a0934fe3d6d82da9"
+  sha: "40e0288bee5b38d2a373fd33e70b7e65a6d6e457"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46888470280
+  run_id: 46890636164
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): model-bound device support dual tabs and /device-support/models guide (#1197)\n\n* feat(swan): add model-bound device support dual tabs and /device-support/models guide\n\n* fix(swan): gate device support on live features and isolate catalog generations\n\n* fix(swan): accept ?region=<ISO> query param on device-model guide media URLs\n\n* fix(swan): validate device-model asset ?region= against assigned ISO countries without throwing\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(swan): add Template Plaza category swipes (#1201)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T13:09:33Z"
+  created_at: "2026-12-02T13:22:00Z"
