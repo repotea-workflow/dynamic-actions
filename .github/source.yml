@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a579ade2dc677d4e3865c8654bea675eedb3d7b0"
+  sha: "931712507370473953813a8a52402408dc8a347d"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46933577413
+  run_id: 46933998245
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): persist browser sessions after login projection (#1208)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(hawk): use the compiled catalog for development manifests (#1209)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:31:07Z"
+  created_at: "2026-12-02T17:37:32Z"
