@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0820c57db1f80694d43cabf6d7e9b8df558f0158"
+  sha: "0c2973effc835ae6ea965ff0f9fa8fde80478957"
   ref_type: "branch"
-  ref_name: "fix/1176-feedback-initial-preview"
-  run_id: 46858491245
+  ref_name: "main"
+  run_id: 46860079278
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk,swan): keep the initial problem on feedback record cards"
+  message: "fix(hawk,swan): keep the initial problem on feedback record cards (#1192)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T10:10:58Z"
+  created_at: "2026-12-02T10:20:19Z"
