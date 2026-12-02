@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4094bc0193f6d364c29351bbb98cf1e6df2e87a6"
+  sha: "11d80dfff8c85c3cdb541249f1ab00364057ec84"
   ref_type: "branch"
-  ref_name: "feat/1177-region-locale-decoupling"
-  run_id: 46879977113
+  ref_name: "main"
+  run_id: 46880185999
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): reject malformed creative delivery regions"
+  message: "feat(swan): scope Template Plaza favorites to the selected category (#1198)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T12:19:57Z"
+  created_at: "2026-12-02T12:21:14Z"
