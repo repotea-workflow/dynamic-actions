@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "cffe8f92daec36daa57933eb4d494715d0fa870e"
+  sha: "c5701c22e9d804aade026fd8627f28c0e5284fe4"
   ref_type: "branch"
-  ref_name: "feat/1171-hawk-font-categories"
-  run_id: 46839878509
+  ref_name: "main"
+  run_id: 46840514846
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): honor locale and geography policies for font categories"
+  message: "feat(hawk): add custom font categories and app-scoped runtime fonts (#1172)\n\n* feat(hawk): add custom font categories and app-scoped runtime fonts\n\n* fix(hawk): honor locale and geography policies for font categories\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T08:17:27Z"
+  created_at: "2026-12-02T08:21:38Z"
