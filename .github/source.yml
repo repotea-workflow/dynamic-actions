@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "686adbc2b01cef36de361bab0090b5ad39a8494e"
+  sha: "63a9403b17c91ec4336f8a1af77530d05b4dbb94"
   ref_type: "branch"
   ref_name: "fix/1168-asset-x-region"
-  run_id: 46788634490
+  run_id: 46794585981
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): forward X-Region header on runtime asset downloads"
+  message: "fix(swan): address PR #1169 review findings for runtime asset region handling"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T01:37:16Z"
+  created_at: "2026-12-02T02:23:05Z"
