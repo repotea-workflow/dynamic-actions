@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "edf3faceb3351aea2e70f9c797264ff785a8274c"
+  sha: "dc655f4d1367b7ecfad3522b947ec831e1a34de4"
   ref_type: "branch"
-  ref_name: "feat/1181-font-disk-cache"
-  run_id: 46869334886
+  ref_name: "fix/1186-settings-entry-flash"
+  run_id: 46869794275
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): recover malformed font grants and align offline picker scopes"
+  message: "fix(swan): render only verified social settings rows"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T11:15:25Z"
+  created_at: "2026-12-02T11:18:08Z"
