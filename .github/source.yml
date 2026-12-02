@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "def5b1659fb0eda9e2de3c16d4b49cae91d56874"
+  sha: "f038818ead1717860560a344e48886c7003c53c9"
   ref_type: "branch"
-  ref_name: "feat/1190-device-interaction-ux"
-  run_id: 46909945904
+  ref_name: "main"
+  run_id: 46910343941
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): preserve the Home paper shortcut"
+  message: "feat(swan): add odd/even and wide-screen Bento layout for Home primary menu (#1206)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T15:04:05Z"
+  created_at: "2026-12-02T15:05:56Z"
