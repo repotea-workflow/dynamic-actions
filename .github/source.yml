@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "413dc0f5acdbde0ba2a340ea0a4097186db662a4"
+  sha: "3c3de939441af6a650ee9381b5e49cebb1acfae6"
   ref_type: "branch"
   ref_name: "feat/17-rust-allblue-v020"
-  run_id: 46990488721
+  run_id: 46990498563
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): move Classic RFCOMM I/O to ALLBlue 0.1.1 (#42)"
+  message: "feat(usb): update discovery to ALLBlue 0.2.0 and cover bulk IN closure"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T23:00:28Z"
+  created_at: "2026-12-02T23:00:41Z"
