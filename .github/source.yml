@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "b428daca6cb28fb3b0b2daf600641ef079a965c8"
+  sha: "74200c10feed799caaec02976041248be9cc38a6"
   ref_type: "branch"
   ref_name: "feat/1135-ar-photo-feature-and-api"
-  run_id: 46938958211
+  run_id: 46939211667
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ar-photo): publish app-scoped AR photos and motion clips"
+  message: "fix(swan): guard clip feedback after the album closes"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T18:21:46Z"
+  created_at: "2026-12-02T18:22:52Z"
