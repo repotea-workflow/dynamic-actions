@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "e750fd698aca2ae99b5a7a12340c87f54e2f9557"
+  sha: "0be5485110541e60e8c4cbc439fc9865c514acb2"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46912956154
+  ref_name: "fix/910-runtime-config-perms"
+  run_id: 46931294533
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk,robin,swan): prevent stored shell labels from overriding FluentScope on language switch (#1205)\n\n* fix(hawk,robin,swan): localize built-in shell labels\n\n* fix(swan): preserve Personal Center tile filtering\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(robin): publish nginx-readable runtime config atomically"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T15:18:45Z"
+  created_at: "2026-12-02T17:05:04Z"
