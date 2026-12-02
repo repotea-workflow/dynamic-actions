@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f038818ead1717860560a344e48886c7003c53c9"
+  sha: "c9123ad8862ce57721f442ca129471cafd6425d1"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46910343941
+  run_id: 46910717128
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): add odd/even and wide-screen Bento layout for Home primary menu (#1206)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(swan): improve saved printer interaction (#1204)\n\n* feat(swan): improve saved printer interaction\n\n* fix(swan): isolate saved printer presence and identity\n\n* fix(swan): preserve the Home paper shortcut\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T15:05:56Z"
+  created_at: "2026-12-02T15:07:39Z"
