@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ffddfe24286bc63cb8657c17dcdb9b93a5bef2da"
+  sha: "a63e761a8b02ffd69266c920d5bf72e5a2dd4725"
   ref_type: "branch"
-  ref_name: "feat/1190-device-interaction-ux"
-  run_id: 46897647117
+  ref_name: "main"
+  run_id: 46899516150
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): improve saved printer interaction"
+  message: "perf(swan): open Template Plaza editors without blocking (#1203)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T14:00:51Z"
+  created_at: "2026-12-02T14:10:36Z"
