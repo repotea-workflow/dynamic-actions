@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "84a8d7881b2933b79ab7a02b878cd6a7e9d820d4"
+  sha: "37720cd5adce2521b646a8f1da936801066264b0"
   ref_type: "branch"
-  ref_name: "feat/1190-device-interaction-ux"
-  run_id: 46908598425
+  ref_name: "fix/1179-shell-fluent-labels"
+  run_id: 46908773008
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): isolate saved printer presence and identity"
+  message: "fix(swan): preserve Personal Center tile filtering"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T14:57:12Z"
+  created_at: "2026-12-02T14:58:09Z"
