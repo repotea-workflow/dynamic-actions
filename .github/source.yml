@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "c9e2557d7013863f2332471203e37a7da2fdc5e3"
+  sha: "e0e01e1811257352db866b111c318e3113b82362"
   ref_type: "branch"
-  ref_name: "feat/1135-ar-photo-feature-and-api"
-  run_id: 46948046666
+  ref_name: "main"
+  run_id: 46948651751
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ar-photo): isolate draft media and refresh operator and scanner state"
+  message: "Publish app-scoped AR photos from Robin to Swan (#1212)\n\n* feat(ar-photo): publish app-scoped AR photos and motion clips\n\n* fix(swan): guard clip feedback after the album closes\n\n* test(robin): allow whole-tree guards time to scan on CI\n\n* fix(ar-photo): isolate draft media and refresh operator and scanner state\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T19:10:45Z"
+  created_at: "2026-12-02T19:12:27Z"
