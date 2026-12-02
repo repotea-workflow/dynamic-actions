@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "c09e3a2521f93825ffebacced60c4c932ebd8c9a"
+  sha: "6e9cff6a88d161e832ecacf330fd458c47c1a3e8"
   ref_type: "branch"
-  ref_name: "feat/1159-silent-local-adoption"
-  run_id: 46786896071
+  ref_name: "main"
+  run_id: 46787396444
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): record revision in claimed printer drain and defer verified paper publish"
+  message: "feat(swan): silently adopt local data into signed-in account (#1165)\n\n* feat(swan): silently adopt local data into signed-in account\n\n* fix(swan): resolve silent local adoption audit P1/P2 findings\n\n* fix(swan): harden silent adoption recovery, late hydration, and mounted route isolation\n\n* fix(swan): enforce claim payload validation, printer drain, paper backup, and AR handoff ownership\n\n* fix(swan): fail-close printer drain, preserve custom paper backup, lock unverified AR buckets, and label paper alternates\n\n* fix(swan): pin failed printer drain to account, gate catalog paper publication, and preview alternate paper chips\n\n* fix(swan): stage durable printer claims before drain and require valid paper backup before publish\n\n* fix(swan): record revision in claimed printer drain and defer verified paper publish\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T01:26:13Z"
+  created_at: "2026-12-02T01:28:03Z"
