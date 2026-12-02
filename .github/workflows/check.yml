@@ -86,7 +86,7 @@ jobs:
 
       - name: Test
         working-directory: sdk/dart
-        run: dart pub global run melos exec --ignore="nib_bluetooth_ble,nib_bluetooth_classic" --dir-exists=test -- dart test
+        run: dart pub global run melos exec --concurrency=1 --ignore="nib_bluetooth_ble,nib_bluetooth_classic" --dir-exists=test -- dart test --concurrency=1
 
   check-flutter:
     name: Check nib-flutter
@@ -114,6 +114,10 @@ jobs:
         working-directory: sdk/dart/device/nib_bluetooth_ble
         run: flutter analyze .
 
+      - name: Test (nib_bluetooth_ble)
+        working-directory: sdk/dart/device/nib_bluetooth_ble
+        run: flutter test --no-pub --concurrency=1
+
       - name: Install dependencies (nib_bluetooth_classic)
         working-directory: sdk/dart/device/nib_bluetooth_classic
         run: flutter pub get
@@ -121,6 +125,10 @@ jobs:
       - name: Analyze (nib_bluetooth_classic)
         working-directory: sdk/dart/device/nib_bluetooth_classic
         run: flutter analyze .
+
+      - name: Test (nib_bluetooth_classic)
+        working-directory: sdk/dart/device/nib_bluetooth_classic
+        run: flutter test --no-pub --concurrency=1
 
   check-ts:
     name: Check nib-ts
