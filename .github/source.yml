@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "3390ad551bf22082309f41707fa14d94267500b9"
+  sha: "96f50a63ce0effde8787257eb03db73ba1e7e87d"
   ref_type: "branch"
-  ref_name: "feat/22-objc-allblue"
-  run_id: 46912845182
+  ref_name: "fix/ts-gprinter-nib-esc-ts6059"
+  run_id: 46931469114
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(objc): preserve CoreBluetooth discovery metadata and identity"
+  message: "fix(ts): resolve Gprinter workspace types through package declarations"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T15:18:06Z"
+  created_at: "2026-12-02T17:06:33Z"
