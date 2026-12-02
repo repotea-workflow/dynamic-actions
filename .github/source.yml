@@ -4,8 +4,8 @@ source:
   repository_id: 1329498206
   sha: "d73405916d21a93aa40cbae7d22eeaf645a196e6"
   ref_type: "branch"
-  ref_name: "ao/persist-search-history/1183-search-history-persist-first"
-  run_id: 46872832740
+  ref_name: "fix/1183-search-history-persist-first"
+  run_id: 46872833736
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(swan): persist Template Plaza search history before notifying listeners"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T11:36:31Z"
+  created_at: "2026-12-02T11:36:56Z"
