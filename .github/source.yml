@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0c2973effc835ae6ea965ff0f9fa8fde80478957"
+  sha: "b7a6601b53d803f1121b392d3d41a655ade13838"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46860079278
+  ref_name: "fix/1185-transparent-disabled-button"
+  run_id: 46861689809
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk,swan): keep the initial problem on feedback record cards (#1192)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): address PR #1191 review findings on disabled button styling"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T10:20:19Z"
+  created_at: "2026-12-02T10:29:49Z"
