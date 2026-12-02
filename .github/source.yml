@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "04a615352d000ae9d34ac82f4d53d88f4e3a95d1"
+  sha: "ecdecff9fbdebd23efddb4fb18825cba5683b7f8"
   ref_type: "branch"
   ref_name: "feat/1171-swan-font-categories"
-  run_id: 46847374720
+  run_id: 46848700712
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): share the catalog pagination fallback"
+  message: "fix(swan): cancel superseded font queries and localize frozen editors"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T09:05:03Z"
+  created_at: "2026-12-02T09:13:05Z"
