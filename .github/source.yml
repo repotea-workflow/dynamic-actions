@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f7227ce9ee3ccec94739b22c786c003352063c4d"
+  sha: "80b96625b8c7630080b9f318c68b231ba1bc379e"
   ref_type: "branch"
   ref_name: "feat/1159-silent-local-adoption"
-  run_id: 46777378912
+  run_id: 46780308180
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): pin failed printer drain to account, gate catalog paper publication, and preview alternate paper chips"
+  message: "fix(swan): stage durable printer claims before drain and require valid paper backup before publish"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T00:16:26Z"
+  created_at: "2026-12-02T00:36:45Z"
