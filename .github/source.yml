@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "96f50a63ce0effde8787257eb03db73ba1e7e87d"
+  sha: "3208f97739fd6e81bbf13f0cd8a3e70ad0e8b166"
   ref_type: "branch"
-  ref_name: "fix/ts-gprinter-nib-esc-ts6059"
-  run_id: 46931469114
+  ref_name: "main"
+  run_id: 46932027572
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ts): resolve Gprinter workspace types through package declarations"
+  message: "fix(ts): resolve Gprinter workspace types through package declarations (#41)"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:06:33Z"
+  created_at: "2026-12-02T17:09:53Z"
