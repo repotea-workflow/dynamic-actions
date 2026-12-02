@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "765281885d49ca6cdcf8a441bd15c105521141c6"
+  sha: "c9e2557d7013863f2332471203e37a7da2fdc5e3"
   ref_type: "branch"
   ref_name: "feat/1135-ar-photo-feature-and-api"
-  run_id: 46941777564
+  run_id: 46948046666
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(robin): allow whole-tree guards time to scan on CI"
+  message: "fix(ar-photo): isolate draft media and refresh operator and scanner state"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T18:34:39Z"
+  created_at: "2026-12-02T19:10:45Z"
