@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "331998f2cf74894463d28e8cd6aa727557faefe7"
+  sha: "d73405916d21a93aa40cbae7d22eeaf645a196e6"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46870438330
+  ref_name: "ao/persist-search-history/1183-search-history-persist-first"
+  run_id: 46872832740
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): eliminate Settings entry flash and layout shift (#1194)\n\n* fix(swan): stabilize account settings across entries\n\n* fix(swan): render only verified social settings rows\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): persist Template Plaza search history before notifying listeners"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T11:22:02Z"
+  created_at: "2026-12-02T11:36:31Z"
