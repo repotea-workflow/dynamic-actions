@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d73405916d21a93aa40cbae7d22eeaf645a196e6"
+  sha: "9240cd1a2a2acdedd86cde87eb9677df91ec3761"
   ref_type: "branch"
-  ref_name: "fix/1183-search-history-persist-first"
-  run_id: 46872833736
+  ref_name: "main"
+  run_id: 46874582655
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): persist Template Plaza search history before notifying listeners"
+  message: "fix(swan): persist Template Plaza search history before notifying listeners (#1196)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T11:36:56Z"
+  created_at: "2026-12-02T11:47:10Z"
