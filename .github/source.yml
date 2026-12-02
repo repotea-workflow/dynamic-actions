@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "26a0111882ba7c41cd86f0d1daa4bf19bfb81837"
+  sha: "1793bcad89c3d2624611a83e60e0f0e113d10540"
   ref_type: "branch"
   ref_name: "feat/18-dart-allblue-v011"
-  run_id: 46946137949
+  run_id: 46946171536
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dart): move Classic RFCOMM I/O to ALLBlue 0.1.1"
+  message: "feat(rust): migrate libusb discovery and test transport contracts (#29)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T19:00:18Z"
+  created_at: "2026-12-02T19:00:29Z"
