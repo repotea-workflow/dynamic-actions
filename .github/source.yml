@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "80b96625b8c7630080b9f318c68b231ba1bc379e"
+  sha: "c09e3a2521f93825ffebacced60c4c932ebd8c9a"
   ref_type: "branch"
   ref_name: "feat/1159-silent-local-adoption"
-  run_id: 46780308180
+  run_id: 46786896071
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): stage durable printer claims before drain and require valid paper backup before publish"
+  message: "fix(swan): record revision in claimed printer drain and defer verified paper publish"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T00:36:45Z"
+  created_at: "2026-12-02T01:26:13Z"
