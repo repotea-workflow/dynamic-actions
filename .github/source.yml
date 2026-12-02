@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ab3ed35a45e386b74321610f3bdf7fefa179e16e"
+  sha: "d451acf6301f9f712e5e3206a6412d1fd3b89f9d"
   ref_type: "branch"
-  ref_name: "fix/910-runtime-config-perms"
-  run_id: 46932355941
+  ref_name: "fix/909-orphan-platform-session"
+  run_id: 46932901021
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(robin): cover failed runtime config publication"
+  message: "fix(hawk): persist browser sessions after login projection"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T17:12:46Z"
+  created_at: "2026-12-02T17:20:31Z"
