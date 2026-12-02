@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ceb0272dd473613f70912411318c52868064e9f7"
+  sha: "d9c70bc34b60547c6ceb96a5b9ce7936ef8974b2"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46884183653
+  run_id: 46885518390
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk,swan): decouple delivery region from UI locale (#1199)\n\n* feat(runtime): decouple catalog delivery from UI locale\n\n* test(swan): isolate font grants by delivery region\n\n* docs(swan): clarify device snapshot region scope\n\n* test(hawk): use admitted delivery regions in creative fixtures\n\n* fix(hawk): reject malformed creative delivery regions\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "perf(swan): isolate Template Plaza grid and favorite updates (#1200)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T12:45:00Z"
+  created_at: "2026-12-02T12:52:51Z"
