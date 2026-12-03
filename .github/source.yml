@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "a7839d2dcd991b65659e1871fef2661acbd2f5bd"
+  sha: "c8e70e66d31a917d43fd2f8d7073f1fb96fa542c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47069470799
+  ref_name: "feat/21-swift-allblue-v021"
+  run_id: 47070053002
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Complete Dart printer transport cutover to ALLBlue 0.2.1 (#48)\n\n* feat(dart): complete native printer transports on ALLBlue 0.2.1\n\n* fix(dart): preserve BLE profile precedence and native TCP errno\n\n* fix(dart): preserve public BLE and TCP connection errors\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swift): preserve BLE callback order and recover stalled writes"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T08:45:58Z"
+  created_at: "2026-12-03T08:49:46Z"
