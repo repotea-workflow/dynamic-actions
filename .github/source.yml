@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "f75610fa48075c060ae039f9412adadc3a5dfe16"
+  sha: "569169827b0b77096ff617deb035554ceede8401"
   ref_type: "branch"
-  ref_name: "feat/19-ts-allblue-v021"
-  run_id: 47051243106
+  ref_name: "feat/21-swift-allblue-v021"
+  run_id: 47053981469
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ts): migrate WebUSB and mini-program transfers to ALLBlue 0.2.1"
+  message: "feat(swift): use ALLBlue 0.2.1 for managed BLE discovery"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T06:36:02Z"
+  created_at: "2026-12-03T06:57:21Z"
