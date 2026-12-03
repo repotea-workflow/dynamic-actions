@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0ca24cc8ba5de8e0d7ae8d982d95ab66c12217f2"
+  sha: "28662a4288b580f8e4a3562f968f9e6e04fce87c"
   ref_type: "branch"
   ref_name: "ao/runtime-api-tests/fix-runtime-api-transport-tests"
-  run_id: 47139483703
+  run_id: 47155736604
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "style(swan): format integrated help transport test"
+  message: "fix(swan): let widget fixtures complete async transitions"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T15:43:04Z"
+  created_at: "2026-12-03T16:52:33Z"
