@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "4784973fa73e87f438e83ecb11921658cfd7746a"
+  sha: "f2088b36e350e1a3f7aa4e7aefd4f7bd6723d0b1"
   ref_type: "branch"
   ref_name: "feat/18-dart-allblue-v020"
-  run_id: 46997347034
+  run_id: 47006256386
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): preserve Linux BLE notification ordering contract"
+  message: "fix(dart): preserve printer transport and consumer SDK compatibility"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T23:44:47Z"
+  created_at: "2026-12-03T00:48:21Z"

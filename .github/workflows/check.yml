@@ -130,6 +130,20 @@ jobs:
         working-directory: sdk/dart/device/nib_bluetooth_classic
         run: flutter test --no-pub --concurrency=1
 
+      - name: Test optional ALLBlue transports
+        run: |
+          (cd sdk/dart/device/nib_bluetooth_ble_allblue && flutter pub get && dart analyze . && flutter test --no-pub --concurrency=1)
+          (cd sdk/dart/device/nib_network_allblue && dart pub get && dart analyze . && dart test --concurrency=1)
+
+      - name: Set up minimum consumer SDK
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.24.5"
+          channel: stable
+
+      - name: Build standalone Dart and Flutter consumers
+        run: sdk/dart/device/nib_bluetooth_ble/tool/test_consumer_sdk.sh
+
   check-ts:
     name: Check nib-ts
     runs-on: ubuntu-latest
