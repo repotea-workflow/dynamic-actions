@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "c3b55b0a375a097b0ecc8208f3c1996862cc3931"
+  sha: "4758a4223a0407bd8ad71a7dd7e1a32c5283b6b1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47031092515
+  ref_name: "ao/runtime-api-tests/fix-runtime-api-transport-tests"
+  run_id: 47141705655
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): localize mobile interface copy and guard production Dart sources (#1217)\n\n* feat(swan): localize mobile interface copy and guard production Dart sources\n\n* fix(swan): isolate legacy region inputs from localized display labels\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "test(swan): guard against false positives in baseline fixtures"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T03:53:47Z"
+  created_at: "2026-12-03T15:42:26Z"
