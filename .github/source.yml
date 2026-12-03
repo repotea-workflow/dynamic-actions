@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "2a56d77ad477075e7cb9ef06bcad4f06384bf1cb"
+  sha: "8b8996635d6d1bc3010b27405b4fdf8b67a13be0"
   ref_type: "branch"
   ref_name: "feat/22-objc-allblue-v021"
-  run_id: 47056803283
+  run_id: 47057334078
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(objc): model BLE fixtures without private CoreBluetooth initialization"
+  message: "test(objc): exercise lane timeout with one available credit"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T07:18:22Z"
+  created_at: "2026-12-03T07:22:17Z"
