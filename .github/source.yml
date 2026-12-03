@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "fc33a378898b54a1a71687c7a92ca9b637abffe3"
+  sha: "4265c00e201a512b3c3494f22e7bebcb81cf238a"
   ref_type: "branch"
-  ref_name: "feat/21-swift-allblue-v021"
-  run_id: 47072367519
+  ref_name: "main"
+  run_id: 47076184964
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swift): retain BLE read and ACK ordering through failure"
+  message: "feat(swift): migrate managed BLE transport to ALLBlue 0.2.1 (#52)\n\nCloses #21. Closes #34."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T09:04:28Z"
+  created_at: "2026-12-03T09:27:45Z"
