@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "7cf3a7d3f13788dd3e101c07083df900e8c883c2"
+  sha: "cc8b092cc7113649ef1035964aca1748b3c040b7"
   ref_type: "branch"
   ref_name: "feat/22-objc-allblue-v021"
-  run_id: 47057780735
+  run_id: 47059289914
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(objc): stage the edition image dependency for CocoaPods preparation"
+  message: "fix(objc): preserve reentrant writes on the BLE manager queue"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T07:26:00Z"
+  created_at: "2026-12-03T07:36:38Z"
