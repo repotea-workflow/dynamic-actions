@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "8b8996635d6d1bc3010b27405b4fdf8b67a13be0"
+  sha: "1cf25cd1cbacde2b53771716e5b3bceb8eb59f09"
   ref_type: "branch"
-  ref_name: "feat/22-objc-allblue-v021"
-  run_id: 47057334078
+  ref_name: "main"
+  run_id: 47057560955
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(objc): exercise lane timeout with one available credit"
+  message: "feat(java): migrate desktop SPP, raw TCP/UDP, and Android Classic to ALLBlue 0.2.1 (#50)\n\n* feat(java): use ALLBlue 0.2.1 for printer data transports\n\n* fix(java): preserve TCP, UDP and Android transport contracts\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T07:22:17Z"
+  created_at: "2026-12-03T07:23:56Z"
