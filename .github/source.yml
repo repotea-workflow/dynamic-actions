@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "c66cd1343c9d9791f2a7e23f333d3b4adae2b621"
+  sha: "e6e57f9315366a90d0751e213a62e030e9bae6b0"
   ref_type: "branch"
   ref_name: "feat/21-swift-allblue-v021"
-  run_id: 47060183665
+  run_id: 47064208546
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swift): run Nib-managed BLE connections through ALLBlue"
+  message: "fix(swift): handle reentrant writes on the BLE delegate queue"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T07:42:58Z"
+  created_at: "2026-12-03T08:11:03Z"
