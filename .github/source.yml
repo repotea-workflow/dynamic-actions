@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "8c704e01319e2a6e5e8cfa823d1188449a68df44"
+  sha: "4e84906f05b533cd1006744eef4a080c3c7544b6"
   ref_type: "branch"
   ref_name: "feat/17-rust-allblue-v021"
-  run_id: 47092720419
+  run_id: 47093980630
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): retain metadata across partial desktop sightings"
+  message: "fix(ble): replace stale advertised services in scan history"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T11:07:02Z"
+  created_at: "2026-12-03T11:14:42Z"
