@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0a05468d1c681954857583ab81f716b1f2a341a9"
+  sha: "c3b55b0a375a097b0ecc8208f3c1996862cc3931"
   ref_type: "branch"
-  ref_name: "ao/swan-i18n/1215-swan-zero-hardcoded-i18n"
-  run_id: 47030794043
+  ref_name: "main"
+  run_id: 47031092515
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): isolate legacy region inputs from localized display labels"
+  message: "feat(swan): localize mobile interface copy and guard production Dart sources (#1217)\n\n* feat(swan): localize mobile interface copy and guard production Dart sources\n\n* fix(swan): isolate legacy region inputs from localized display labels\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T03:51:47Z"
+  created_at: "2026-12-03T03:53:47Z"
