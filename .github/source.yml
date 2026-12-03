@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "4d36e85e298d672ce9a676e6301918a8fdc2e87e"
+  sha: "a93319c937176108e2d54e83826b33c9f81e407a"
   ref_type: "branch"
   ref_name: "chore/nib-23-apple-packaging-check"
-  run_id: 47130020249
+  run_id: 47131877285
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): verify Nib Apple packaging on macOS"
+  message: "fix(ci): pass Apple lipo input before verify flags"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T14:44:03Z"
+  created_at: "2026-12-03T14:53:23Z"

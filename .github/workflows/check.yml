@@ -293,8 +293,8 @@ jobs:
             test -s "$slice/Headers/objc/editions/nib-standard/Nib.h"
             lipo -info "$slice"/libNib-*.a
           done
-          lipo -verify_arch arm64 "$device/libNib-iphoneos.a"
-          lipo -verify_arch arm64 x86_64 "$simulator/libNib-iphonesimulator.a"
+          lipo "$device/libNib-iphoneos.a" -verify_arch arm64
+          lipo "$simulator/libNib-iphonesimulator.a" -verify_arch arm64 x86_64
 
       - name: Build Swift package with BLE and test the consumer
         if: ${{ !cancelled() && steps.inputs.outcome == 'success' }}
