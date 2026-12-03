@@ -4,8 +4,8 @@ source:
   repository_id: 1329498206
   sha: "262c81462f934c794fd8722baf53a986c0aba9e5"
   ref_type: "branch"
-  ref_name: "feat/1215-swan-zero-hardcoded-i18n"
-  run_id: 47029348316
+  ref_name: "ao/swan-i18n/1215-swan-zero-hardcoded-i18n"
+  run_id: 47029348564
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "feat(swan): localize mobile interface copy and guard production Dart sources"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T03:40:10Z"
+  created_at: "2026-12-03T03:40:47Z"
