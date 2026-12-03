@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "4f22fe501d44d06a43b8190dbb17463f814ae19e"
+  sha: "a6b356b7a8c1babc73d821d57c95db41f0f63acd"
   ref_type: "branch"
   ref_name: "feat/18-dart-allblue-v020"
-  run_id: 47011150980
+  run_id: 47014725257
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): preserve printer writes and opt-in network discovery"
+  message: "fix(dart): preserve network interfaces and printer discovery fallbacks"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T01:23:44Z"
+  created_at: "2026-12-03T01:49:42Z"
