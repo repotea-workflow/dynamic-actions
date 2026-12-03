@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "67b13bacaaa2bbed66f043392d114aec9f9ba52a"
+  sha: "a7839d2dcd991b65659e1871fef2661acbd2f5bd"
   ref_type: "branch"
-  ref_name: "feat/17-rust-allblue-v021"
-  run_id: 47066655260
-  run_attempt: 2
+  ref_name: "main"
+  run_id: 47069470799
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(rust): migrate BLE, Classic, and USB discovery to ALLBlue 0.2.1"
+  message: "Complete Dart printer transport cutover to ALLBlue 0.2.1 (#48)\n\n* feat(dart): complete native printer transports on ALLBlue 0.2.1\n\n* fix(dart): preserve BLE profile precedence and native TCP errno\n\n* fix(dart): preserve public BLE and TCP connection errors\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T08:39:41Z"
+  created_at: "2026-12-03T08:45:58Z"
