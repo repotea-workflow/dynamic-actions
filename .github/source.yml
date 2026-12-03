@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "eea56a842332359eb38a6440d86480f02d291ee9"
+  sha: "c98a06c282e1a502e649caf60729a39ed161bd7f"
   ref_type: "branch"
-  ref_name: "feat/17-rust-allblue-v021"
-  run_id: 47077688741
+  ref_name: "main"
+  run_id: 47078434198
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): preserve UUID formats and explicit Apple read deadlines"
+  message: "Migrate TypeScript WebUSB and mini-program transfers to ALLBlue 0.2.1 (#49)\n\n* feat(ts): migrate WebUSB and mini-program transfers to ALLBlue 0.2.1\n\n* fix(ts): preserve WebUSB transfer and subclass compatibility\n\n* fix(ts): support proxied connections and optional WebUSB runtime\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T09:36:52Z"
+  created_at: "2026-12-03T09:41:11Z"
