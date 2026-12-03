@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "68579fea0a7aaf876dceb7b01ca4378b28e679b8"
+  sha: "2a56d77ad477075e7cb9ef06bcad4f06384bf1cb"
   ref_type: "branch"
-  ref_name: "feat/18-dart-allblue-v021"
-  run_id: 47056710057
+  ref_name: "feat/22-objc-allblue-v021"
+  run_id: 47056803283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(dart): preserve BLE profile precedence and native TCP errno"
+  message: "test(objc): model BLE fixtures without private CoreBluetooth initialization"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T07:17:55Z"
+  created_at: "2026-12-03T07:18:22Z"
