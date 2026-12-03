@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "2b9d39c66eb4ac312c55894a332c8aec0b58126f"
+  sha: "f65c78247b21084f4c6d047c33091638ab8a7020"
   ref_type: "branch"
   ref_name: "feat/17-rust-allblue-v021"
-  run_id: 47089586959
-  run_attempt: 2
+  run_id: 47090919181
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): retain desktop scan history across sessions"
+  message: "fix(ble): keep desktop scan metadata fresh"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T10:51:09Z"
+  created_at: "2026-12-03T10:55:59Z"
