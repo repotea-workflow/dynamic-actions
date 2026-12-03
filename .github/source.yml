@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "8ca8669057b27a0b75a6a9c5a979ebb04b7cb5df"
+  sha: "67b13bacaaa2bbed66f043392d114aec9f9ba52a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47068165790
-  run_attempt: 1
+  ref_name: "feat/17-rust-allblue-v021"
+  run_id: 47066655260
+  run_attempt: 2
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Migrate managed Objective-C BLE to ALLBlue 0.2.1 (#51)\n\n* feat(objc): adopt ALLBlue 0.2.1 for managed BLE transport\n\n* test(objc): model BLE fixtures without private CoreBluetooth initialization\n\n* test(objc): exercise lane timeout with one available credit\n\n* fix(objc): stage the edition image dependency for CocoaPods preparation\n\n* fix(objc): preserve reentrant writes on the BLE manager queue\n\n* fix(objc): route managed read replies once on the delegate queue\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(rust): migrate BLE, Classic, and USB discovery to ALLBlue 0.2.1"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T08:37:28Z"
+  created_at: "2026-12-03T08:39:41Z"
