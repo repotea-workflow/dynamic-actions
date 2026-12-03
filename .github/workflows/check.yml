@@ -226,3 +226,80 @@ jobs:
           just test-rust-classic
           just test-rust-ble
           just package-rust
+
+  check-apple-packaging:
+    name: Verify Nib Apple packaging (#23)
+    runs-on: macos-latest
+    timeout-minutes: 30
+    env:
+      NIB_REFERENCE: c98a06c282e1a502e649caf60729a39ed161bd7f
+      PXLAB_REFERENCE: 270a4265a3a581b20d83f326da5c3a0181d353f6
+      NIB_EDITION_VERSION: '0.0.0'
+      IPHONEOS_MIN_VERSION: '13.0'
+      NIB_SWIFT_SKIP_BLE: '0'
+      SWIFTPM_MAX_CONCURRENT_OPERATIONS: '2'
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/nib
+          token: "${{ secrets.GH_TOKEN_0X128BIT }}"
+
+      - name: Checkout pinned pxlab main commit
+        uses: actions/checkout@v6
+        with:
+          repository: boxliy/pxlab
+          ref: 270a4265a3a581b20d83f326da5c3a0181d353f6
+          token: "${{ secrets.GH_TOKEN_0X128BIT }}"
+          path: pxlab
+          persist-credentials: false
+
+      - name: Verify inputs and record toolchain
+        id: inputs
+        shell: bash
+        run: |
+          printf 'Nib checkout: %s\nNib reference: %s\npxlab checkout: %s\n' \
+            "$(git rev-parse HEAD)" "$NIB_REFERENCE" "$(git -C pxlab rev-parse HEAD)"
+          test "$(git -C pxlab rev-parse HEAD)" = "$PXLAB_REFERENCE"
+          test -z "$(git -C pxlab status --porcelain)"
+          git diff --exit-code HEAD --
+          git diff --exit-code "$NIB_REFERENCE" HEAD -- sdk/objc sdk/swift tools/edition
+          test -z "$(git status --porcelain -- sdk/objc sdk/swift tools/edition)"
+          for path in sdk/objc sdk/swift tools/edition/package-objc.sh tools/edition/package-swift.sh; do
+            printf '%s %s\n' "$(git rev-parse "HEAD:$path")" "$path"
+          done
+          printf 'Edition version: %s\niOS deployment target: %s\nNIB_SWIFT_SKIP_BLE: %s\n' \
+            "$NIB_EDITION_VERSION" "$IPHONEOS_MIN_VERSION" "$NIB_SWIFT_SKIP_BLE"
+          test -d pxlab/objc/pxlab-image
+          test -s pxlab/swift/pxlab-image/PxlabImage.swift
+          ln -s "$GITHUB_WORKSPACE/pxlab" "$GITHUB_WORKSPACE/../pxlab"
+          sw_vers
+          uname -m
+          xcodebuild -version
+          swift --version
+
+      - name: Assemble and verify Nib.xcframework
+        shell: bash
+        run: |
+          tools/edition/package-objc.sh
+          framework=sdk/objc/build/editions/nib-standard/Nib.xcframework
+          plutil -p "$framework/Info.plist"
+          device="$framework/ios-arm64"
+          simulator="$framework/ios-arm64_x86_64-simulator"
+          for slice in "$device" "$simulator"; do
+            test -s "$slice/Headers/module.modulemap"
+            test -s "$slice/Headers/objc/editions/nib-standard/Nib.h"
+            lipo -info "$slice"/libNib-*.a
+          done
+          lipo -verify_arch arm64 "$device/libNib-iphoneos.a"
+          lipo -verify_arch arm64 x86_64 "$simulator/libNib-iphonesimulator.a"
+
+      - name: Build Swift package with BLE and test the consumer
+        if: ${{ !cancelled() && steps.inputs.outcome == 'success' }}
+        shell: bash
+        run: |
+          tools/edition/package-swift.sh
+          cat sdk/swift/build/editions/nib-standard/Package.resolved
+          swift test --jobs 2 --package-path sdk/swift/editions/nib-standard/test

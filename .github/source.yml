@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "4e84906f05b533cd1006744eef4a080c3c7544b6"
+  sha: "4d36e85e298d672ce9a676e6301918a8fdc2e87e"
   ref_type: "branch"
-  ref_name: "feat/17-rust-allblue-v021"
-  run_id: 47093980630
+  ref_name: "chore/nib-23-apple-packaging-check"
+  run_id: 47130020249
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ble): replace stale advertised services in scan history"
+  message: "chore(ci): verify Nib Apple packaging on macOS"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-03T11:14:42Z"
+  created_at: "2026-12-03T14:44:03Z"
