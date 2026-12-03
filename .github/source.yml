@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "e0e01e1811257352db866b111c318e3113b82362"
+  sha: "495dcf7d50459e3a54ef7adbdd5dd9c493290e55"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 46948651751
+  run_id: 47019617561
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Publish app-scoped AR photos from Robin to Swan (#1212)\n\n* feat(ar-photo): publish app-scoped AR photos and motion clips\n\n* fix(swan): guard clip feedback after the album closes\n\n* test(robin): allow whole-tree guards time to scan on CI\n\n* fix(ar-photo): isolate draft media and refresh operator and scanner state\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "refactor(hawk): drop the legacy native capability catalog (#1210)\n\n* fix(hawk): use the compiled catalog for development manifests\n\n* refactor(hawk): drop the legacy native capability catalog\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-02T19:12:27Z"
+  created_at: "2026-12-03T02:26:03Z"
