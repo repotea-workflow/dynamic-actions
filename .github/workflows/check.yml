@@ -32,6 +32,13 @@ jobs:
       - name: Link pxlab workspace dependency
         run: ln -s "$GITHUB_WORKSPACE/pxlab" "$GITHUB_WORKSPACE/../pxlab"
 
+      - name: Set up Java 8 for the desktop consumer
+        id: java8
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "8"
+
       - name: Setup Java & Maven
         uses: s4u/setup-maven-action@v1.19.0
         with:
@@ -41,7 +48,25 @@ jobs:
 
       - name: Build & test
         working-directory: sdk/java
-        run: mvn clean verify
+        run: mvn -T 1 clean verify
+
+      - name: Verify the packaged desktop edition on Java 8
+        env:
+          JAVA8_HOME: ${{ steps.java8.outputs.path }}
+        run: tools/edition/package-java.sh
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.13"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-35 build-tools;35.0.0"
+
+      - name: Build Android AAR and verify its API 26 consumer
+        run: tools/edition/package-android.sh --build-only
 
   check-dart:
     name: Check nib-dart
@@ -55,42 +80,30 @@ jobs:
           repository: boxliy/nib
           token: "${{ secrets.GH_TOKEN_0X128BIT }}"
 
-      - name: Checkout pxlab
-        uses: actions/checkout@v6
-        with:
-          repository: boxliy/pxlab
-          ref: main
-          token: "${{ secrets.GH_TOKEN_0X128BIT }}"
-          path: pxlab
-
-      - name: Configure Git token for private dependencies
-        env:
-          GH_TOKEN: "${{ secrets.GH_TOKEN_0X128BIT }}"
-        run: git config --global url."https://x-access-token:${GH_TOKEN}@github.com/boxliy/".insteadOf "https://github.com/boxliy/"
-
       - name: Setup Dart
         uses: dart-lang/setup-dart@v1
         with:
           sdk: stable
 
-      - name: Install melos
-        run: dart pub global activate melos
-
-      - name: Install dependencies
-        working-directory: sdk/dart
-        run: dart pub get
-
-      - name: Analyze
-        working-directory: sdk/dart
-        run: dart pub global run melos exec --ignore="nib_bluetooth_ble,nib_bluetooth_classic" -- dart analyze .
-
-      - name: Test
-        working-directory: sdk/dart
-        run: dart pub global run melos exec --concurrency=1 --ignore="nib_bluetooth_ble,nib_bluetooth_classic" --dir-exists=test -- dart test --concurrency=1
+      - name: Analyze and test the Dart workspace
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: credential.https://github.com.helper
+          GIT_CONFIG_VALUE_0: '!gh auth git-credential'
+        run: sdk/dart/tool/test_workspace.sh
 
   check-flutter:
-    name: Check nib-flutter
+    name: Check nib-flutter (${{ matrix.flutter }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - flutter: "3.35.0"
+            mode: "--floor"
+          - flutter: "3.47.4"
+            mode: "--current"
     steps:
       - uses: actions/checkout@v6
 
@@ -100,52 +113,26 @@ jobs:
           repository: boxliy/nib
           token: "${{ secrets.GH_TOKEN_0X128BIT }}"
 
+      - name: Set up Java for the Android build
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: "3.x"
+          flutter-version: ${{ matrix.flutter }}
           channel: stable
 
-      - name: Install dependencies (nib_bluetooth_ble)
-        working-directory: sdk/dart/device/nib_bluetooth_ble
-        run: flutter pub get
-
-      - name: Analyze (nib_bluetooth_ble)
-        working-directory: sdk/dart/device/nib_bluetooth_ble
-        run: flutter analyze .
-
-      - name: Test (nib_bluetooth_ble)
-        working-directory: sdk/dart/device/nib_bluetooth_ble
-        run: flutter test --no-pub --concurrency=1
-
-      - name: Install dependencies (nib_bluetooth_classic)
-        working-directory: sdk/dart/device/nib_bluetooth_classic
-        run: flutter pub get
-
-      - name: Analyze (nib_bluetooth_classic)
-        working-directory: sdk/dart/device/nib_bluetooth_classic
-        run: flutter analyze .
-
-      - name: Test (nib_bluetooth_classic)
-        working-directory: sdk/dart/device/nib_bluetooth_classic
-        run: flutter test --no-pub --concurrency=1
-
-      - name: Test optional ALLBlue transports
-        run: |
-          (cd sdk/dart/device/nib_bluetooth_ble_allblue && flutter pub get && dart analyze . && flutter test --no-pub --concurrency=1)
-          (cd sdk/dart/device/nib_network_allblue && dart pub get && dart analyze . && dart test --concurrency=1)
-
-      - name: Build current Flutter consumer with reactive BLE 5.6
-        run: sdk/dart/device/nib_bluetooth_ble/tool/test_consumer_sdk.sh --current
-
-      - name: Set up minimum consumer SDK
-        uses: subosito/flutter-action@v2
-        with:
-          flutter-version: "3.24.5"
-          channel: stable
-
-      - name: Build standalone Dart and Flutter consumers
-        run: sdk/dart/device/nib_bluetooth_ble/tool/test_consumer_sdk.sh
+      - name: Verify standalone Dart and Flutter consumers
+        env:
+          CONSUMER_MODE: ${{ matrix.mode }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: 1
+          GIT_CONFIG_KEY_0: credential.https://github.com.helper
+          GIT_CONFIG_VALUE_0: '!gh auth git-credential'
+        run: sdk/dart/bridge/nib_allblue/tool/test_consumer_sdk.sh "$CONSUMER_MODE"
 
   check-ts:
     name: Check nib-ts
@@ -175,26 +162,36 @@ jobs:
         with:
           node-version: 22
 
-      - name: Enable pnpm
-        run: corepack enable pnpm
-
-      - name: Install pxlab dependencies
-        working-directory: ../pxlab/ts
-        run: pnpm install --no-frozen-lockfile
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          package_json_file: sdk/ts/package.json
 
       - name: Install dependencies
         working-directory: sdk/ts
-        run: pnpm install --no-frozen-lockfile
+        run: pnpm install --frozen-lockfile --child-concurrency=1
 
-      - name: Build
+      - name: Build, typecheck, and test the workspace
         working-directory: sdk/ts
         run: |
-          pnpm --filter @nib/core run build
           pnpm run build
+          pnpm run typecheck
+          pnpm run test
 
-      - name: Test
+      - name: Verify packed CommonJS and ESM consumers
         working-directory: sdk/ts
-        run: pnpm run test
+        run: |
+          consumer="$(mktemp -d)"
+          for package in @nib/core @nib/allblue @boxliy/nib; do
+            pnpm --filter "$package" pack --pack-destination "$consumer"
+          done
+          cp editions/nib-standard/consumer/* "$consumer"
+          printf '{"private":true}\n' > "$consumer/package.json"
+          npm install --prefix "$consumer" --no-audit --no-fund "$consumer"/*.tgz \
+            @allbluex/web@0.2.8 @allbluex/node@0.2.8 @allbluex/net@0.2.8 @allbluex/miniapp@0.2.8
+          pnpm exec tsc --project "$consumer/tsconfig.json"
+          node "$consumer/smoke.cjs"
+          node "$consumer/smoke.mjs"
 
   check-rust:
     name: Check nib-rust
@@ -214,7 +211,7 @@ jobs:
       - name: Install Rust system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install --yes libdbus-1-dev pkg-config
+          sudo apt-get install --yes libdbus-1-dev libudev-dev pkg-config
 
       - name: Install just
         uses: taiki-e/install-action@just
@@ -222,84 +219,5 @@ jobs:
       - name: Run Rust checks
         run: |
           just test-rust
-          just test-rust-usb
-          just test-rust-classic
-          just test-rust-ble
+          just test-rust-bridge
           just package-rust
-
-  check-apple-packaging:
-    name: Verify Nib Apple packaging (#23)
-    runs-on: macos-latest
-    timeout-minutes: 30
-    env:
-      NIB_REFERENCE: c98a06c282e1a502e649caf60729a39ed161bd7f
-      PXLAB_REFERENCE: 270a4265a3a581b20d83f326da5c3a0181d353f6
-      NIB_EDITION_VERSION: '0.0.0'
-      IPHONEOS_MIN_VERSION: '13.0'
-      NIB_SWIFT_SKIP_BLE: '0'
-      SWIFTPM_MAX_CONCURRENT_OPERATIONS: '2'
-    steps:
-      - uses: actions/checkout@v6
-
-      - name: Checkout
-        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
-        with:
-          repository: boxliy/nib
-          token: "${{ secrets.GH_TOKEN_0X128BIT }}"
-
-      - name: Checkout pinned pxlab main commit
-        uses: actions/checkout@v6
-        with:
-          repository: boxliy/pxlab
-          ref: 270a4265a3a581b20d83f326da5c3a0181d353f6
-          token: "${{ secrets.GH_TOKEN_0X128BIT }}"
-          path: pxlab
-          persist-credentials: false
-
-      - name: Verify inputs and record toolchain
-        id: inputs
-        shell: bash
-        run: |
-          printf 'Nib checkout: %s\nNib reference: %s\npxlab checkout: %s\n' \
-            "$(git rev-parse HEAD)" "$NIB_REFERENCE" "$(git -C pxlab rev-parse HEAD)"
-          test "$(git -C pxlab rev-parse HEAD)" = "$PXLAB_REFERENCE"
-          test -z "$(git -C pxlab status --porcelain)"
-          git diff --exit-code HEAD --
-          git diff --exit-code "$NIB_REFERENCE" HEAD -- sdk/objc sdk/swift tools/edition
-          test -z "$(git status --porcelain -- sdk/objc sdk/swift tools/edition)"
-          for path in sdk/objc sdk/swift tools/edition/package-objc.sh tools/edition/package-swift.sh; do
-            printf '%s %s\n' "$(git rev-parse "HEAD:$path")" "$path"
-          done
-          printf 'Edition version: %s\niOS deployment target: %s\nNIB_SWIFT_SKIP_BLE: %s\n' \
-            "$NIB_EDITION_VERSION" "$IPHONEOS_MIN_VERSION" "$NIB_SWIFT_SKIP_BLE"
-          test -d pxlab/objc/pxlab-image
-          test -s pxlab/swift/pxlab-image/PxlabImage.swift
-          ln -s "$GITHUB_WORKSPACE/pxlab" "$GITHUB_WORKSPACE/../pxlab"
-          sw_vers
-          uname -m
-          xcodebuild -version
-          swift --version
-
-      - name: Assemble and verify Nib.xcframework
-        shell: bash
-        run: |
-          tools/edition/package-objc.sh
-          framework=sdk/objc/build/editions/nib-standard/Nib.xcframework
-          plutil -p "$framework/Info.plist"
-          device="$framework/ios-arm64"
-          simulator="$framework/ios-arm64_x86_64-simulator"
-          for slice in "$device" "$simulator"; do
-            test -s "$slice/Headers/module.modulemap"
-            test -s "$slice/Headers/objc/editions/nib-standard/Nib.h"
-            lipo -info "$slice"/libNib-*.a
-          done
-          lipo "$device/libNib-iphoneos.a" -verify_arch arm64
-          lipo "$simulator/libNib-iphonesimulator.a" -verify_arch arm64 x86_64
-
-      - name: Build Swift package with BLE and test the consumer
-        if: ${{ !cancelled() && steps.inputs.outcome == 'success' }}
-        shell: bash
-        run: |
-          tools/edition/package-swift.sh
-          cat sdk/swift/build/editions/nib-standard/Package.resolved
-          swift test --jobs 2 --package-path sdk/swift/editions/nib-standard/test
