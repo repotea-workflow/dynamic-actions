@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "aae5c02b9989ba8a67958c7f38f8c838291649ea"
+  sha: "1be6776a89a3a7dbc332a5a878a688ce36457887"
   ref_type: "branch"
   ref_name: "feat/swan-1219-assembly"
-  run_id: 47578359934
+  run_id: 47582657641
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(swan): pin merged Nib 2.0 SDK"
+  message: "fix(swan): preserve hotspot reconnect and uncertain print receipts"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T22:42:25Z"
+  created_at: "2026-12-05T23:29:19Z"
