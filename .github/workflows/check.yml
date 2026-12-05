@@ -153,9 +153,10 @@ jobs:
           ref: main
           token: "${{ secrets.GH_TOKEN_0X128BIT }}"
           path: pxlab
+          persist-credentials: false
 
-      - name: Link pxlab workspace dependency
-        run: ln -s "$GITHUB_WORKSPACE/pxlab" "$GITHUB_WORKSPACE/../pxlab"
+      - name: Place pxlab beside Nib
+        run: mv "$GITHUB_WORKSPACE/pxlab" "$GITHUB_WORKSPACE/../pxlab"
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -221,3 +222,65 @@ jobs:
           just test-rust
           just test-rust-bridge
           just package-rust
+
+  check-swift-offline:
+    name: Check Swift offline edition
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/nib
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+
+      - name: Checkout pxlab
+        uses: actions/checkout@v6
+        with:
+          repository: boxliy/pxlab
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: main
+          path: pxlab
+          persist-credentials: false
+
+      - name: Install just
+        uses: taiki-e/install-action@just
+
+      - name: Test the Swift Linux offline edition
+        env:
+          NIB_PXLAB_DIR: ${{ github.workspace }}/pxlab
+        run: just package-swift-docker
+
+  check-apple-consumers:
+    name: Check Apple consumers
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/nib
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+
+      - name: Checkout pxlab
+        uses: actions/checkout@v6
+        with:
+          repository: boxliy/pxlab
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: main
+          path: pxlab
+          persist-credentials: false
+
+      - name: Test Objective-C and mixed Swift/Objective-C linkage
+        env:
+          PXLAB_IMAGE_DIR: ${{ github.workspace }}/pxlab/objc/pxlab-image
+        run: tools/edition/test-objc-bridges.sh
+
+      - name: Test Swift core and Apple bridge
+        env:
+          NIB_PXLAB_DIR: ${{ github.workspace }}/pxlab
+        run: tools/edition/package-swift.sh

@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "0459ac79e28aa94c3782d0398139910bdf6f6bba"
+  sha: "f129e676eff963658822ddd1353013fe98a84ce5"
   ref_type: "branch"
   ref_name: "feat/nib-2.0-allblue-028"
-  run_id: 47559578250
+  run_id: 47560019121
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): authenticate Apple Pxlab checkout"
+  message: "fix(ci): run SDK consumers with supported tools and checkout access"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T19:26:17Z"
+  created_at: "2026-12-05T19:31:04Z"
