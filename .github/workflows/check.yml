@@ -102,6 +102,8 @@ jobs:
         include:
           - flutter: "3.35.0"
             mode: "--floor"
+          - flutter: "3.38.7"
+            mode: "--native-floor"
           - flutter: "3.47.4"
             mode: "--current"
     steps:
@@ -125,11 +127,7 @@ jobs:
           flutter-version: ${{ matrix.flutter }}
           channel: stable
 
-      - name: Enable native assets on Flutter 3.35.0
-        if: matrix.mode == '--floor'
-        run: flutter config --enable-native-assets
-
-      - name: Verify standalone Dart and Flutter consumers
+      - name: Check standalone Dart and Flutter consumers
         env:
           CONSUMER_MODE: ${{ matrix.mode }}
           GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}

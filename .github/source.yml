@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "f3453b98cbe607771f4b4da44b81b8d2c47c7fc5"
+  sha: "f360173e24bd16a95663b06d56205aa3662e1310"
   ref_type: "branch"
   ref_name: "feat/nib-2.0-allblue-028"
-  run_id: 47560888069
+  run_id: 47561732798
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): enable native assets on the Flutter floor"
+  message: "fix(ci): test native assets on supported Flutter releases"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T19:40:05Z"
+  created_at: "2026-12-05T19:48:59Z"
