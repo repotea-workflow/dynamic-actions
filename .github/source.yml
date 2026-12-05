@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "f360173e24bd16a95663b06d56205aa3662e1310"
+  sha: "0a264d1ce80ed1f71713dc3f8b7199db73154445"
   ref_type: "branch"
   ref_name: "feat/nib-2.0-allblue-028"
-  run_id: 47561732798
+  run_id: 47563206119
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): test native assets on supported Flutter releases"
+  message: "test(ci): run Apple bridge tests without private dependencies"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T19:48:59Z"
+  created_at: "2026-12-05T20:04:28Z"
