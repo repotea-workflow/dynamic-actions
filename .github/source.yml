@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "0a264d1ce80ed1f71713dc3f8b7199db73154445"
+  sha: "368e3214288199b4cb3648f4c9bbdd812b8abaee"
   ref_type: "branch"
   ref_name: "feat/nib-2.0-allblue-028"
-  run_id: 47563206119
+  run_id: 47566515446
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(ci): run Apple bridge tests without private dependencies"
+  message: "fix(sdk): fence expired transport operations before reuse"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T20:04:28Z"
+  created_at: "2026-12-05T20:37:55Z"
