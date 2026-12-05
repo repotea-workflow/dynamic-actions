@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4fdb023c672fdef15c3f889da8c6bd24a54b48b8"
+  sha: "9eb2de8b3013e6da8c4d6a0e8f22243ec924cfb6"
   ref_type: "branch"
   ref_name: "feat/aviary-1220-scheme-a-fonts"
-  run_id: 47571717700
+  run_id: 47576580910
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(swan): align host font fixtures with Scheme A"
+  message: "fix(swan): build font picker rows on demand"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T21:32:15Z"
+  created_at: "2026-12-05T22:23:19Z"
