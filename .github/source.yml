@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "f129e676eff963658822ddd1353013fe98a84ce5"
+  sha: "21b00bf7a5b2a8857e63737a563cdbffa4deb62b"
   ref_type: "branch"
   ref_name: "feat/nib-2.0-allblue-028"
-  run_id: 47560019121
+  run_id: 47560509984
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): run SDK consumers with supported tools and checkout access"
+  message: "fix(sdk): verify floor native assets and Apple linkage reliably"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T19:31:04Z"
+  created_at: "2026-12-05T19:36:03Z"
