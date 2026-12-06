@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "706ea69b9caa004e19dfec73aeb42a77bcb509b8"
+  sha: "cdf40a44894e8defec8168b8bca3d492d737e141"
   ref_type: "branch"
-  ref_name: "ao/pdf-preview/pdf-preview-performance"
-  run_id: 47676824907
+  ref_name: "ao/preview-latency/fix-image-editor-latency"
+  run_id: 47677332908
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(document-print): handle offset media and fence preview work"
+  message: "fix(image-print): satisfy preview cache analyzer lints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:04:14Z"
+  created_at: "2026-12-06T17:09:09Z"
