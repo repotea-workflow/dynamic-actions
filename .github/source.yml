@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "36b81e98a98da81ad16a98ee33627aaef16812ab"
+  sha: "0219ac86862ecf40924644fa83533638b7a9270b"
   ref_type: "branch"
-  ref_name: "ao/ocr-table-alignment/fix-table-alignment"
-  run_id: 47678896012
+  ref_name: "ao/density-zlib/fix-esc-print"
+  run_id: 47678961065
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): address table pagination and recognition review findings"
+  message: "fix(bluetooth): scope Apple BLE callbacks to their connection"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:24:19Z"
+  created_at: "2026-12-06T17:25:04Z"
