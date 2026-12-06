@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "d56c3317833123a1aedfc613d62f11f55634cc42"
+  sha: "2ec054c869161750648897700b611a8afa1c55bc"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47687328087
+  ref_name: "ao/wrong-question-print/wrong-question-assembly"
+  run_id: 47688041475
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): bound Bluetooth recovery and preserve ESC zlib raster bits (#496)\n\n* fix(print): bound Bluetooth recovery and preserve ESC zlib raster bits\n\n* fix(bluetooth): fence native recovery and bound disposal\n\n* test(print): await fake NIB teardown in widget tests\n\n* fix(bluetooth): scope Apple BLE callbacks to their connection\n\n* fix(bluetooth): retire link queues and use negotiated pacing\n\n* fix(print): classify writes interrupted by disconnect"
+  message: "fix(wrong-question): address worksheet print review findings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T18:46:54Z"
+  created_at: "2026-12-06T18:54:00Z"
