@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "162072f248fc778aa8931211cf30981d34df9a70"
+  sha: "dde566ad64616fdbc9ce34dd82ebe5809b97e658"
   ref_type: "branch"
   ref_name: "fix/hawk-renumber-duplicate-202612030002"
-  run_id: 47597930075
+  run_id: 47601563558
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): renumber unapplied legacy catalog migration"
+  message: "fix(hawk): update audited Rust dependencies\n\nResolve the six cargo audit findings within existing manifest ranges. SQLx 0.9.1 permits the patched libsqlite3-sys release."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T02:23:11Z"
+  created_at: "2026-12-06T03:06:51Z"
