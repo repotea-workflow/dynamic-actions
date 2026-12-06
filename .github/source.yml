@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "db742137491ed3546d8208d153e2b144c2515dd6"
+  sha: "cb99473d400f8fd17449db02f96016d79fd3d7d9"
   ref_type: "branch"
-  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47703680687
+  ref_name: "ao/wrong-question-print/wrong-question-assembly"
+  run_id: 47703748470
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): count outstanding status replies during recovery"
+  message: "fix(wrong-question): ignore isolated specks when trimming borders"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:24:29Z"
+  created_at: "2026-12-06T21:25:04Z"
