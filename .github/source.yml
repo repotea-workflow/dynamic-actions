@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "103c304f5e7eb1ead84232cc002ba84dfb3ef58b"
+  sha: "94122340af0a4eefcc23aa0e5b812929478abba9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46743649287
+  ref_name: "ao/density-zlib/fix-esc-print"
+  run_id: 47669942962
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(api): offload app password hashing from database transactions (#479)"
+  message: "fix(print): bound Bluetooth recovery and preserve ESC zlib raster bits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T20:58:29Z"
+  created_at: "2026-12-06T15:56:28Z"
