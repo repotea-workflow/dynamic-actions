@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d53773444772388be65834f0c703b0e30834c24a"
+  sha: "3bb84be2dd416585c7738e15cab6025e26915705"
   ref_type: "branch"
   ref_name: "feat/aviary-1225-open-font-languages"
-  run_id: 47636798112
+  run_id: 47642761167
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(fonts): open language tags to the platform catalog"
+  message: "feat(fonts): integrate Robin and Swan font catalog support"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T10:08:24Z"
+  created_at: "2026-12-06T11:14:56Z"
