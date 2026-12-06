@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "c84f3bffbd6f1a16c27199a4c9e1fd4de014cd0d"
+  sha: "a1e5bac4d749d3b6f740fa118489af6370ba9e52"
   ref_type: "branch"
-  ref_name: "feat/aviary-1231-swan-nib"
-  run_id: 47698710877
+  ref_name: "feat/aviary-1229-plan-b-pure-bcp47"
+  run_id: 47699287693
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): migrate Nib and prefer the Gradle mirror"
+  message: "feat(hawk): adopt pure BCP 47 font languages"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T20:36:59Z"
+  created_at: "2026-12-06T20:42:35Z"
