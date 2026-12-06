@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6961e270e9bbfcf98d158b70f3677558a67a5bb8"
+  sha: "a274b6304bbe80c06f61e8ffb7349b1f3a8a3c5d"
   ref_type: "branch"
-  ref_name: "ao/ocr-table-alignment/fix-table-alignment"
-  run_id: 47692730459
+  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
+  run_id: 47692837339
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): retain intact tables across combined prose edits"
+  message: "fix(print): serialize status probes and preserve v1 record sync"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:39:08Z"
+  created_at: "2026-12-06T19:40:16Z"
