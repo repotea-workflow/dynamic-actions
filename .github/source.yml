@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "5d03590e4bf10f6e72494e0877fe797a838ed72b"
+  sha: "e7b5feae92aceed029c9d1646bb5d7f6cdcd254e"
   ref_type: "branch"
   ref_name: "feat/allblue-0.2.9"
-  run_id: 47597176952
+  run_id: 47598546145
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(allblue): upgrade Nib SDKs to ALLBlue 0.2.9"
+  message: "refactor(ci): consolidate Nib checks in the dynamic workflow"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T02:14:35Z"
+  created_at: "2026-12-06T02:30:27Z"

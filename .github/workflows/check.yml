@@ -170,31 +170,8 @@ jobs:
         with:
           package_json_file: sdk/ts/package.json
 
-      - name: Install dependencies
-        working-directory: sdk/ts
-        run: pnpm install --frozen-lockfile --child-concurrency=1
-
-      - name: Build, typecheck, and test the workspace
-        working-directory: sdk/ts
-        run: |
-          pnpm run build
-          pnpm run typecheck
-          pnpm run test
-
-      - name: Verify packed CommonJS and ESM consumers
-        working-directory: sdk/ts
-        run: |
-          consumer="$(mktemp -d)"
-          for package in @nib/core @nib/allblue @boxliy/nib; do
-            pnpm --filter "$package" pack --pack-destination "$consumer"
-          done
-          cp editions/nib-standard/consumer/* "$consumer"
-          printf '{"private":true}\n' > "$consumer/package.json"
-          npm install --prefix "$consumer" --no-audit --no-fund "$consumer"/*.tgz \
-            @allbluex/web@0.2.9 @allbluex/node@0.2.9 @allbluex/net@0.2.9 @allbluex/miniapp@0.2.9
-          pnpm exec tsc --project "$consumer/tsconfig.json"
-          node "$consumer/smoke.cjs"
-          node "$consumer/smoke.mjs"
+      - name: Verify the TypeScript workspace and packed consumers
+        run: tools/edition/package-ts.sh --verify
 
   check-rust:
     name: Check nib-rust
@@ -220,10 +197,7 @@ jobs:
         uses: taiki-e/install-action@just
 
       - name: Run Rust checks
-        run: |
-          just test-rust
-          just test-rust-bridge
-          just package-rust
+        run: just test-rust test-rust-bridge package-rust
 
   check-swift-offline:
     name: Check Swift offline edition
@@ -255,7 +229,23 @@ jobs:
           NIB_PXLAB_DIR: ${{ github.workspace }}/pxlab
         run: just package-swift-docker
 
-  check-apple-consumers:
+  check-allblue-abi:
+    name: Check ALLBlue C ABI
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/nib
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+
+      - name: Verify release headers, symbols, and loopback
+        run: python3 tools/edition/test-objc-allblue.py --download
+
+  check-apple:
     name: Check Apple consumers
     runs-on: macos-latest
     timeout-minutes: 20
