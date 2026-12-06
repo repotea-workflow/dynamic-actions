@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5d690d74c1e7383b14d5ed27e3162b1d6b8594fa"
+  sha: "3a75def00f7d9585434658f09144dd70de86ef4e"
   ref_type: "branch"
   ref_name: "feat/aviary-1226-device-product-media"
-  run_id: 47658627519
+  run_id: 47668013699
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): add device product media"
+  message: "feat(devices): integrate product media across Hawk, Robin, and Swan"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T14:04:32Z"
+  created_at: "2026-12-06T15:37:13Z"
