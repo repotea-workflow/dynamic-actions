@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "1be6776a89a3a7dbc332a5a878a688ce36457887"
+  sha: "162072f248fc778aa8931211cf30981d34df9a70"
   ref_type: "branch"
-  ref_name: "feat/swan-1219-assembly"
-  run_id: 47582657641
+  ref_name: "fix/hawk-renumber-duplicate-202612030002"
+  run_id: 47597930075
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): preserve hotspot reconnect and uncertain print receipts"
+  message: "fix(hawk): renumber unapplied legacy catalog migration"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T23:29:19Z"
+  created_at: "2026-12-06T02:23:11Z"
