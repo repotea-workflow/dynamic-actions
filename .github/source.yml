@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "e54ded9fe487ae0d80c4f0051cd43c74372a1227"
+  sha: "8b181ad04ef36a443b935fe2716b3e1c2d2d6ded"
   ref_type: "branch"
-  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47718255214
+  ref_name: "ao/document-enhancement/fix-adaptive-document-enhancement"
+  run_id: 47718635807
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): settle status replies promptly without clearing debt"
+  message: "fix(image-print): keep document enhancement interactive"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T23:47:29Z"
+  created_at: "2026-12-06T23:51:15Z"
