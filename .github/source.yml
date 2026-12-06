@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "0265d0b26a73c4b2206596a511e32069ad75ade0"
+  sha: "e54ded9fe487ae0d80c4f0051cd43c74372a1227"
   ref_type: "branch"
   ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47715476223
+  run_id: 47718255214
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(print): remove redundant fixture null assertions"
+  message: "fix(print): settle status replies promptly without clearing debt"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T23:19:23Z"
+  created_at: "2026-12-06T23:47:29Z"
