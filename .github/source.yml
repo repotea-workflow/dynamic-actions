@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d418e2c84272a18be803cbd8f76e6fc481a03d5a"
+  sha: "fb7ae7d2f74ea019e3b63f541c1f9cbff597956e"
   ref_type: "branch"
   ref_name: "feat/aviary-1229-plan-b-pure-bcp47"
-  run_id: 47707508213
+  run_id: 47713388778
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(fonts): integrate Hawk, Robin, and Swan language taxonomy"
+  message: "fix(fonts): reject bare Serbian and preserve historical filters"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T22:02:11Z"
+  created_at: "2026-12-06T22:59:32Z"
