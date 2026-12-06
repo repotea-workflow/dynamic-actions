@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "cdf40a44894e8defec8168b8bca3d492d737e141"
+  sha: "27f7b81715214e22e73ef976addc444d6d472021"
   ref_type: "branch"
-  ref_name: "ao/preview-latency/fix-image-editor-latency"
-  run_id: 47677332908
+  ref_name: "main"
+  run_id: 47677665913
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): satisfy preview cache analyzer lints"
+  message: "fix(mobile): restore editable templates and white print previews (#498)\n\n* fix(mobile): restore editable templates and white print previews\n\n* fix(mobile): reject local image paths in public templates"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:09:09Z"
+  created_at: "2026-12-06T17:12:19Z"
