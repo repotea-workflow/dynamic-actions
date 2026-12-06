@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6eb682ea0ef7375023c2fa01bad98f1476f005ad"
+  sha: "76f208dce6c566b20f26c30dc9a07deb18b02f45"
   ref_type: "branch"
-  ref_name: "fix/handwriting-removal"
-  run_id: 47707284528
+  ref_name: "ao/wrong-question-print/wrong-question-assembly"
+  run_id: 47707884371
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): recover jobs encoded by legacy app versions"
+  message: "fix(wrong-question): preserve thin strokes in dark headers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T22:00:00Z"
+  created_at: "2026-12-06T22:05:31Z"
