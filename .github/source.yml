@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "a3fd8e64a26367bf9d96e9009e415e85425fdeee"
+  sha: "feff6b96df4f3a3cb4ffbedd4f1cd6ed6b522a95"
   ref_type: "branch"
-  ref_name: "ao/wrong-question-print/wrong-question-assembly"
-  run_id: 47689607927
-  run_attempt: 1
+  ref_name: "ao/sms-password-reset/fix-verified-recovery"
+  run_id: 47688522794
+  run_attempt: 2
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(print): preserve unsupported history during asset reconciliation"
+  message: "fix(auth): throttle and equalize phone sign-in failures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:09:03Z"
+  created_at: "2026-12-06T19:10:03Z"
