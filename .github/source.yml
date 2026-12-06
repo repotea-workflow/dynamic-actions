@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "05dbfe0b2c907a7a90c0299638f76803f5f4bcf4"
+  sha: "6eb682ea0ef7375023c2fa01bad98f1476f005ad"
   ref_type: "branch"
-  ref_name: "ao/printer-switch-width/fix/paper-specs-and-width"
-  run_id: 47707003983
+  ref_name: "fix/handwriting-removal"
+  run_id: 47707284528
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(device): resolve M325F aliases by Bluetooth transport"
+  message: "fix(image-print): recover jobs encoded by legacy app versions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:57:04Z"
+  created_at: "2026-12-06T22:00:00Z"
