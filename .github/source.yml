@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4ac93cd34d16fdfe0f83005d0ad9d42cac743029"
+  sha: "cde577082a62a1c1a41e5da03a8335b3a5c758e4"
   ref_type: "branch"
-  ref_name: "fix/hawk-renumber-duplicate-202612030002"
-  run_id: 47606277710
+  ref_name: "main"
+  run_id: 47609736396
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): connect Hawk migrator to hosted PostgreSQL"
+  message: "fix(hawk): renumber unapplied duplicate migration 202612030001_drop_legacy_native_catalog to 202612030002 (#1223)\n\n* fix(hawk): renumber unapplied legacy catalog migration\n\n* fix(hawk): update audited Rust dependencies\n\nResolve the six cargo audit findings within existing manifest ranges. SQLx 0.9.1 permits the patched libsqlite3-sys release.\n\n* fix(ci): connect Hawk migrator to hosted PostgreSQL\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T04:03:32Z"
+  created_at: "2026-12-06T04:45:31Z"
