@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "ab7fa132296ead2b9828c5ed5b84f2c681529d3f"
+  sha: "b7fb9e29bbd389163fffd6d20eb0ef0bd9674c2c"
   ref_type: "branch"
-  ref_name: "fix/handwriting-removal"
-  run_id: 47704464844
+  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
+  run_id: 47706989196
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): guard handwriting bounds and recovered edits"
+  message: "fix(print): recover status polling after sustained timeouts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:32:03Z"
+  created_at: "2026-12-06T21:56:55Z"
