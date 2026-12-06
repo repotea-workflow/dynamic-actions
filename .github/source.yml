@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "fa19203524428fd17384cbb2358517f5a19ebc01"
+  sha: "3bfbc91cc72cd41f96849af13c3c34e2c45f907a"
   ref_type: "branch"
-  ref_name: "feat/aviary-1226-device-product-media"
-  run_id: 47689581937
+  ref_name: "main"
+  run_id: 47694617517
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(robin): allow the Astryx source scan to finish on CI"
+  message: "feat(hawk): add device product media (#1228)\n\n* feat(hawk): add device product media\n\n* feat(robin): manage device product media\n\n* feat(swan): show assigned printer product thumbnails\n\n* fix(devices): address product media review findings\n\n* fix(robin): deduplicate the promoted cover across the drawer\n\n* test(robin): allow the Astryx source scan to finish on CI\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T19:08:47Z"
+  created_at: "2026-12-06T19:58:08Z"
