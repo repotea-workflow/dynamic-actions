@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "d20a5526d96976bcf68f23d8130d045ea394f29e"
+  sha: "67e32536b2d31eb32429df5562370ff6e695bff3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47711506621
+  ref_name: "ao/document-enhancement/fix-adaptive-document-enhancement"
+  run_id: 47713663137
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Convert wrong-question scans into crisp printable worksheets (#502)\n\n* fix(wrong-question): assemble scanned questions into crisp print sheets\n\n* fix(wrong-question): address worksheet print review findings\n\n* test(print): preserve unsupported history during asset reconciliation\n\n* fix(wrong-question): preserve legacy history and refine photo recovery\n\n* fix(wrong-question): recover worksheet provenance and preserve photo headers\n\n* test(wrong-question): settle background OCR and preview teardown\n\n* fix(wrong-question): ignore isolated specks when trimming borders\n\n* fix(wrong-question): preserve thin strokes in dark headers"
+  message: "fix(image-print): preserve faint strokes in document enhancement"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T22:40:38Z"
+  created_at: "2026-12-06T23:02:04Z"
