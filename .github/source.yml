@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "76f208dce6c566b20f26c30dc9a07deb18b02f45"
+  sha: "1d8acc6d8c88fb5c07713a5515a941de9470c244"
   ref_type: "branch"
-  ref_name: "ao/wrong-question-print/wrong-question-assembly"
-  run_id: 47707884371
+  ref_name: "main"
+  run_id: 47709361317
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wrong-question): preserve thin strokes in dark headers"
+  message: "fix(print): sync Bluetooth paper specs and bound custom widths (#504)\n\n* fix(print): sync Bluetooth paper specs and bound custom widths\n\n* fix(print): address printer switching and paper bounds review\n\n* fix(print): preserve printer settings on compatible reconnects\n\n* fix(device): resolve M325F aliases by Bluetooth transport"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T22:05:31Z"
+  created_at: "2026-12-06T22:19:29Z"
