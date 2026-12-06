@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "0ad84274efe50acd5930e19f7dcf0b4fe703bf9f"
+  sha: "2fa8335804bd6bebdd63af83e4070942114eebdc"
   ref_type: "branch"
-  ref_name: "ao/wrong-question-print/wrong-question-assembly"
-  run_id: 47683986815
+  ref_name: "ao/density-zlib/fix-esc-print"
+  run_id: 47685157842
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wrong-question): assemble scanned questions into crisp print sheets"
+  message: "fix(print): classify writes interrupted by disconnect"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T18:14:28Z"
+  created_at: "2026-12-06T18:25:30Z"
