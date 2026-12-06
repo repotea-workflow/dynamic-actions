@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "04cb396c128416a405216a821feed9a8b3e42d23"
+  sha: "3fd0e6caefb4c3dd88d021c440b4ea274b00b8e1"
   ref_type: "branch"
-  ref_name: "fix/handwriting-removal"
-  run_id: 47693609885
+  ref_name: "ao/wrong-question-print/wrong-question-assembly"
+  run_id: 47693769358
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): recover handwriting cleanup after provider failure"
+  message: "fix(wrong-question): preserve legacy history and refine photo recovery"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:47:54Z"
+  created_at: "2026-12-06T19:49:29Z"
