@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "e01978fbdacd92862a8a28e5ad88b0f513a4d63c"
+  sha: "df70e9e6116648e76f8ebc2c7003562775fa2496"
   ref_type: "branch"
-  ref_name: "ao/printer-switch-width/fix/paper-specs-and-width"
-  run_id: 47694960158
+  ref_name: "main"
+  run_id: 47695814000
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(print): sync gprinter main and resolve translations"
+  message: "Preserve local OCR table alignment in results and print (#500)\n\n* fix(ocr): preserve local table columns and print layout\n\n* fix(ocr): address table pagination and recognition review findings\n\n* fix(ocr): bind table edits and preserve print prose alignment\n\n* fix(ocr): retain intact recognized grids during prose edits\n\n* fix(ocr): invalidate table bindings at edited ranges\n\n* fix(ocr): retain intact tables across combined prose edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T20:01:23Z"
+  created_at: "2026-12-06T20:09:39Z"
