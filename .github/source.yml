@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d3dc322d3f670547ec98da4613c520d8a35bf440"
+  sha: "2798648eafed9c8e2261708012020c250bd5055b"
   ref_type: "branch"
-  ref_name: "feat/aviary-1231-swan-nib"
-  run_id: 47702494012
+  ref_name: "main"
+  run_id: 47707479612
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "ci(swan): expose Gradle mirror diagnostics in APK builds"
+  message: "feat(swan): adopt direct ALLBlue through Nib core and prefer the Gradle mirror (#1232)\n\n* feat(swan): migrate Nib and prefer the Gradle mirror\n\n* ci(swan): expose Gradle mirror diagnostics in APK builds\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T21:13:20Z"
+  created_at: "2026-12-06T22:01:49Z"
