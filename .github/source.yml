@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "a274b6304bbe80c06f61e8ffb7349b1f3a8a3c5d"
+  sha: "04cb396c128416a405216a821feed9a8b3e42d23"
   ref_type: "branch"
-  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47692837339
+  ref_name: "fix/handwriting-removal"
+  run_id: 47693609885
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): serialize status probes and preserve v1 record sync"
+  message: "fix(image-print): recover handwriting cleanup after provider failure"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:40:16Z"
+  created_at: "2026-12-06T19:47:54Z"
