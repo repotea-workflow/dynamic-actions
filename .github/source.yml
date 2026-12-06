@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "f4f7faa82479b4ace28ff400cd163d43f7c4aa67"
+  sha: "ab7fa132296ead2b9828c5ed5b84f2c681529d3f"
   ref_type: "branch"
-  ref_name: "ao/printer-switch-width/fix/paper-specs-and-width"
-  run_id: 47704131213
+  ref_name: "fix/handwriting-removal"
+  run_id: 47704464844
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): preserve printer settings on compatible reconnects"
+  message: "fix(image-print): guard handwriting bounds and recovered edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:28:56Z"
+  created_at: "2026-12-06T21:32:03Z"
