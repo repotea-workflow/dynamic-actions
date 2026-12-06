@@ -191,7 +191,7 @@ jobs:
           cp editions/nib-standard/consumer/* "$consumer"
           printf '{"private":true}\n' > "$consumer/package.json"
           npm install --prefix "$consumer" --no-audit --no-fund "$consumer"/*.tgz \
-            @allbluex/web@0.2.8 @allbluex/node@0.2.8 @allbluex/net@0.2.8 @allbluex/miniapp@0.2.8
+            @allbluex/web@0.2.9 @allbluex/node@0.2.9 @allbluex/net@0.2.9 @allbluex/miniapp@0.2.9
           pnpm exec tsc --project "$consumer/tsconfig.json"
           node "$consumer/smoke.cjs"
           node "$consumer/smoke.mjs"
