@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "fd54cf86086c9c8d2b8c284ed495dc68750b47d9"
+  sha: "7e69e6f0e9b7f2c612a1258ae4f7201cf7b51518"
   ref_type: "branch"
-  ref_name: "feat/aviary-1220-scheme-a-fonts"
-  run_id: 47619982131
+  ref_name: "main"
+  run_id: 47629478841
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(aviary): merge main into Scheme A font integration"
+  message: "feat!: adopt Scheme A orthogonal Data Regions x Font Languages model across Hawk, Robin, and Swan (#1221)\n\n* feat(hawk): replace font categories with language tags\n\n* feat(robin): manage font languages independently of regions\n\n* test(robin): exercise font language drafts in isolation\n\n* feat(swan): browse eligible fonts by language\n\n* fix(management-api): drop retired font category client\n\n* test(robin): verify font language browser workflows\n\n* test(swan): align host font fixtures with Scheme A\n\n* fix(swan): build font picker rows on demand\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T06:51:45Z"
+  created_at: "2026-12-06T08:45:16Z"
