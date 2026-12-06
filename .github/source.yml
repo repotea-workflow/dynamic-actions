@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "2fa8335804bd6bebdd63af83e4070942114eebdc"
+  sha: "aa1b03ae307130b7647e4d3864595df926ed9908"
   ref_type: "branch"
-  ref_name: "ao/density-zlib/fix-esc-print"
-  run_id: 47685157842
+  ref_name: "ao/preview-latency/fix-image-editor-latency"
+  run_id: 47685280160
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): classify writes interrupted by disconnect"
+  message: "fix(image-print): preserve pixels when rotating sampled crops"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T18:25:30Z"
+  created_at: "2026-12-06T18:26:40Z"
