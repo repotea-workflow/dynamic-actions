@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a458bbf9841d0d782319fcad103864d8c3f6f99b"
+  sha: "6dbbca7f36e921e337c12f54fc8d35950b8ff7a1"
   ref_type: "branch"
   ref_name: "feat/aviary-1226-device-product-media"
-  run_id: 47674978422
-  run_attempt: 3
+  run_id: 47687298098
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(devices): address product media review findings"
+  message: "fix(robin): deduplicate the promoted cover across the drawer"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T17:25:02Z"
+  created_at: "2026-12-06T18:46:33Z"
