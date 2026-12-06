@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/centralis"
   repository_id: 1306519839
-  sha: "a66ae5a616feb4e71cb6e19b2a00e8b3d64944a6"
+  sha: "45ce9e3631a6e5c03b7fdb723e8297f60576584a"
   ref_type: "branch"
-  ref_name: "feat/centralis-9-nib2-allblue-028"
-  run_id: 47581818125
-  run_attempt: 2
+  ref_name: "main"
+  run_id: 47587754562
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(sdk): explain licensed Nib access and delivery"
+  message: "docs(sdk): migrate to Nib 2.0 and ALLBlue 0.2.8 (#10)\n\n* docs(sdk): migrate to Nib 2.0 and ALLBlue 0.2.8\n\n* docs(sdk): pin examples to merged Nib 2.0 source\n\n* fix(docs): address Nib SDK migration review\n\n* docs(sdk): explain licensed Nib access and delivery\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-05T23:24:33Z"
+  created_at: "2026-12-06T00:26:35Z"
