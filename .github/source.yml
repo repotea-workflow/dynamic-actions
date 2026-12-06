@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "67e32536b2d31eb32429df5562370ff6e695bff3"
+  sha: "8b56fde1cafe8f60309f0aac9980aa2270ac3493"
   ref_type: "branch"
-  ref_name: "ao/document-enhancement/fix-adaptive-document-enhancement"
-  run_id: 47713663137
+  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
+  run_id: 47715288064
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): preserve faint strokes in document enhancement"
+  message: "test(print): declare worksheet media on the printer fixture"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T23:02:04Z"
+  created_at: "2026-12-06T23:17:33Z"
