@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "feff6b96df4f3a3cb4ffbedd4f1cd6ed6b522a95"
+  sha: "2afda2abfeac3f209a699af7b5c36e44cb64c59e"
   ref_type: "branch"
-  ref_name: "ao/sms-password-reset/fix-verified-recovery"
-  run_id: 47688522794
-  run_attempt: 2
+  ref_name: "main"
+  run_id: 47690634906
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): throttle and equalize phone sign-in failures"
+  message: "fix(image-print): keep preview interactive during photo edits (#497)\n\n* fix(image-print): keep preview interactive during photo edits\n\n* fix(image-print): address filtered preview and geometry regressions\n\n* fix(image-print): satisfy preview cache analyzer lints\n\n* fix(image-print): align preview frames and preserve legacy edits\n\n* fix(image-print): preserve pixels when rotating sampled crops\n\n* perf(image-print): render exact preview crops in one copy\n\n* fix(image-print): preserve animated PNG preview frames"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:10:03Z"
+  created_at: "2026-12-06T19:18:46Z"
