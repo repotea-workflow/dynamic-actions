@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "cb99473d400f8fd17449db02f96016d79fd3d7d9"
+  sha: "f4f7faa82479b4ace28ff400cd163d43f7c4aa67"
   ref_type: "branch"
-  ref_name: "ao/wrong-question-print/wrong-question-assembly"
-  run_id: 47703748470
+  ref_name: "ao/printer-switch-width/fix/paper-specs-and-width"
+  run_id: 47704131213
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wrong-question): ignore isolated specks when trimming borders"
+  message: "fix(print): preserve printer settings on compatible reconnects"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:25:04Z"
+  created_at: "2026-12-06T21:28:56Z"
