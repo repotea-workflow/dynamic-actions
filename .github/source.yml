@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "b7fb9e29bbd389163fffd6d20eb0ef0bd9674c2c"
+  sha: "05dbfe0b2c907a7a90c0299638f76803f5f4bcf4"
   ref_type: "branch"
-  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47706989196
+  ref_name: "ao/printer-switch-width/fix/paper-specs-and-width"
+  run_id: 47707003983
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): recover status polling after sustained timeouts"
+  message: "fix(device): resolve M325F aliases by Bluetooth transport"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T21:56:55Z"
+  created_at: "2026-12-06T21:57:04Z"
