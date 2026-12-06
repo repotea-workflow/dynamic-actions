@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "94122340af0a4eefcc23aa0e5b812929478abba9"
+  sha: "bd98c3c62eb1ac8bb5aec91ca15a3547e10eb546"
   ref_type: "branch"
-  ref_name: "ao/density-zlib/fix-esc-print"
-  run_id: 47669942962
+  ref_name: "ao/preview-latency/fix-image-editor-latency"
+  run_id: 47670404317
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): bound Bluetooth recovery and preserve ESC zlib raster bits"
+  message: "fix(image-print): keep preview interactive during photo edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T15:56:28Z"
+  created_at: "2026-12-06T16:01:14Z"
