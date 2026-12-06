@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "fb7ae7d2f74ea019e3b63f541c1f9cbff597956e"
+  sha: "4743bf5c700da01f351ed9fc7f19eef89ce0324d"
   ref_type: "branch"
-  ref_name: "feat/aviary-1229-plan-b-pure-bcp47"
-  run_id: 47713388778
+  ref_name: "main"
+  run_id: 47719084540
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(fonts): reject bare Serbian and preserve historical filters"
+  message: "feat(hawk): adopt pure BCP 47 font languages (#1233)\n\n* feat(hawk): adopt pure BCP 47 font languages\n\n* feat(robin): adopt pure BCP 47 font language controls\n\n* fix(swan): prefer Serbian scripts in the font picker\n\n* fix(fonts): reject bare Serbian and preserve historical filters\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T22:59:32Z"
+  created_at: "2026-12-06T23:55:54Z"
