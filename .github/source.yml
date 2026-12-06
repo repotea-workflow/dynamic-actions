@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "f29621ccb196cbf35ed955429331562c38dfb798"
+  sha: "e0724b7f691e607b84ebe0d349fb6a69e78cae67"
   ref_type: "branch"
-  ref_name: "ao/preview-latency/fix-image-editor-latency"
-  run_id: 47686300903
+  ref_name: "ao/ocr-table-alignment/fix-table-alignment"
+  run_id: 47686310214
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "perf(image-print): render exact preview crops in one copy"
+  message: "fix(ocr): retain intact recognized grids during prose edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T18:36:35Z"
+  created_at: "2026-12-06T18:36:38Z"
