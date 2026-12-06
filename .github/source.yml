@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "c8f3ca9a82e50d1eaeb57d342714307209b671c9"
+  sha: "3a141efe5b129964211436b911806b95d4645f00"
   ref_type: "branch"
-  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47699555330
+  ref_name: "ao/printer-switch-width/fix/paper-specs-and-width"
+  run_id: 47699879823
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): confirm recovered status replies and resume idle polling"
+  message: "chore(print): sync gprinter main before re-review"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T20:45:15Z"
+  created_at: "2026-12-06T20:48:23Z"
