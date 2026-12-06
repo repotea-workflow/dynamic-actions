@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "baa3f813d2c27a7b04312770770ba46b2bf050cc"
+  sha: "51d33ba6610658f7339333d8c731d20f2baa0968"
   ref_type: "branch"
-  ref_name: "feat/aviary-1225-open-font-languages"
-  run_id: 47649124385
+  ref_name: "main"
+  run_id: 47653338616
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(fonts): align Swan language filtering and Hawk DB coverage"
+  message: "feat(fonts): open font languages to the platform catalog (#1227)\n\n* feat(fonts): open language tags to the platform catalog\n\n* feat(swan): support open font catalog languages\n\n* feat(robin): use the platform font language catalog\n\n* fix(fonts): align Swan language filtering and Hawk DB coverage\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T12:25:10Z"
+  created_at: "2026-12-06T13:10:03Z"
