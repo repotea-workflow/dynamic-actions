@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "723b81fd835f703bbe2703446d27f0200b7e6018"
+  sha: "f093d1a6a16ec7938da073f2148dc81b272330ba"
   ref_type: "branch"
-  ref_name: "ao/preview-latency/fix-image-editor-latency"
-  run_id: 47681296031
+  ref_name: "ao/sms-password-reset/fix-verified-recovery"
+  run_id: 47682258961
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): align preview frames and preserve legacy edits"
+  message: "fix(auth): support verified SMS password recovery"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:48:11Z"
+  created_at: "2026-12-06T17:57:55Z"
