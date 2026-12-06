@@ -64,9 +64,19 @@ jobs:
       - name: Run Flutter tests
         working-directory: waterfowl
         run: dart tool/develop.dart test
+      - name: Set up Gradle caching for the Flutter wrapper
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: ${{ github.ref_name != 'boxliy/aviary' }}
+      - name: Install the Gradle repository policy
+        run: |
+          gradle_home="${GRADLE_USER_HOME:-$HOME/.gradle}"
+          install -D -m 644 .github/ci/gradle-mirror.init.gradle "$gradle_home/init.d/swan-mirror.init.gradle"
+          printf '\norg.gradle.workers.max=2\norg.gradle.daemon=false\n' >> "$gradle_home/gradle.properties"
+      # Verbose Flutter output exposes Gradle repository audits and HTTP retries.
       - name: Build Android APK
         working-directory: waterfowl/apps/swan
-        run: flutter build apk --debug --no-pub
+        run: flutter --verbose build apk --debug --no-pub
       - name: Verify Android APK 16KB ELF & ZIP alignment
         working-directory: waterfowl
         run: dart run tools/swan_build/bin/verify_android_16kb.dart --require-lib libsqlite3.so apps/swan/build/app/outputs/flutter-apk/app-debug.apk
