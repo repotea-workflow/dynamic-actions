@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "27f7b81715214e22e73ef976addc444d6d472021"
+  sha: "36b81e98a98da81ad16a98ee33627aaef16812ab"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47677665913
+  ref_name: "ao/ocr-table-alignment/fix-table-alignment"
+  run_id: 47678896012
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): restore editable templates and white print previews (#498)\n\n* fix(mobile): restore editable templates and white print previews\n\n* fix(mobile): reject local image paths in public templates"
+  message: "fix(ocr): address table pagination and recognition review findings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T17:12:19Z"
+  created_at: "2026-12-06T17:24:19Z"
