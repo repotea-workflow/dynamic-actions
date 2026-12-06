@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "4b43209d33bb3f2a8e4666fa4a945a81a9e2cca3"
+  sha: "fd51371a66b19fa01bffb2620b9d9f330c5da220"
   ref_type: "branch"
-  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47696745181
+  ref_name: "ao/wrong-question-print/wrong-question-assembly"
+  run_id: 47698284605
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): recover status probes and hydrate cached outcomes"
+  message: "fix(wrong-question): recover worksheet provenance and preserve photo headers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T20:18:03Z"
+  created_at: "2026-12-06T20:32:51Z"

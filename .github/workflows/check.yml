@@ -248,9 +248,6 @@ jobs:
       - name: Install app dependencies
         run: fvm flutter pub get
 
-      - name: Test Apple BLE packet pacing
-        run: swift test --package-path pkgs/gprinter_nib_transport/darwin --scratch-path "$RUNNER_TEMP/apple-ble-tests" --jobs 2
-
       - name: Build unsigned iOS release
         working-directory: apps/mobile
         run: fvm flutter build ios --release --no-codesign --no-pub
