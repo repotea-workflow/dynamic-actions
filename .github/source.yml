@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "8b56fde1cafe8f60309f0aac9980aa2270ac3493"
+  sha: "0265d0b26a73c4b2206596a511e32069ad75ade0"
   ref_type: "branch"
   ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47715288064
+  run_id: 47715476223
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(print): declare worksheet media on the printer fixture"
+  message: "test(print): remove redundant fixture null assertions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T23:17:33Z"
+  created_at: "2026-12-06T23:19:23Z"
