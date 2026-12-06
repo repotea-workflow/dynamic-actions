@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "f5c7d17d6c69acedac6c7ded58a65d5de234d165"
+  sha: "e0ed10e12505e7348fea5778ad279f036c0e8b7c"
   ref_type: "branch"
   ref_name: "feat/nib-64-remove-bridges-direct-allblue"
-  run_id: 47682411284
+  run_id: 47682901299
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ci): verify direct ALLBlue SDK editions"
+  message: "fix(ci): read Apple linker maps without UTF-8 decoding"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T17:59:29Z"
+  created_at: "2026-12-06T18:04:00Z"
