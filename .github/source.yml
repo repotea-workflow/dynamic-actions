@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "39d05f6681ff1d3161ad5b7fde9533729d72cc2d"
+  sha: "539eafbd50300a7d2caa17523ea5fd71e3d10b7e"
   ref_type: "branch"
-  ref_name: "feat/nib-64-remove-bridges-direct-allblue"
-  run_id: 47687494117
+  ref_name: "main"
+  run_id: 47693800963
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(sdk): verify receive capabilities and Gradle repository order"
+  message: "Integrate ALLBlue directly across Nib SDKs (#65)\n\n* feat(rust): bind Nib channels directly to ALLBlue\n\n* feat(dart): bind Nib channels directly to ALLBlue\n\n* feat(ts): bind Nib core directly to ALLBlue\n\nRefs #64.\n\n* feat(swift): bind NibCore directly to ALLBlue\n\n* feat(objc): bind ALLBlue directly from Nib core\n\n* feat(java): bind Nib channels directly to ALLBlue\n\n* feat(ci): verify direct ALLBlue SDK editions\n\n* fix(ci): read Apple linker maps without UTF-8 decoding\n\n* fix(ci): expose Maven and Gradle repository transfers\n\n* fix(sdk): verify receive capabilities and Gradle repository order\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T18:48:31Z"
+  created_at: "2026-12-06T19:49:52Z"
