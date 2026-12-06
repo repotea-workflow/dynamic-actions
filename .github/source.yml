@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6d0536d2251aca9a14257b5749fe1ea1d2f11805"
+  sha: "a3fd8e64a26367bf9d96e9009e415e85425fdeee"
   ref_type: "branch"
-  ref_name: "ao/print-outcomes/fix/print-attempt-outcomes"
-  run_id: 47689556443
+  ref_name: "ao/wrong-question-print/wrong-question-assembly"
+  run_id: 47689607927
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(print): expect one interruption label per attempt"
+  message: "test(print): preserve unsupported history during asset reconciliation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T19:08:31Z"
+  created_at: "2026-12-06T19:09:03Z"
