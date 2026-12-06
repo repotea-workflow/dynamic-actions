@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "3a141efe5b129964211436b911806b95d4645f00"
+  sha: "43b788b62a282ede84d80629b011472ae982e25d"
   ref_type: "branch"
-  ref_name: "ao/printer-switch-width/fix/paper-specs-and-width"
-  run_id: 47699879823
+  ref_name: "fix/handwriting-removal"
+  run_id: 47700532352
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(print): sync gprinter main before re-review"
+  message: "fix(image-print): align handwriting cleanup with print and review findings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T20:48:23Z"
+  created_at: "2026-12-06T20:54:44Z"
