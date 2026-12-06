@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/centralis"
   repository_id: 1306519839
-  sha: "4c49a40281f07486c71bbb4dc3cc859acdfae64a"
+  sha: "6aa3f5e8a4343a74b575903164df6668925369cb"
   ref_type: "branch"
-  ref_name: "feat/centralis-allblue-0.2.9"
-  run_id: 47601048004
+  ref_name: "main"
+  run_id: 47606832514
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(sdk): update Nib 2.0 SDK guides to ALLBlue 0.2.9"
+  message: "docs(sdk): update Nib 2.0 SDK guides to ALLBlue 0.2.9 (#11)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T03:00:48Z"
+  created_at: "2026-12-06T04:10:08Z"
