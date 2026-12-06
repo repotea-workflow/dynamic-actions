@@ -12,6 +12,8 @@ jobs:
   check-java:
     name: Check nib-java
     runs-on: ubuntu-latest
+    env:
+      MAVEN_ARGS: -B
     steps:
       - uses: actions/checkout@v6
 
@@ -38,12 +40,14 @@ jobs:
         with:
           distribution: temurin
           java-version: "8"
+          show-download-progress: true
 
       - name: Set up Java 17
         uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "17"
+          show-download-progress: true
 
       - name: Install Maven 3.9.11
         run: |
@@ -61,15 +65,15 @@ jobs:
         uses: actions/cache@v5
         with:
           path: ~/.m2/repository
-          key: maven-${{ runner.os }}-${{ hashFiles('sdk/java/**/pom.xml', 'pxlab/java/**/pom.xml', '.github/ci/maven-settings.xml') }}
-          restore-keys: maven-${{ runner.os }}-
+          key: nib-java-maven-${{ runner.os }}-${{ hashFiles('sdk/java/**/pom.xml', 'pxlab/java/**/pom.xml', '.github/ci/maven-settings.xml') }}
+          restore-keys: nib-java-maven-${{ runner.os }}-
 
       - name: Verify the Maven reactor
         env:
           MAVEN_SETTINGS_FILE: ${{ github.workspace }}/.github/ci/maven-settings.xml
         run: |
           bash .github/ci/retry-central.sh bash -ec '
-            mvn -B -T 1 -s "$MAVEN_SETTINGS_FILE" -f sdk/java/pom.xml clean verify
+            mvn -T 1 -s "$MAVEN_SETTINGS_FILE" -f sdk/java/pom.xml clean verify
           '
 
       - name: Stage a fresh local Maven repository for packaged consumers
@@ -98,6 +102,7 @@ jobs:
           init_dir="${GRADLE_USER_HOME:-$HOME/.gradle}/init.d"
           mkdir -p "$init_dir"
           install -m 644 .github/ci/gradle-mirror.init.gradle "$init_dir/nib-mirror.init.gradle"
+          printf '\norg.gradle.logging.level=info\n' >> "${GRADLE_USER_HOME:-$HOME/.gradle}/gradle.properties"
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v4
@@ -173,6 +178,7 @@ jobs:
           init_dir="${GRADLE_USER_HOME:-$HOME/.gradle}/init.d"
           mkdir -p "$init_dir"
           install -m 644 .github/ci/gradle-mirror.init.gradle "$init_dir/nib-mirror.init.gradle"
+          printf '\norg.gradle.logging.level=info\n' >> "${GRADLE_USER_HOME:-$HOME/.gradle}/gradle.properties"
 
       - name: Check standalone Dart and Flutter consumers
         env:

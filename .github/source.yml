@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "e0ed10e12505e7348fea5778ad279f036c0e8b7c"
+  sha: "f3af70727d7cef1f8c53a5aae030c17b8658e48f"
   ref_type: "branch"
   ref_name: "feat/nib-64-remove-bridges-direct-allblue"
-  run_id: 47682901299
+  run_id: 47683284585
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): read Apple linker maps without UTF-8 decoding"
+  message: "fix(ci): expose Maven and Gradle repository transfers"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T18:04:00Z"
+  created_at: "2026-12-06T18:07:40Z"
