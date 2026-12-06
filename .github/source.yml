@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a0176265211f2e649dc851482d1012f1f7857095"
+  sha: "4ac93cd34d16fdfe0f83005d0ad9d42cac743029"
   ref_type: "branch"
-  ref_name: "feat/swan-1219-assembly"
-  run_id: 47602538520
+  ref_name: "fix/hawk-renumber-duplicate-202612030002"
+  run_id: 47606277710
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(swan): upgrade ALLBlue to 0.2.9"
+  message: "fix(ci): connect Hawk migrator to hosted PostgreSQL"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T03:18:21Z"
+  created_at: "2026-12-06T04:03:32Z"
