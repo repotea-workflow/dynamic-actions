@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "eba3cf06cf98a1cfe40d8df18ebb103fb1c84622"
+  sha: "d20a5526d96976bcf68f23d8130d045ea394f29e"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47710259190
+  run_id: 47711506621
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): recover handwriting cleanup after provider failure (#505)\n\n* fix(image-print): recover handwriting cleanup after provider failure\n\n* fix(image-print): align handwriting cleanup with print and review findings\n\n* fix(image-print): guard handwriting bounds and recovered edits\n\n* fix(image-print): recover jobs encoded by legacy app versions"
+  message: "Convert wrong-question scans into crisp printable worksheets (#502)\n\n* fix(wrong-question): assemble scanned questions into crisp print sheets\n\n* fix(wrong-question): address worksheet print review findings\n\n* test(print): preserve unsupported history during asset reconciliation\n\n* fix(wrong-question): preserve legacy history and refine photo recovery\n\n* fix(wrong-question): recover worksheet provenance and preserve photo headers\n\n* test(wrong-question): settle background OCR and preview teardown\n\n* fix(wrong-question): ignore isolated specks when trimming borders\n\n* fix(wrong-question): preserve thin strokes in dark headers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-06T22:28:15Z"
+  created_at: "2026-12-06T22:40:38Z"
