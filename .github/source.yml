@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "cde577082a62a1c1a41e5da03a8335b3a5c758e4"
+  sha: "275cb1378893437ba96e5badc7805fc833f088d0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47609736396
+  ref_name: "feat/swan-1219-assembly"
+  run_id: 47610497236
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(hawk): renumber unapplied duplicate migration 202612030001_drop_legacy_native_catalog to 202612030002 (#1223)\n\n* fix(hawk): renumber unapplied legacy catalog migration\n\n* fix(hawk): update audited Rust dependencies\n\nResolve the six cargo audit findings within existing manifest ranges. SQLx 0.9.1 permits the patched libsqlite3-sys release.\n\n* fix(ci): connect Hawk migrator to hosted PostgreSQL\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "chore(swan): merge Aviary main for Hawk migration fix"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-06T04:45:31Z"
+  created_at: "2026-12-06T04:55:09Z"
