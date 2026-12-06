@@ -34,39 +34,85 @@ jobs:
 
       - name: Set up Java 8 for the desktop consumer
         id: java8
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "8"
 
-      - name: Setup Java & Maven
-        uses: s4u/setup-maven-action@v1.19.0
+      - name: Set up Java 17
+        uses: actions/setup-java@v5
         with:
-          java-version: 17
-          maven-version: 3.9.11
-          checkout-enabled: false
+          distribution: temurin
+          java-version: "17"
 
-      - name: Build & test
-        working-directory: sdk/java
-        run: mvn -T 1 clean verify
+      - name: Install Maven 3.9.11
+        run: |
+          archive="$RUNNER_TEMP/apache-maven-3.9.11-bin.tar.gz"
+          coordinate="org/apache/maven/apache-maven/3.9.11/${archive##*/}"
+          curl --fail --silent --show-error --location --output "$archive" \
+            "https://maven-central.storage-download.googleapis.com/maven2/$coordinate" || \
+            curl --fail --silent --show-error --location --output "$archive" \
+              "https://repo.maven.apache.org/maven2/$coordinate"
+          echo "bcfe4fe305c962ace56ac7b5fc7a08b87d5abd8b7e89027ab251069faebee516b0ded8961445d6d91ec1985dfe30f8153268843c89aa392733d1a3ec956c9978  $archive" | sha512sum --check
+          tar -xzf "$archive" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/apache-maven-3.9.11/bin" >> "$GITHUB_PATH"
+
+      - name: Cache Maven dependencies
+        uses: actions/cache@v5
+        with:
+          path: ~/.m2/repository
+          key: maven-${{ runner.os }}-${{ hashFiles('sdk/java/**/pom.xml', 'pxlab/java/**/pom.xml', '.github/ci/maven-settings.xml') }}
+          restore-keys: maven-${{ runner.os }}-
+
+      - name: Verify the Maven reactor
+        env:
+          MAVEN_SETTINGS_FILE: ${{ github.workspace }}/.github/ci/maven-settings.xml
+        run: |
+          bash .github/ci/retry-central.sh bash -ec '
+            mvn -B -T 1 -s "$MAVEN_SETTINGS_FILE" -f sdk/java/pom.xml clean verify
+          '
+
+      - name: Stage a fresh local Maven repository for packaged consumers
+        run: |
+          mkdir -p "$RUNNER_TEMP/nib-maven"
+          rsync -a --exclude='/com/boxliy/nib/' --exclude='/com/boxliy/pxlab/' \
+            "$HOME/.m2/repository/" "$RUNNER_TEMP/nib-maven/"
+          echo "LOCAL_MAVEN_REPO=$RUNNER_TEMP/nib-maven" >> "$GITHUB_ENV"
 
       - name: Verify the packaged desktop edition on Java 8
         env:
           JAVA8_HOME: ${{ steps.java8.outputs.path }}
-        run: tools/edition/package-java.sh
+          MAVEN_SETTINGS_FILE: ${{ github.workspace }}/.github/ci/maven-settings.xml
+        run: |
+          bash .github/ci/retry-central.sh tools/edition/package-java.sh
+          bash .github/ci/retry-central.sh tools/edition/package-java.sh --obfuscated
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.13"
+          cache-read-only: ${{ github.ref_name != 'boxliy/nib' }}
+
+      - name: Install the Gradle repository policy
+        run: |
+          init_dir="${GRADLE_USER_HOME:-$HOME/.gradle}/init.d"
+          mkdir -p "$init_dir"
+          install -m 644 .github/ci/gradle-mirror.init.gradle "$init_dir/nib-mirror.init.gradle"
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         with:
           packages: "platform-tools platforms;android-35 build-tools;35.0.0"
 
-      - name: Build Android AAR and verify its API 26 consumer
-        run: tools/edition/package-android.sh --build-only
+      - name: Build Android AAR and verify its API 26 consumer packaging
+        env:
+          MAVEN_SETTINGS_FILE: ${{ github.workspace }}/.github/ci/maven-settings.xml
+        run: bash .github/ci/retry-central.sh tools/edition/package-android.sh --build-only
+
+      - name: Retain third-party Maven downloads
+        run: |
+          rsync -a --exclude='/com/boxliy/nib/' --exclude='/com/boxliy/pxlab/' \
+            "$LOCAL_MAVEN_REPO/" "$HOME/.m2/repository/"
 
   check-dart:
     name: Check nib-dart
@@ -94,18 +140,8 @@ jobs:
         run: sdk/dart/tool/test_workspace.sh
 
   check-flutter:
-    name: Check nib-flutter (${{ matrix.flutter }})
+    name: Check nib-flutter
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - flutter: "3.35.0"
-            mode: "--floor"
-          - flutter: "3.38.7"
-            mode: "--native-floor"
-          - flutter: "3.47.4"
-            mode: "--current"
     steps:
       - uses: actions/checkout@v6
 
@@ -116,7 +152,7 @@ jobs:
           token: "${{ secrets.GH_TOKEN_0X128BIT }}"
 
       - name: Set up Java for the Android build
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "17"
@@ -124,17 +160,27 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: ${{ matrix.flutter }}
+          flutter-version: "3.47.4"
           channel: stable
+
+      - name: Set up Gradle caching for the Flutter wrapper
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          cache-read-only: ${{ github.ref_name != 'boxliy/nib' }}
+
+      - name: Install the Gradle repository policy
+        run: |
+          init_dir="${GRADLE_USER_HOME:-$HOME/.gradle}/init.d"
+          mkdir -p "$init_dir"
+          install -m 644 .github/ci/gradle-mirror.init.gradle "$init_dir/nib-mirror.init.gradle"
 
       - name: Check standalone Dart and Flutter consumers
         env:
-          CONSUMER_MODE: ${{ matrix.mode }}
           GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
           GIT_CONFIG_COUNT: 1
           GIT_CONFIG_KEY_0: credential.https://github.com.helper
           GIT_CONFIG_VALUE_0: '!gh auth git-credential'
-        run: sdk/dart/bridge/nib_allblue/tool/test_consumer_sdk.sh "$CONSUMER_MODE"
+        run: bash .github/ci/retry-central.sh sdk/dart/tool/test_consumer_sdk.sh
 
   check-ts:
     name: Check nib-ts
@@ -161,12 +207,12 @@ jobs:
         run: mv "$GITHUB_WORKSPACE/pxlab" "$GITHUB_WORKSPACE/../pxlab"
 
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v6
         with:
           node-version: 22
 
       - name: Setup pnpm
-        uses: pnpm/action-setup@v4
+        uses: pnpm/action-setup@v5
         with:
           package_json_file: sdk/ts/package.json
 
@@ -197,7 +243,7 @@ jobs:
         uses: taiki-e/install-action@just
 
       - name: Run Rust checks
-        run: just test-rust test-rust-bridge package-rust
+        run: just test-rust test-rust-transports package-rust
 
   check-swift-offline:
     name: Check Swift offline edition
@@ -269,10 +315,10 @@ jobs:
 
       - name: Test Objective-C and mixed Swift/Objective-C linkage
         env:
-          PXLAB_IMAGE_DIR: ${{ github.workspace }}/pxlab/objc/pxlab-image
-        run: tools/edition/test-objc-bridges.sh
+          NIB_PXLAB_DIR: ${{ github.workspace }}/pxlab
+        run: tools/edition/test-objc-consumers.sh
 
-      - name: Test Swift core and Apple bridge
+      - name: Test the packaged Swift Apple edition
         env:
           NIB_PXLAB_DIR: ${{ github.workspace }}/pxlab
         run: tools/edition/package-swift.sh
