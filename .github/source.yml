@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "44fc5b54bb17ffcda218aed03447e1fb2e909bb4"
+  sha: "4d82748e4c0d9b5d20b4fe58d1241dd71d5c63fa"
   ref_type: "branch"
-  ref_name: "feat/aviary-1230-home-feed"
-  run_id: 47745619976
+  ref_name: "main"
+  run_id: 47752737703
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(app-shell): enforce feed budget and pointer controls"
+  message: "feat(hawk): add the editorial Home feed (#1234)\n\n* feat(hawk): add the editorial Home feed\n\n* feat(robin): add Home editorial feed studio\n\n* feat(swan): render the scoped editorial Home feed\n\n* fix(hawk): scope shell revalidation headers\n\n* test(robin): exercise the Home feed against Hawk\n\n* fix(app-shell): enforce feed budget and pointer controls\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T03:55:26Z"
+  created_at: "2026-12-07T04:56:54Z"
