@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "416306f5173e92248732b5d0f7e740e9060a16ea"
+  sha: "0d196c1a759f0423a2eb5829331c447a8f350963"
   ref_type: "branch"
-  ref_name: "feat/aviary-1259-multilingual-ftl-input"
-  run_id: 47885730567
+  ref_name: "main"
+  run_id: 47886067545
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(localization): add shared multilingual FTL input and dynamic key filter"
+  message: "fix(swan): align developer shortcut and floating menu (#1268)\n\n* fix(swan): align developer shortcut and floating menu\n\n* fix(swan): use shared developer pill icons\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:01:52Z"
+  created_at: "2026-12-07T18:03:36Z"
