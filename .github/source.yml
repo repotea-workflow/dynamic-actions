@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0fe2c602543b9e3680ef0d980421180ef80cb8ec"
+  sha: "03379cce7e37d55dd34284c815b06274bfa1690e"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47893780344
+  run_id: 47894258584
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(robin): adopt multilingual FTL inputs in Creative Catalog (#1272)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(robin): adopt shared multilingual copy controls (#1273)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:42:42Z"
+  created_at: "2026-12-07T18:45:08Z"
