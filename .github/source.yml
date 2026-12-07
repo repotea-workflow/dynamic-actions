@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "fca6368a0dec0b55458d16184418a0a761904ebb"
+  sha: "283bebee70935b35ad73f6373d5edb6bd9466823"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47721251728
+  ref_name: "ao/document-enhancement/fix-adaptive-document-enhancement"
+  run_id: 47722460727
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): distinguish interrupted and unconfirmed attempts (#503)\n\n* fix(print): distinguish interrupted and unconfirmed attempts\n\n* test(print): expect one interruption label per attempt\n\n* fix(print): serialize status probes and preserve v1 record sync\n\n* fix(print): recover status probes and hydrate cached outcomes\n\n* fix(print): confirm recovered status replies and resume idle polling\n\n* fix(print): count outstanding status replies during recovery\n\n* fix(print): recover status polling after sustained timeouts\n\n* fix(print): retire reply debt after verified status recovery\n\n* test(print): declare worksheet media on the printer fixture\n\n* test(print): remove redundant fixture null assertions\n\n* fix(print): settle status replies promptly without clearing debt"
+  message: "fix(image-print): prioritize drag previews and preserve crisp strokes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T00:16:23Z"
+  created_at: "2026-12-07T00:27:12Z"
