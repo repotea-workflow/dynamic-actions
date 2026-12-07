@@ -4,8 +4,6 @@ on:
   push:
     branches:
       - "**"
-    tags:
-      - "v*-aviary"
 
 permissions:
   contents: read
@@ -13,131 +11,55 @@ permissions:
 jobs:
   source:
     name: Resolve exact source revision
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     outputs:
       sha: ${{ steps.source.outputs.sha }}
-      affected: ${{ steps.affected.outputs.admin }}
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@v6
       - id: source
-        uses: repotea-workspace/kangumi/github-actions/dyn-source@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
 
-      - name: Fetch source history for feature-branch comparison
-        id: history
-        if: steps.source.outputs.ref_type == 'branch' && steps.source.outputs.ref_name != 'main' && steps.source.outputs.ref_name != ''
-        continue-on-error: true
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-        with:
-          repository: boxliy/aviary
-          token: ${{ secrets.GH_TOKEN_0X128BIT }}
-          ref: ${{ steps.source.outputs.sha }}
-          fetch-depth: 0
-          sparse-checkout: .github/ci
-          path: aviary
-          persist-credentials: false
-
-      - name: Select affected checks
-        id: affected
-        if: steps.history.outcome == 'success'
-        continue-on-error: true
-        working-directory: aviary
-        run: bash .github/ci/affected-checks.sh
-
-  gates:
+  admin:
     needs: source
-    if: needs.source.outputs.affected != 'skip'
-    name: ${{ matrix.name }}
+    name: Admin Checks
     runs-on: ubuntu-24.04
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - lane: lint
-            name: Admin lint
-          - lane: types
-            name: Admin typecheck
-          - lane: tests
-            name: Admin tests (1/4)
-            shard: 1/4
-          - lane: tests
-            name: Admin tests (2/4)
-            shard: 2/4
-          - lane: tests
-            name: Admin tests (3/4)
-            shard: 3/4
-          - lane: tests
-            name: Admin tests (4/4)
-            shard: 4/4
-          - lane: build
-            name: Admin production build
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@v6
 
       - name: Checkout source repository
-        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
           ref: ${{ needs.source.outputs.sha }}
 
-      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6
+      # pnpm/action-setup v6
+      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271
         with:
           version: 10.33.2
           run_install: false
 
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
+      # actions/setup-node v7
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version: 24
           cache: pnpm
           cache-dependency-path: songbirds/pnpm-lock.yaml
 
       - name: Install admin dependencies
-        run: pnpm --dir songbirds install --frozen-lockfile --prefer-offline
+        run: pnpm --dir songbirds install --frozen-lockfile
 
       - name: Lint admin code
-        if: matrix.lane == 'lint'
         run: pnpm --dir songbirds lint
 
-      - name: Restore TypeScript incremental cache
-        if: matrix.lane == 'types'
-        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
-        with:
-          path: songbirds/**/node_modules/.cache/tsc
-          key: aviary-admin-tsc-${{ runner.os }}-${{ runner.arch }}-node24-${{ hashFiles('songbirds/pnpm-lock.yaml', 'songbirds/**/tsconfig*.json') }}-${{ needs.source.outputs.sha }}
-          restore-keys: aviary-admin-tsc-${{ runner.os }}-${{ runner.arch }}-node24-${{ hashFiles('songbirds/pnpm-lock.yaml', 'songbirds/**/tsconfig*.json') }}-
-
       - name: Check admin types
-        if: matrix.lane == 'types'
-        run: pnpm --dir songbirds typecheck --incremental --tsBuildInfoFile node_modules/.cache/tsc/ci.tsbuildinfo
+        run: pnpm --dir songbirds typecheck
 
       - name: Run admin tests
-        if: matrix.lane == 'tests'
-        env:
-          TEST_SHARD: ${{ matrix.shard }}
-        run: pnpm --dir songbirds test --maxWorkers=2 --shard="$TEST_SHARD"
+        run: pnpm --dir songbirds test
 
       - name: Build admin application
-        if: matrix.lane == 'build'
         run: pnpm --dir songbirds build
-
-  admin:
-    name: Admin Checks
-    needs: [source, gates]
-    if: always()
-    runs-on: ubuntu-slim
-    steps:
-      - name: Require all admin gates to pass
-        env:
-          SOURCE_RESULT: ${{ needs.source.result }}
-          AFFECTED: ${{ needs.source.outputs.affected }}
-          RESULT: ${{ needs.gates.result }}
-        run: |
-          test "$SOURCE_RESULT" = success
-          if [[ "$AFFECTED" == skip && "$RESULT" == skipped ]]; then
-            echo "No affected paths"
-          else
-            test "$RESULT" = success
-          fi

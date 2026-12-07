@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4c5951f40a3426a3e7a7da508238118135c7bfdd"
+  sha: "58a8ae516aaa33e0d4d389f11880fc2254c3c6c7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47888752326
+  ref_name: "feat/aviary-1245-hawk-runtime-freeze"
+  run_id: 47890031280
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "perf(ci): parallelize and cache Aviary checks (#1265)\n\n* perf(ci): parallelize and cache Aviary checks\n\n* perf(ci): shard affected Aviary checks\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(hawk): freeze authoritative interface language bundles"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:17:14Z"
+  created_at: "2026-12-07T18:23:42Z"
