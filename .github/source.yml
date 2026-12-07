@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "cd68a405fa6896566c5ca52c502785c9d0ad33ac"
+  sha: "6299a3c61b0685aab4f30847b2bbdfc74b4e397a"
   ref_type: "branch"
   ref_name: "feat/aviary-1243-platform-languages-hierarchy"
-  run_id: 47840514403
+  run_id: 47851936309
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(platform-languages): add regional variants and base-only font admission"
+  message: "fix(platform-languages): preserve catalog ordering and filter context"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T14:19:50Z"
+  created_at: "2026-12-07T15:16:21Z"
