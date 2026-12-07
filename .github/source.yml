@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a25d4aa670afd6c2d51e1a4f4bee5aa2134482c8"
+  sha: "f655e327825e6c93c33272484f461b842e83d699"
   ref_type: "branch"
   ref_name: "feat/aviary-1230-home-feed"
-  run_id: 47724463145
+  run_id: 47739156462
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): add the editorial Home feed"
+  message: "test(robin): exercise the Home feed against Hawk"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T00:45:24Z"
+  created_at: "2026-12-07T02:58:57Z"
