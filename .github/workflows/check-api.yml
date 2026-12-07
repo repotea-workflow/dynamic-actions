@@ -78,7 +78,7 @@ jobs:
           GIT_CONFIG_COUNT: "1"
           GIT_CONFIG_KEY_0: credential.https://github.com.helper
           GIT_CONFIG_VALUE_0: "!gh auth git-credential"
-        run: dart tool/develop.dart bootstrap
+        run: dart tool/develop.dart resolve-deps
 
       - name: Install OpenAPI TypeScript tooling
         run: pnpm --dir songbirds install --frozen-lockfile
