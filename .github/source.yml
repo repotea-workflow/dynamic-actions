@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "2270c24931538f81e13b404979efaaec9930f364"
+  sha: "0ab21619ea2823c28f5986c0395ce3de59af1eb2"
   ref_type: "branch"
-  ref_name: "feat/aviary-1256-shell-home-ux"
-  run_id: 47883193696
+  ref_name: "fix/aviary-1266-swan-dev-shortcut"
+  run_id: 47883832587
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(robin): redesign Home dynamic content sections"
+  message: "fix(swan): align developer shortcut and floating menu"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T17:48:52Z"
+  created_at: "2026-12-07T17:52:10Z"
