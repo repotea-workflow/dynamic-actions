@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0653ab0258d5c6249b35af3304e359aba054ce28"
+  sha: "0a9c8ea22caa64ccc2f46946ff8148515b27ff00"
   ref_type: "branch"
-  ref_name: "feat/aviary-1260-swan-source-fallback"
-  run_id: 47887997012
+  ref_name: "main"
+  run_id: 47888594933
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): add creation-source localization fallback"
+  message: "feat(swan): add creation-source localization fallback (#1270)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:13:21Z"
+  created_at: "2026-12-07T18:16:38Z"
