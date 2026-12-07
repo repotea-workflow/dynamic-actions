@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f3f2ec125cfa72f67449d2fd64394582ff8ff2ae"
+  sha: "3f6ac3d73a614dfd0dc7cb57e5a0b1d33488f6c8"
   ref_type: "branch"
-  ref_name: "feat/aviary-1245-hawk-runtime-freeze"
-  run_id: 47892213036
+  ref_name: "main"
+  run_id: 47892436285
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): freeze authoritative interface language bundles"
+  message: "feat(hawk): freeze authoritative interface language bundles (#1271)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:34:49Z"
+  created_at: "2026-12-07T18:35:57Z"
