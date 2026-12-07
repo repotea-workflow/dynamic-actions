@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "455b1173b4caceeae10aaf1f58518b85b81dbb41"
+  sha: "988a96acfee9e39f4b3968f95d49955936039575"
   ref_type: "branch"
-  ref_name: "feat/aviary-1235-platform-languages"
-  run_id: 47763372196
+  ref_name: "main"
+  run_id: 47771844919
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(aviary): integrate platform languages with main"
+  message: "feat(hawk): manage platform font languages (#1238)\n\n* feat(hawk): manage platform font languages\n\n* feat(robin): manage supported platform languages\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T06:23:54Z"
+  created_at: "2026-12-07T07:27:05Z"
