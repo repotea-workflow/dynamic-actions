@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - "**"
+    tags:
+      - "v*-aviary"
 
 permissions:
   contents: read
@@ -11,86 +13,196 @@ permissions:
 jobs:
   source:
     name: Resolve exact source revision
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       sha: ${{ steps.source.outputs.sha }}
+      affected: ${{ steps.affected.outputs.api }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - id: source
-        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
 
-  api:
+      - name: Fetch source history for feature-branch comparison
+        id: history
+        if: steps.source.outputs.ref_type == 'branch' && steps.source.outputs.ref_name != 'main' && steps.source.outputs.ref_name != ''
+        continue-on-error: true
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: boxliy/aviary
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ steps.source.outputs.sha }}
+          fetch-depth: 0
+          sparse-checkout: .github/ci
+          path: aviary
+          persist-credentials: false
+
+      - name: Select affected checks
+        id: affected
+        if: steps.history.outcome == 'success'
+        continue-on-error: true
+        working-directory: aviary
+        run: bash .github/ci/affected-checks.sh
+
+  gates:
     needs: source
-    name: API Checks
+    if: needs.source.outputs.affected != 'skip'
+    name: ${{ matrix.name }}
     runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lane: lint
+            name: Rust formatting, check, and Clippy
+          - lane: rust
+            name: Rust binaries and contract tests
+          - lane: unit
+            name: Rust unit tests
+          - lane: audit
+            name: Rust dependency audit
+          - lane: openapi
+            name: OpenAPI and generated clients
+          - lane: db
+            name: Database integration (1/4)
+            shard: 0/4
+          - lane: db
+            name: Database integration (2/4)
+            shard: 1/4
+          - lane: db
+            name: Database integration (3/4)
+            shard: 2/4
+          - lane: db
+            name: Database integration (4/4)
+            shard: 3/4
+          - lane: oss
+            name: Alibaba OSS acceptance
     env:
-      AVIARY_DART: dart
-      # Keep the isolated OpenAPI build and test targets within hosted-runner disk capacity.
       CARGO_PROFILE_DEV_DEBUG: "0"
       CARGO_PROFILE_TEST_DEBUG: "0"
       CARGO_INCREMENTAL: "0"
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: Checkout source repository
-        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
           ref: ${{ needs.source.outputs.sha }}
 
-      # taiki-e/install-action just
-      - uses: taiki-e/install-action@782607f383d1c9d72a26177e2594cd8dad0f3840
+      - name: Cache Cargo dependencies and build outputs
+        if: matrix.lane != 'audit'
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+        with:
+          workspaces: raptors
+          shared-key: aviary-pr-compile
+          cache-bin: false
+          # All jobs use the same Cargo profiles and workspace. One writer
+          # avoids cache saves racing and warms even when another gate fails.
+          save-if: ${{ matrix.lane == 'rust' }}
 
-      - name: Check Rust and build API binaries
-        run: just check-rust
+      - name: Set up the Rust compiler cache
+        if: matrix.lane != 'audit'
+        uses: mozilla-actions/sccache-action@7d986dd989559c6ecdb630a3fd2557667be217ad # v0.0.9
+        with:
+          version: v0.21.0
+
+      - name: Enable the shared CI compiler cache
+        if: matrix.lane != 'audit'
+        run: |
+          echo "SCCACHE_GHA_ENABLED=true" >> "$GITHUB_ENV"
+          echo "RUSTC_WRAPPER=sccache" >> "$GITHUB_ENV"
+
+      - name: Install Just
+        if: matrix.lane == 'db' || matrix.lane == 'oss'
+        uses: taiki-e/install-action@782607f383d1c9d72a26177e2594cd8dad0f3840
+
+      - name: Check Rust formatting, types, and lints
+        if: matrix.lane == 'lint'
+        run: |
+          cargo fmt --manifest-path raptors/Cargo.toml --all --check
+          cargo check --manifest-path raptors/Cargo.toml --workspace --all-targets
+          cargo clippy --manifest-path raptors/Cargo.toml --workspace --all-targets -- -D warnings
+
+      - name: Build API binaries
+        if: matrix.lane == 'rust'
+        run: cargo build --manifest-path raptors/Cargo.toml --workspace --bins
 
       - name: Run API unit tests
-        run: just test-rust
+        if: matrix.lane == 'unit'
+        run: cargo test --manifest-path raptors/Cargo.toml --workspace --lib
 
-      # pnpm/action-setup v6
-      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271
+      - name: Run API contract tests
+        if: matrix.lane == 'rust'
+        run: cargo test --manifest-path raptors/Cargo.toml --package hawk --test openapi_docs --test presign_read_guard
+
+      - name: Install Rust dependency auditor
+        if: matrix.lane == 'audit'
+        uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2
+        with:
+          tool: cargo-audit@0.22.2
+          fallback: none
+
+      - name: Audit Rust dependencies
+        if: matrix.lane == 'audit'
+        run: cargo audit --file raptors/Cargo.lock
+
+      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6
+        if: matrix.lane == 'openapi'
         with:
           version: 10.33.2
           run_install: false
 
-      # actions/setup-node v7
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
+        if: matrix.lane == 'openapi'
         with:
           node-version: 24
           cache: pnpm
           cache-dependency-path: songbirds/pnpm-lock.yaml
 
-      # subosito/flutter-action v2
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        if: matrix.lane == 'openapi'
         with:
-          flutter-version: 3.47.4
+          flutter-version-file: waterfowl/.fvmrc
           channel: stable
-
-      - name: Resolve Flutter dependencies
-        working-directory: waterfowl
-        env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
-          GIT_TERMINAL_PROMPT: "0"
-          GIT_CONFIG_COUNT: "1"
-          GIT_CONFIG_KEY_0: credential.https://github.com.helper
-          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
-        run: dart tool/develop.dart resolve-deps
+          cache: true
+          pub-cache-key: 'aviary-openapi-:os:-:arch:-:channel:-:version:'
 
       - name: Install OpenAPI TypeScript tooling
+        if: matrix.lane == 'openapi'
         run: pnpm --dir songbirds install --frozen-lockfile
 
-      - name: Install Rust dependency auditor
-        run: cargo install cargo-audit --version 0.22.2 --locked
+      - name: Resolve OpenAPI Dart tooling and serializer dependencies
+        if: matrix.lane == 'openapi'
+        working-directory: waterfowl
+        run: |
+          (cd tools/swan_build && dart pub get --enforce-lockfile)
+          # The drift check resolves its temporary Runtime SDK with --offline.
+          # Prime only that package's dependencies, seeded from the workspace lock.
+          runtime_deps="$(mktemp -d)"
+          trap 'rm -rf "$runtime_deps"' EXIT
+          sed '/^resolution: workspace$/d' packages/core/runtime_api/pubspec.yaml > "$runtime_deps/pubspec.yaml"
+          cp pubspec.lock "$runtime_deps/pubspec.lock"
+          (cd "$runtime_deps" && dart pub get)
 
-      - name: Audit Rust dependencies
-        run: cargo audit --file raptors/Cargo.lock
+      - name: Verify OpenAPI and generated clients
+        if: matrix.lane == 'openapi'
+        working-directory: waterfowl/tools/swan_build
+        env:
+          CARGO_TARGET_DIR: ${{ github.workspace }}/raptors/target
+        run: dart run bin/generate_api.dart check
+
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1
+        if: matrix.lane == 'db' && matrix.shard == '0/4'
+        with:
+          sdk: 3.13.3
 
       - name: Checkout verified buildbox contract consumer
-        uses: actions/checkout@v6
+        if: matrix.lane == 'db' && matrix.shard == '0/4'
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           repository: boxliy/buildbox
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
@@ -99,24 +211,28 @@ jobs:
           persist-credentials: false
 
       - name: Resolve Dart build tool contracts
+        if: matrix.lane == 'db' && matrix.shard == '0/4'
         run: |
+          (cd waterfowl/tools/swan_build && dart pub get --enforce-lockfile)
           (cd .contract-buildbox && dart pub get --enforce-lockfile)
 
-      - name: Verify OpenAPI and generated clients
-        working-directory: waterfowl
-        run: dart tool/develop.dart generate-api check
-
       - name: Verify database migrations and API integration
+        if: matrix.lane == 'db'
         env:
+          AVIARY_DART: dart
+          HAWK_DB_TEST_SHARD: ${{ matrix.shard }}
           BUILDBOX_CONTRACT_CONSUMER: ${{ github.workspace }}/.contract-buildbox/test/consume_hawk_contract.dart
           MIGRATION_DATABASE_URL: postgres://aviary_migrator:aviary_migrator@127.0.0.1:35432/aviary
         run: |
           trap 'just db-down' EXIT
           just db-up
-          just migrate
+          # Each suite migrates its own isolated database. Check the standalone
+          # migration command once on the same baseline used by contract tests.
+          if [ "$HAWK_DB_TEST_SHARD" = 0/4 ]; then just migrate; fi
           just test-db
 
       - name: Verify real Alibaba OSS acceptance
+        if: matrix.lane == 'oss'
         env:
           AVIARY_OSS_E2E_ACCESS_KEY_ID: ${{ secrets.AVIARY_OSS_E2E_ACCESS_KEY_ID }}
           AVIARY_OSS_E2E_ACCESS_KEY_SECRET: ${{ secrets.AVIARY_OSS_E2E_ACCESS_KEY_SECRET }}
@@ -129,3 +245,22 @@ jobs:
           trap 'just db-down' EXIT
           just db-up
           just e2e-oss
+
+  api:
+    name: API Checks
+    needs: [source, gates]
+    if: always()
+    runs-on: ubuntu-slim
+    steps:
+      - name: Require all API gates to pass
+        env:
+          SOURCE_RESULT: ${{ needs.source.result }}
+          AFFECTED: ${{ needs.source.outputs.affected }}
+          RESULT: ${{ needs.gates.result }}
+        run: |
+          test "$SOURCE_RESULT" = success
+          if [[ "$AFFECTED" == skip && "$RESULT" == skipped ]]; then
+            echo "No affected paths"
+          else
+            test "$RESULT" = success
+          fi
