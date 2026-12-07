@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "85026774e73957afc5279f66b320fdf8c91bdd6e"
+  sha: "9de5e2b092956e27a7dc6948f5449ef5d30a01d4"
   ref_type: "branch"
-  ref_name: "feat/aviary-1262-multilingual-forms-creative"
-  run_id: 47892531118
+  ref_name: "feat/aviary-1263-multilingual-forms-ops"
+  run_id: 47893300749
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(robin): adopt multilingual FTL inputs in Creative Catalog"
+  message: "feat(robin): adopt shared multilingual copy controls"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:36:13Z"
+  created_at: "2026-12-07T18:40:13Z"
