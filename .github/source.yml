@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0d196c1a759f0423a2eb5829331c447a8f350963"
+  sha: "c700811f91c5e5e91b84a869b58eb6d74da661dc"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47886067545
+  run_id: 47886106731
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): align developer shortcut and floating menu (#1268)\n\n* fix(swan): align developer shortcut and floating menu\n\n* fix(swan): use shared developer pill icons\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(robin): redesign Home dynamic content sections (#1267)\n\n* feat(robin): redesign Home dynamic content sections\n\n* refactor(robin): reuse shared Home feed UI primitives\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:03:36Z"
+  created_at: "2026-12-07T18:03:46Z"
