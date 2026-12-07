@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d0a576f0c8d7f4a14e54d9d8d13fe66bb631c827"
+  sha: "fff3c62f78aabbe796ebf071981907b8939856bc"
   ref_type: "branch"
-  ref_name: "feat/aviary-1244-hawk-language-packs"
-  run_id: 47863877979
+  ref_name: "feat/aviary-1247-robin-app-workbench"
+  run_id: 47866575652
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(localization): merge platform workbench integration"
+  message: "feat(robin): adopt the shared App localization workbench"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T16:14:24Z"
+  created_at: "2026-12-07T16:27:19Z"
