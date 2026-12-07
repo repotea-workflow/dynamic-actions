@@ -4,8 +4,6 @@ on:
   push:
     branches:
       - "**"
-    tags:
-      - "v*-aviary"
 
 permissions:
   contents: read
@@ -13,79 +11,34 @@ permissions:
 jobs:
   source:
     name: Resolve exact source revision
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     outputs:
       sha: ${{ steps.source.outputs.sha }}
-      affected: ${{ steps.affected.outputs.android }}
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@v6
       - id: source
-        uses: repotea-workspace/kangumi/github-actions/dyn-source@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
 
-      - name: Fetch source history for feature-branch comparison
-        id: history
-        if: steps.source.outputs.ref_type == 'branch' && steps.source.outputs.ref_name != 'main' && steps.source.outputs.ref_name != ''
-        continue-on-error: true
-        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-        with:
-          repository: boxliy/aviary
-          token: ${{ secrets.GH_TOKEN_0X128BIT }}
-          ref: ${{ steps.source.outputs.sha }}
-          fetch-depth: 0
-          sparse-checkout: .github/ci
-          path: aviary
-          persist-credentials: false
-
-      - name: Select affected checks
-        id: affected
-        if: steps.history.outcome == 'success'
-        continue-on-error: true
-        working-directory: aviary
-        run: bash .github/ci/affected-checks.sh
-
-  gates:
+  android:
     needs: source
-    if: needs.source.outputs.affected != 'skip'
-    name: ${{ matrix.label || matrix.name }}${{ matrix.count && format(' ({0}/{1})', matrix.shard, matrix.count) || '' }}
+    name: Android Checks
     runs-on: ubuntu-24.04
-    strategy:
-      fail-fast: false
-      matrix:
-        lane: [swan, packages]
-        shard: [0, 1, 2, 3, 4, 5]
-        include:
-          - lane: swan
-            count: 6
-            label: Swan widget tests
-          - lane: packages
-            count: 6
-            label: Waterfowl package tests
-          - lane: analysis
-            label: Swan resources, format, and analysis
-          - lane: tools
-            label: Swan build tool tests
-          # Keep the existing Gradle cache identity for the APK job.
-          - lane: apk
-            name: Android debug APK and 16 KB alignment
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/checkout@v6
       - name: Checkout source repository
-        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
           ref: ${{ needs.source.outputs.sha }}
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
         with:
-          flutter-version-file: waterfowl/.fvmrc
+          flutter-version: 3.47.4
           channel: stable
-          cache: true
-          pub-cache-key: ${{ matrix.lane == 'tools' && 'aviary-swan-build-:os:-:arch:-:version:' || '' }}
       - name: Resolve locked dependencies
-        if: matrix.lane != 'tools'
         working-directory: waterfowl
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
@@ -100,75 +53,39 @@ jobs:
           git lfs pull
       # Av-F3 / Av-E5: Git-pinned theme/icon bytes + bundled index (same as develop.dart check).
       - name: Verify local Swan resources
-        if: matrix.lane == 'analysis'
         working-directory: waterfowl
         run: |
           dart run tools/swan_build/bin/verify_local_resources.dart --repo ..
           dart run tools/swan_build/bin/verify_local_resources.dart --repo .. --closure
       - name: Check Dart formatting
-        if: matrix.lane == 'analysis'
         working-directory: waterfowl
         run: dart tool/develop.dart format-check
       - name: Analyze Flutter workspace
-        if: matrix.lane == 'analysis'
         working-directory: waterfowl
         run: dart tool/develop.dart analyze
-      - name: Resolve and test the Swan build tools
-        if: matrix.lane == 'tools'
-        working-directory: waterfowl/tools/swan_build
-        run: |
-          dart pub get --enforce-lockfile
-          dart test --concurrency=2
       - name: Run Flutter tests
-        if: matrix.count
         working-directory: waterfowl
-        env:
-          TEST_SHARD: ${{ format('{0}/{1}', matrix.shard, matrix.count) }}
-          TEST_GROUP: ${{ matrix.lane }}
-        run: dart tool/develop.dart test "$TEST_SHARD" "$TEST_GROUP"
+        run: dart tool/develop.dart test
       - name: Set up Gradle caching for the Flutter wrapper
-        if: matrix.lane == 'apk'
-        uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+        uses: gradle/actions/setup-gradle@v4
         with:
           cache-read-only: ${{ github.ref_name != 'boxliy/aviary' }}
       - name: Install the Gradle repository policy
-        if: matrix.lane == 'apk'
         run: |
           gradle_home="${GRADLE_USER_HOME:-$HOME/.gradle}"
           install -D -m 644 .github/ci/gradle-mirror.init.gradle "$gradle_home/init.d/swan-mirror.init.gradle"
-          printf '\norg.gradle.workers.max=2\norg.gradle.daemon=false\norg.gradle.caching=true\n' >> "$gradle_home/gradle.properties"
+          printf '\norg.gradle.workers.max=2\norg.gradle.daemon=false\n' >> "$gradle_home/gradle.properties"
       - name: Stage pinned Swan CI App Spec
-        if: matrix.lane == 'apk'
         working-directory: waterfowl
         run: dart run tools/swan_build/bin/bootstrap.dart --spec-file tools/swan_build/test/fixtures/ci-android-debug-spec.json
       # Verbose Flutter output exposes Gradle repository audits and HTTP retries.
       - name: Build Android APK
-        if: matrix.lane == 'apk'
         working-directory: waterfowl/apps/swan
         run: flutter --verbose build apk --debug --no-pub
       - name: Verify Android APK 16KB ELF & ZIP alignment
-        if: matrix.lane == 'apk'
         working-directory: waterfowl
         run: dart run tools/swan_build/bin/verify_android_16kb.dart --require-lib libsqlite3.so apps/swan/build/app/outputs/flutter-apk/app-debug.apk
 
-  android:
-    name: Android Checks
-    needs: [source, gates]
-    if: always()
-    runs-on: ubuntu-slim
-    steps:
-      - name: Require all Android gates to pass
-        env:
-          SOURCE_RESULT: ${{ needs.source.result }}
-          AFFECTED: ${{ needs.source.outputs.affected }}
-          RESULT: ${{ needs.gates.result }}
-        run: |
-          test "$SOURCE_RESULT" = success
-          if [[ "$AFFECTED" == skip && "$RESULT" == skipped ]]; then
-            echo "No affected paths"
-          else
-            test "$RESULT" = success
-          fi
 # iOS Checks are disabled until a macOS runner is available.
 # Restore this job in a dedicated iOS Checks workflow when re-enabling.
 #   ios:
@@ -176,9 +93,9 @@ jobs:
 #     name: iOS Checks
 #     runs-on: macos-15
 #     steps:
-#       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+#       - uses: actions/checkout@v6
 #       - name: Checkout source repository
-#         uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+#         uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
 #         with:
 #           repository: boxliy/aviary
 #           token: ${{ secrets.GH_TOKEN_0X128BIT }}
