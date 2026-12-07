@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "988a96acfee9e39f4b3968f95d49955936039575"
+  sha: "4c186fc2e52338cbef98fce9ada95a0bef3593cd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47771844919
+  ref_name: "feat/aviary-1240-pinned-ide-spec"
+  run_id: 47800401565
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): manage platform font languages (#1238)\n\n* feat(hawk): manage platform font languages\n\n* feat(robin): manage supported platform languages\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(swan): require a pinned App Spec for IDE bootstrap"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T07:27:05Z"
+  created_at: "2026-12-07T10:28:06Z"
