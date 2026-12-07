@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "283bebee70935b35ad73f6373d5edb6bd9466823"
+  sha: "696f469b931bef3b35f677a71541ae23e2e088f2"
   ref_type: "branch"
   ref_name: "ao/document-enhancement/fix-adaptive-document-enhancement"
-  run_id: 47722460727
+  run_id: 47727345541
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): prioritize drag previews and preserve crisp strokes"
+  message: "fix(image-print): preserve printed ink inside soft shadows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T00:27:12Z"
+  created_at: "2026-12-07T01:11:33Z"
