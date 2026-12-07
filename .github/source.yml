@@ -3,9 +3,9 @@ source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
   sha: "55b2bee14778d47e301ec08e979741296535b84a"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 47736428209
+  ref_type: "tag"
+  ref_name: "v1.0.16"
+  run_id: 47859415771
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "Preserve faint strokes in document enhancement (#506)\n\n* fix(image-print): preserve faint strokes in document enhancement\n\n* fix(image-print): keep document enhancement interactive\n\n* fix(image-print): prioritize drag previews and preserve crisp strokes\n\n* fix(image-print): preserve printed ink inside soft shadows\n\n* fix(image-print): keep asymmetric shadow troughs white"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T02:33:57Z"
+  created_at: "2026-12-07T15:52:55Z"
