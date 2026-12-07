@@ -46,7 +46,7 @@ jobs:
           GIT_CONFIG_COUNT: "1"
           GIT_CONFIG_KEY_0: credential.https://github.com.helper
           GIT_CONFIG_VALUE_0: "!gh auth git-credential"
-        run: dart tool/develop.dart bootstrap
+        run: dart tool/develop.dart resolve-deps
       - name: Pull Git LFS (Swan assets)
         run: |
           git lfs install
@@ -54,7 +54,9 @@ jobs:
       # Av-F3 / Av-E5: Git-pinned theme/icon bytes + bundled index (same as develop.dart check).
       - name: Verify local Swan resources
         working-directory: waterfowl
-        run: dart run tools/swan_build/bin/verify_local_resources.dart --repo ..
+        run: |
+          dart run tools/swan_build/bin/verify_local_resources.dart --repo ..
+          dart run tools/swan_build/bin/verify_local_resources.dart --repo .. --closure
       - name: Check Dart formatting
         working-directory: waterfowl
         run: dart tool/develop.dart format-check
@@ -73,6 +75,9 @@ jobs:
           gradle_home="${GRADLE_USER_HOME:-$HOME/.gradle}"
           install -D -m 644 .github/ci/gradle-mirror.init.gradle "$gradle_home/init.d/swan-mirror.init.gradle"
           printf '\norg.gradle.workers.max=2\norg.gradle.daemon=false\n' >> "$gradle_home/gradle.properties"
+      - name: Stage pinned Swan CI App Spec
+        working-directory: waterfowl
+        run: dart run tools/swan_build/bin/bootstrap.dart --spec-file tools/swan_build/test/fixtures/ci-android-debug-spec.json
       # Verbose Flutter output exposes Gradle repository audits and HTTP retries.
       - name: Build Android APK
         working-directory: waterfowl/apps/swan
@@ -107,7 +112,8 @@ jobs:
 #           GIT_CONFIG_COUNT: "1"
 #           GIT_CONFIG_KEY_0: credential.https://github.com.helper
 #           GIT_CONFIG_VALUE_0: "!gh auth git-credential"
-#         run: dart tool/develop.dart bootstrap
+#         run: dart tool/develop.dart resolve-deps
+#       # Stage an explicit iOS CI App Spec before building.
 #       - name: Build iOS simulator app
 #         working-directory: waterfowl/apps/swan
 #         run: flutter build ios --simulator --debug --no-pub
