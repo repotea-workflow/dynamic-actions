@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0ab21619ea2823c28f5986c0395ce3de59af1eb2"
+  sha: "e0823355c114c2293056e3e925656e1018891ec1"
   ref_type: "branch"
-  ref_name: "fix/aviary-1266-swan-dev-shortcut"
-  run_id: 47883832587
+  ref_name: "perf/aviary-1257-ci-optimization"
+  run_id: 47884360079
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): align developer shortcut and floating menu"
+  message: "perf(ci): shard affected Aviary checks"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T17:52:10Z"
+  created_at: "2026-12-07T17:54:54Z"
