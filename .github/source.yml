@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4d82748e4c0d9b5d20b4fe58d1241dd71d5c63fa"
+  sha: "d40e60f655eba00bc310e0bcdb700b2471f38123"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47752737703
+  ref_name: "feat/aviary-1236-api-keys-tabs"
+  run_id: 47755397744
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): add the editorial Home feed (#1234)\n\n* feat(hawk): add the editorial Home feed\n\n* feat(robin): add Home editorial feed studio\n\n* feat(swan): render the scoped editorial Home feed\n\n* fix(hawk): scope shell revalidation headers\n\n* test(robin): exercise the Home feed against Hawk\n\n* fix(app-shell): enforce feed budget and pointer controls\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(robin): separate active and revoked platform API keys"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T04:56:54Z"
+  created_at: "2026-12-07T05:19:32Z"
