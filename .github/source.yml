@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "9de5e2b092956e27a7dc6948f5449ef5d30a01d4"
+  sha: "d05d203a4ca0ce90c62c3861783139c4d7b0e54d"
   ref_type: "branch"
-  ref_name: "feat/aviary-1263-multilingual-forms-ops"
-  run_id: 47893300749
+  ref_name: "feat/aviary-1261-multilingual-forms-shell"
+  run_id: 47893718328
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(robin): adopt shared multilingual copy controls"
+  message: "feat(robin): adopt multilingual copy inputs in app and theme forms"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:40:13Z"
+  created_at: "2026-12-07T18:42:29Z"
