@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5da7b725ca45db36d6cc1e4a48b4e4cd555bc1b0"
+  sha: "1e7c8163af0a53996b98c6af6bf2ab23fd751524"
   ref_type: "branch"
-  ref_name: "feat/aviary-1246-robin-workbench"
-  run_id: 47858345401
+  ref_name: "main"
+  run_id: 47859389648
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(robin): build platform localization workbench"
+  message: "feat(hawk, robin): add platform language variants (Closes #1243, Epic #1250) (#1251)\n\n* feat(platform-languages): add regional variants and base-only font admission\n\n* fix(platform-languages): preserve catalog ordering and filter context\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T15:47:34Z"
+  created_at: "2026-12-07T15:52:43Z"
