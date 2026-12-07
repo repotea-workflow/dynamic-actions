@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "1f4032d47dacbbe57d1ce846666d3e900a6f9dc5"
+  sha: "d0a576f0c8d7f4a14e54d9d8d13fe66bb631c827"
   ref_type: "branch"
   ref_name: "feat/aviary-1244-hawk-language-packs"
-  run_id: 47863018319
+  run_id: 47863877979
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): add scoped interface language packs"
+  message: "chore(localization): merge platform workbench integration"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T16:10:23Z"
+  created_at: "2026-12-07T16:14:24Z"
