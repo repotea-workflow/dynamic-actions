@@ -15,51 +15,80 @@ jobs:
     outputs:
       sha: ${{ steps.source.outputs.sha }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - id: source
-        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
 
-  admin:
+  gates:
     needs: source
-    name: Admin Checks
+    name: ${{ matrix.name }}
     runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lane: quality
+            name: Admin lint and typecheck
+          - lane: tests
+            name: Admin tests (1/2)
+            shard: 1/2
+          - lane: tests
+            name: Admin tests (2/2)
+            shard: 2/2
+          - lane: build
+            name: Admin production build
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: Checkout source repository
-        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
           ref: ${{ needs.source.outputs.sha }}
 
-      # pnpm/action-setup v6
-      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271
+      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6
         with:
           version: 10.33.2
           run_install: false
 
-      # actions/setup-node v7
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
         with:
           node-version: 24
           cache: pnpm
           cache-dependency-path: songbirds/pnpm-lock.yaml
 
       - name: Install admin dependencies
-        run: pnpm --dir songbirds install --frozen-lockfile
+        run: pnpm --dir songbirds install --frozen-lockfile --prefer-offline
 
       - name: Lint admin code
+        if: matrix.lane == 'quality'
         run: pnpm --dir songbirds lint
 
       - name: Check admin types
+        if: matrix.lane == 'quality'
         run: pnpm --dir songbirds typecheck
 
       - name: Run admin tests
-        run: pnpm --dir songbirds test
+        if: matrix.lane == 'tests'
+        env:
+          TEST_SHARD: ${{ matrix.shard }}
+        run: pnpm --dir songbirds test --maxWorkers=2 --shard="$TEST_SHARD"
 
       - name: Build admin application
+        if: matrix.lane == 'build'
         run: pnpm --dir songbirds build
+
+  admin:
+    name: Admin Checks
+    needs: gates
+    if: always()
+    runs-on: ubuntu-slim
+    steps:
+      - name: Require all admin gates to pass
+        env:
+          RESULT: ${{ needs.gates.result }}
+        run: test "$RESULT" = success

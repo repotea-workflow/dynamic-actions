@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "45123afdc921b164cc6f9fd3121097ee010006d6"
+  sha: "31251f8efa0b1b9caee31f44d4c8612b24dc3563"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47876213178
+  ref_name: "perf/aviary-1257-ci-optimization"
+  run_id: 47881149896
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): adopt authoritative localization bundles (#1255)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "perf(ci): parallelize and cache Aviary checks"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T17:14:16Z"
+  created_at: "2026-12-07T17:38:24Z"
