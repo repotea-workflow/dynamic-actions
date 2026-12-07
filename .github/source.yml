@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "e0823355c114c2293056e3e925656e1018891ec1"
+  sha: "caf14419cc2b57a9544b393c808eb94d1d16404f"
   ref_type: "branch"
-  ref_name: "perf/aviary-1257-ci-optimization"
-  run_id: 47884360079
+  ref_name: "fix/aviary-1266-swan-dev-shortcut"
+  run_id: 47884692940
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "perf(ci): shard affected Aviary checks"
+  message: "fix(swan): use shared developer pill icons"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T17:54:54Z"
+  created_at: "2026-12-07T17:56:37Z"
