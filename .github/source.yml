@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "01cc8e4e68513597043dc034bba9e8c876e04521"
+  sha: "149274c800b5776c72c298400f9736b109f79325"
   ref_type: "branch"
-  ref_name: "feat/aviary-1235-platform-languages"
-  run_id: 47757430169
+  ref_name: "main"
+  run_id: 47760010001
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): manage platform font languages"
+  message: "feat(robin): separate active and revoked platform API keys (#1237)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T05:35:49Z"
+  created_at: "2026-12-07T05:57:04Z"
