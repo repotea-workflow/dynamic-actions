@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0a9c8ea22caa64ccc2f46946ff8148515b27ff00"
+  sha: "4c5951f40a3426a3e7a7da508238118135c7bfdd"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47888594933
+  run_id: 47888752326
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(swan): add creation-source localization fallback (#1270)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "perf(ci): parallelize and cache Aviary checks (#1265)\n\n* perf(ci): parallelize and cache Aviary checks\n\n* perf(ci): shard affected Aviary checks\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:16:38Z"
+  created_at: "2026-12-07T18:17:14Z"
