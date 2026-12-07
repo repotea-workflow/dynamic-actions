@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "c700811f91c5e5e91b84a869b58eb6d74da661dc"
+  sha: "7844c0a43599a5b26d0087b01219baf0dcc6c195"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 47886106731
+  run_id: 47886999273
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(robin): redesign Home dynamic content sections (#1267)\n\n* feat(robin): redesign Home dynamic content sections\n\n* refactor(robin): reuse shared Home feed UI primitives\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(localization): add shared multilingual FTL input and dynamic key filter (#1269)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T18:03:46Z"
+  created_at: "2026-12-07T18:08:15Z"
