@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "61425470c79775fdc4d8db7eb6237337db2260ae"
+  sha: "dbe64ffd687ddd5dcf805137e7549f0bab4de65c"
   ref_type: "branch"
-  ref_name: "feat/aviary-1249-plan2-cutover"
-  run_id: 47900936357
+  ref_name: "main"
+  run_id: 47903824181
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(localization): order retirement after dynamic keys"
+  message: "feat(localization): retire region-coupled interface packs (#1276)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T19:39:48Z"
+  created_at: "2026-12-07T19:49:29Z"
