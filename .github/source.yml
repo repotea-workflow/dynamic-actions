@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4b674ba0e7120e202439d8f5ecea19f3ac82e963"
+  sha: "25c5526010eb9576568b863f8f9d9a2be70f257b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48131893709
+  run_id: 48132258475
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(consumables): align Hawk margins and Robin preview (#1284)\n\n* feat(consumables): align Hawk margins and Robin preview\n\n* fix(robin): route consumable editors to canonical URLs\n\n* test(hawk): supply required consumable margins in fixtures\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(swan): inherit consumable margins and unify paper borders (#1283)\n\n* feat(swan): inherit consumable margins and unify paper borders\n\n* fix(swan): verify continuous stock and printable area\n\n* fix(swan): preserve continuous roll identity and length\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-08T18:35:23Z"
+  created_at: "2026-12-08T18:37:31Z"
