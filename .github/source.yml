@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "7cfe236d9a4f865365de520b4ea1653039ffa609"
+  sha: "c59790b639813f8704505de975db2276209ee387"
   ref_type: "branch"
-  ref_name: "fix/quicktext-printable-area-clip"
-  run_id: 48108004995
+  ref_name: "main"
+  run_id: 48113124137
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): fit Quick Text rasters within printable area"
+  message: "fix(print): fit Quick Text rasters within printable area (#508)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T16:37:03Z"
+  created_at: "2026-12-08T17:01:28Z"
