@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "bfa52f8b7a5000247e325a59de152e464db644d3"
+  sha: "a3970acd5db57ed979d100475f2a6026a3ac1ce6"
   ref_type: "branch"
-  ref_name: "fix/aviary-multilingual-locale-canonical"
-  run_id: 47988792201
+  ref_name: "main"
+  run_id: 47989392099
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): preserve translations when source locales collide"
+  message: "fix(robin): canonicalize multilingual source languages\n\n* fix(robin): canonicalize multilingual source languages\n\n* fix(robin): recognize dynamic localization diagnostic routes\n\n* fix(robin): preserve translations when source locales collide\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-08T04:44:14Z"
+  created_at: "2026-12-08T04:49:00Z"
