@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a3970acd5db57ed979d100475f2a6026a3ac1ce6"
+  sha: "0902d0d76017587227fc02beb1b3b765ce69ee8a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47989392099
+  ref_name: "chore/nib-allblue-0210"
+  run_id: 48053330250
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): canonicalize multilingual source languages\n\n* fix(robin): canonicalize multilingual source languages\n\n* fix(robin): recognize dynamic localization diagnostic routes\n\n* fix(robin): preserve translations when source locales collide\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "chore(swan): upgrade nib and allblue to 0.2.10"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-08T04:49:00Z"
+  created_at: "2026-12-08T11:49:02Z"
