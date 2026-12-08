@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "19c6346efc8182b13be152efe733369fe5707940"
+  sha: "4b674ba0e7120e202439d8f5ecea19f3ac82e963"
   ref_type: "branch"
-  ref_name: "feat/aviary-1282-swan-consumables-margins"
-  run_id: 48128185894
+  ref_name: "main"
+  run_id: 48131893709
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): preserve continuous roll identity and length"
+  message: "feat(consumables): align Hawk margins and Robin preview (#1284)\n\n* feat(consumables): align Hawk margins and Robin preview\n\n* fix(robin): route consumable editors to canonical URLs\n\n* test(hawk): supply required consumable margins in fixtures\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-08T18:16:37Z"
+  created_at: "2026-12-08T18:35:23Z"
