@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "9e1512051b2af951e520af724e531bef2706e151"
+  sha: "3b80248a717bbf6d84b72b59ebebd5a89f5c7301"
   ref_type: "branch"
-  ref_name: "fix/aviary-multilingual-locale-canonical"
-  run_id: 47986207392
+  ref_name: "fix/aviary-1277-swan-dev-3finger-5s"
+  run_id: 47987033715
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): recognize dynamic localization diagnostic routes"
+  message: "fix(swan): require a three-finger hold for developer mode"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-08T04:24:08Z"
+  created_at: "2026-12-08T04:30:22Z"
