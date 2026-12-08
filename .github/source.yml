@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "dbe64ffd687ddd5dcf805137e7549f0bab4de65c"
+  sha: "9e1512051b2af951e520af724e531bef2706e151"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 47903824181
+  ref_name: "fix/aviary-multilingual-locale-canonical"
+  run_id: 47986207392
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(localization): retire region-coupled interface packs (#1276)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(robin): recognize dynamic localization diagnostic routes"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-07T19:49:29Z"
+  created_at: "2026-12-08T04:24:08Z"
