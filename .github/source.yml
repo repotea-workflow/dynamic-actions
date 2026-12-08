@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "55b2bee14778d47e301ec08e979741296535b84a"
-  ref_type: "tag"
-  ref_name: "v1.0.16"
-  run_id: 47859415771
+  sha: "7cfe236d9a4f865365de520b4ea1653039ffa609"
+  ref_type: "branch"
+  ref_name: "fix/quicktext-printable-area-clip"
+  run_id: 48108004995
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Preserve faint strokes in document enhancement (#506)\n\n* fix(image-print): preserve faint strokes in document enhancement\n\n* fix(image-print): keep document enhancement interactive\n\n* fix(image-print): prioritize drag previews and preserve crisp strokes\n\n* fix(image-print): preserve printed ink inside soft shadows\n\n* fix(image-print): keep asymmetric shadow troughs white"
+  message: "fix(print): fit Quick Text rasters within printable area"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-07T15:52:55Z"
+  created_at: "2026-12-08T16:37:03Z"
