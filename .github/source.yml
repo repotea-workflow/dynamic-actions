@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "3b80248a717bbf6d84b72b59ebebd5a89f5c7301"
+  sha: "47937ad5437450cbab4fe2e1c33ac64225ff0101"
   ref_type: "branch"
-  ref_name: "fix/aviary-1277-swan-dev-3finger-5s"
-  run_id: 47987033715
-  run_attempt: 2
+  ref_name: "main"
+  run_id: 47988498767
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): require a three-finger hold for developer mode"
+  message: "fix(swan): require a three-finger hold for developer mode (#1279)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-08T04:35:55Z"
+  created_at: "2026-12-08T04:41:47Z"
