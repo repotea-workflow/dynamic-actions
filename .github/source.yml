@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "c59790b639813f8704505de975db2276209ee387"
+  sha: "7e9c1a7b8467d8599ff5b88512a4040e3ec40bf5"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48113124137
+  ref_name: "fix/paper-width-and-multipage-locatemode"
+  run_id: 48127744995
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): fit Quick Text rasters within printable area (#508)"
+  message: "fix(print): allow declared A4 paper widths, preserve multi-page locateMode, and inset preview corners"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T17:01:28Z"
+  created_at: "2026-12-08T18:14:50Z"
