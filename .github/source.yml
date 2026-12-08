@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "790b34a196f63991b5d15f446c586fc3bba54d53"
+  sha: "9fce76fb744e0732e01258e0bc7c8a4b26564111"
   ref_type: "branch"
   ref_name: "feat/aviary-1281-consumables-margins"
-  run_id: 48123113578
+  run_id: 48127644534
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): route consumable editors to canonical URLs"
+  message: "test(hawk): supply required consumable margins in fixtures"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-08T17:50:58Z"
+  created_at: "2026-12-08T18:14:15Z"
