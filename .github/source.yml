@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "1545bae381719dc0e2d743978e9e05b6956516c4"
+  sha: "1743713bee4e5e1c21cd1be8efb65ccb70f02ae7"
   ref_type: "branch"
-  ref_name: "fix/preview-canedit-and-a4-settle"
-  run_id: 48151620418
+  ref_name: "main"
+  run_id: 48154942996
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): compute preview editability inside AnimatedBuilder and retry post-write DLE EOT settle"
+  message: "fix(print): compute preview editability inside AnimatedBuilder and retry post-write DLE EOT settle (#511)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-08T20:15:38Z"
+  created_at: "2026-12-08T20:32:46Z"
