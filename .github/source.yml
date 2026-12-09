@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "a93b73d60a0df0ba2ba58534f2cfbeef099e08f8"
+  sha: "dec748050c1ea727a3cf4067011ae50a268d5311"
   ref_type: "branch"
-  ref_name: "ao/ocr-layout/fix-ocr-reading-order"
-  run_id: 48350720958
+  ref_name: "ao/paper-width/custom-width-range"
+  run_id: 48352046215
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): preserve live append edits and wrapped questions"
+  message: "fix(print): align catalog width limits and compact preview"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:34:43Z"
+  created_at: "2026-12-09T16:41:07Z"
