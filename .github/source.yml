@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "66e694fec26fb8d2bd147e88a54507fc6aae1711"
+  sha: "35ad5463079c70e3e8b2016d1475f0e6b9bd2d95"
   ref_type: "branch"
-  ref_name: "feat/p08-web-editable-inspector"
-  run_id: 48346474622
+  ref_name: "fix/plate-p05-web-table-creation-editing"
+  run_id: 48346731916
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): integrate barcode parity into the inspector"
+  message: "fix(web): integrate barcode parity with table editing"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:14:45Z"
+  created_at: "2026-12-09T16:16:01Z"
