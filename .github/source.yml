@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "bc05121576e452bf4b61cdf4e0732235e8008c61"
+  sha: "f5852bca9a7a2b6ea24e4d22165e66cf4bc97975"
   ref_type: "branch"
-  ref_name: "ao/view-settings/p17-flutter-view-settings"
-  run_id: 48372720770
+  ref_name: "main"
+  run_id: 48372886722
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate-flutter): restore Flutter Web view settings and focal navigation"
+  message: "fix(barcode): restore code inspection and scanning (#374)\n\n* fix(barcode): restore code inspection and scanning\n\n* fix(barcode): preserve transparent and tight code defaults\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:21:21Z"
+  created_at: "2026-12-09T18:22:18Z"
