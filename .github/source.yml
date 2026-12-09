@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4eedffa4237fceedde565871e52d5ae9d6a07405"
+  sha: "74561a2033775286703782aa4ec545eb74bfc616"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w10-platform-media-pdf-qr"
-  run_id: 48301286411
+  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
+  run_id: 48301848253
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): wire real NSH mobile services, native entry points, and live async PDF cancellation"
+  message: "fix(waterfowl-nsh): capture claimed JSON bytes and commit cleanup strip before rename"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T12:24:56Z"
+  created_at: "2026-12-09T12:28:09Z"
