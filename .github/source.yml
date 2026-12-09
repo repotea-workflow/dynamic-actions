@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "1945dd6a1729da2b833bd2271f5bec632d940693"
+  sha: "ab739fbe2f35c812c768ade887e6b3b8b5eb4038"
   ref_type: "branch"
   ref_name: "feat/i16-parity-perf-qualification"
-  run_id: 48279492270
+  run_id: 48284983431
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(parity): regenerate revision-bound qualification report & raw logs for 76b1d463"
+  message: "docs(parity): regenerate revision-bound qualification report & raw logs for eb8373ac"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T10:17:28Z"
+  created_at: "2026-12-09T10:49:11Z"
