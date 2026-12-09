@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "4040eb5afbf8cae3d9cd17cf493a61d0e2832a7b"
+  sha: "73b6716386ea703c4aaae4f5e5ca78f51c95661c"
   ref_type: "branch"
-  ref_name: "feat/p14-clipboard-ordering-commands"
-  run_id: 48361595569
+  ref_name: "fix/plate-p18-clear-paper-canvas-overlays"
+  run_id: 48361738214
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(flutter): keep selection actions visible"
+  message: "test(web): merge PR #366 and harden PDF stream/white-fill assertions (#319)\n\nMerge origin/main (efbe8dc8, PR #366) while preserving P18's WCAG AA dark handle\ncontrast, and address PR #361 delta review #5:\n- Match PDF white fills across scn/SCN/sc/SC/rg/RG and grayscale g/G operators.\n- Fail immediately if any /FlateDecode PDF stream fails to inflate, and assert\n  at least one decoded stream on non-blank exports.\n- Align PR #366 resize-rotate Playwright zoom/origin helpers and selection.spec.ts\n  canvas readiness check with the 3 mm inset label and ruler-aware fit."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:26:28Z"
+  created_at: "2026-12-09T17:27:14Z"
