@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f584b6555df2c45bf698e544fabd8cf4504ba953"
+  sha: "d2354a1116671ea91ff8b4285950e1484db60b0d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48326821187
+  ref_name: "fix/plate-p01-click-selection-direct-manipulation"
+  run_id: 48326914017
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): wire barcode and QR insertion (#357)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(editor): restore canvas selection and direct manipulation"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T14:41:11Z"
+  created_at: "2026-12-09T14:41:45Z"
