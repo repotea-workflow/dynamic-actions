@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "069c1f78327dbff7ccc74e5cc32eaafeb5049699"
+  sha: "70b4cba2ae8530753d5d50bc1028515cc3eaa6bc"
   ref_type: "branch"
-  ref_name: "ao/robin-table-actions/robin-action-tooltips"
-  run_id: 48365543059
+  ref_name: "feat/w20-creative-assets-banners"
+  run_id: 48365972195
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): require icon-only table actions with tooltips"
+  message: "feat(waterfowl): port creative assets, home placements, and banners"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:45:50Z"
+  created_at: "2026-12-09T17:48:02Z"
