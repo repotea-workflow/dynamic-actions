@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "a7284eaa558e6abddb43bd7b15ed6faecd5eecc2"
+  sha: "8b93acf4467ac6bfaa505bcbbbd1f26ebabc21de"
   ref_type: "branch"
-  ref_name: "fix/plate-p06-flutter-insert-actions-vs-tools"
-  run_id: 48338238382
+  ref_name: "feat/p08-web-editable-inspector"
+  run_id: 48339536551
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(plate-flutter): address review findings for quiet-zone, picker safety, and ABI v2"
+  message: "feat(web): render editable inspector sections"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:35:43Z"
+  created_at: "2026-12-09T15:41:49Z"
