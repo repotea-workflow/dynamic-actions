@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "dad7f38d41051553d1b2fd629c60d8a83dcac6ee"
+  sha: "dd5638d9999fc643eb2eac5465ad053387b83bb6"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w03-unsigned-packages-floor"
-  run_id: 48270152851
+  ref_name: "feat/waterfowl-w06-hawk-runtime-client"
+  run_id: 48270381151
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(waterfowl-nsh): merge origin/main (W05) into W03 unsigned packages branch"
+  message: "feat(waterfowl-nsh): generate and freeze the Hawk runtime client"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T09:23:25Z"
+  created_at: "2026-12-09T09:25:00Z"
