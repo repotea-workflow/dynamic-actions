@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "897e2cba8b8fff75730554dc2218d6d18cd282bb"
+  sha: "f71d3444ab0ed226e14fdbd11f66c7046fb6fba7"
   ref_type: "branch"
-  ref_name: "ao/robin-table-actions/robin-action-tooltips"
-  run_id: 48370449456
+  ref_name: "ao/creative-opt-in/slice-1"
+  run_id: 48371309114
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): guard indexed store report controls"
+  message: "feat(creative): require explicit app adoption"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:10:26Z"
+  created_at: "2026-12-09T18:15:01Z"
