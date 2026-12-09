@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "b2511b7f80a7ccd613a9cc965a82a041780f72fb"
+  sha: "9bd3bbc3a9d049497ac45a3403f29c141b25f0d4"
   ref_type: "branch"
-  ref_name: "ao/dark-mode-labels/dark-label-visibility"
-  run_id: 48388814951
+  ref_name: "feat/p07-flutter-dynamic-text-emoji"
+  run_id: 48390056618
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): keep dark-mode label ink readable on white paper\n\nSeparate on-screen chrome from document paint so dark mode keeps a light\nthermal sheet and dark ink, without leaking chrome into exports."
+  message: "feat(plate-flutter): send typed toolbar commands for dynamic text and emoji"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:41:40Z"
+  created_at: "2026-12-09T19:47:54Z"
