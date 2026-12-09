@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5172cafba31675b024f4d8b04129c77217e561ce"
+  sha: "02120c13d93cd6c41b1b30d838e6dacc64ed07dc"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w10-platform-media-pdf-qr"
-  run_id: 48305565879
+  ref_name: "main"
+  run_id: 48305595531
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): address W10 review #3 startup, C-ABI, PNG, PDF, cancel, and QR findings"
+  message: "feat(waterfowl-nsh): W16 implement committed-source capability catalog, attestation and resource inventory (#1342)\n\n* feat(waterfowl-nsh): implement W16 committed-source catalog and attestation\n\n* fix(waterfowl-nsh): harden catalog and checkout validation\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T12:49:33Z"
+  created_at: "2026-12-09T12:49:42Z"
