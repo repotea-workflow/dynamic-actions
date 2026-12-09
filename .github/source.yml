@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8b5727e6308c7187d92e0b1b7d7809d104c0f246"
+  sha: "9b749be96f9f8e0408f0f2420a204ceab3741712"
   ref_type: "branch"
-  ref_name: "feat/p12-flutter-web-io-print"
-  run_id: 48372226390
+  ref_name: "main"
+  run_id: 48372452022
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): resolve fw_surface with PlateInsertDispatcher file menu"
+  message: "fix(plate): keep paper and canvas overlay rendering clear across engines (#319) (#361)\n\n* fix(plate): keep paper and canvas overlay rendering clear across engines (#319)\n\n* fix(plate): address PR #361 review findings for overlays, handles, mobile chrome, and fonts\n\n* fix(plate): address PR #361 delta review #2 findings\n\n* fix(plate): share printable export crop for placed frames and use chrome-free export baseline\n\n* test(web): assert zero paper chrome directly on exported PNG pixels and PDF streams\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:18:45Z"
+  created_at: "2026-12-09T18:20:09Z"
