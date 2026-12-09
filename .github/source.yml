@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6b7c416269c47f78b65d4e1c42ba57b093dc8bc2"
+  sha: "7d3324fa49461712caa49ddbd1b1a45d42f5dfd2"
   ref_type: "branch"
-  ref_name: "feat/p08-web-editable-inspector"
-  run_id: 48344419863
+  ref_name: "fix/plate-p06-flutter-insert-actions-vs-tools"
+  run_id: 48344972786
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): preserve inspector field validation and deferred input"
+  message: "merge: integrate origin/main (PR #363 barcode/QR parity)"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:05:06Z"
+  created_at: "2026-12-09T16:07:39Z"
