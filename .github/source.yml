@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "96142381612518c0c14549d3531df8c136375914"
+  sha: "733106e33198b3431953555fa61003aff297fac5"
   ref_type: "branch"
-  ref_name: "feat/p07-flutter-dynamic-text-emoji"
-  run_id: 48376352641
+  ref_name: "ao/view-settings/p17-flutter-view-settings"
+  run_id: 48377052096
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate-flutter): send typed toolbar commands for dynamic text and emoji"
+  message: "Merge remote-tracking branch 'origin/main' into ao/view-settings/p17-flutter-view-settings\n\n# Conflicts:\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/boundary.dart\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/fw_surface.dart\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/shell_view.dart\n#\tbindings/plate-flutter/src/plugins.rs\n#\tcrates/plate-plugins/plate-plugin-handles/src/handles/input.rs"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:39:05Z"
+  created_at: "2026-12-09T18:42:41Z"
