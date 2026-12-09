@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "285e57be3cf31cf8bb6d8cb49c0a559434022fc2"
+  sha: "3be39e10f386d1f0b8fc1cdac3b4df0a634724b7"
   ref_type: "branch"
-  ref_name: "feat/w26-feedback-ar-photo-galleries"
-  run_id: 48374653570
+  ref_name: "main"
+  run_id: 48375868672
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): persist AR cleanup and fence album revisions"
+  message: "fix(robin): require icon-only table actions with tooltips (#1357)\n\n* fix(robin): require icon-only table actions with tooltips\n\n* fix(robin): guard indexed store report controls\n\n* fix(robin): bind indexed cells to their column keys\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:30:57Z"
+  created_at: "2026-12-09T18:36:38Z"
