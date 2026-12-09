@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "e5a8008e96349c7dd2106d3f2d3205813eb405ff"
+  sha: "2fa105e6fd56855042c39fc2aefd29d7b6734ad5"
   ref_type: "branch"
-  ref_name: "feat/p10-web-inline-text-editing"
-  run_id: 48349467614
+  ref_name: "fix/plate-p06-flutter-insert-actions-vs-tools"
+  run_id: 48350118421
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): integrate inline editing with the typed inspector"
+  message: "merge: integrate origin/main (PR #365 editable inspector)"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:28:55Z"
+  created_at: "2026-12-09T16:32:13Z"
