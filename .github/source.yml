@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "66f0520c47728fd794a4b627528038a2c1384f6c"
+  sha: "3ab37a214c3cf1c9cbd4c3dc1e2f9d6688747e31"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
-  run_id: 48326801886
+  ref_name: "feat/waterfowl-w34-hawk-robin-nsh-source"
+  run_id: 48329046942
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): check dest identity on commit-failure rollback and persist published_dest manifest"
+  message: "feat(waterfowl): register NSH sources for native releases"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T14:41:14Z"
+  created_at: "2026-12-09T14:52:12Z"
