@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "fd4c81e3e32b9b0cf641492858b234ca05d4442e"
+  sha: "9cd55d1850880379a815deb1f06eec5f73cec088"
   ref_type: "branch"
-  ref_name: "feat/p07-flutter-dynamic-text-emoji"
-  run_id: 48369659514
+  ref_name: "ao/table-parity/p20-table-parity"
+  run_id: 48370281976
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate-flutter): send typed toolbar commands for dynamic text and emoji"
+  message: "fix(table): preserve merged content and shared interactions"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:06:09Z"
+  created_at: "2026-12-09T18:09:22Z"
