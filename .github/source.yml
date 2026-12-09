@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "67f7d577bb8b4bce862cb7bf019dcb081d85d18d"
+  sha: "9dd64a95b7e2e394a27d3fe4ec1d43d74e22fbb7"
   ref_type: "branch"
-  ref_name: "feat/p16-viewport-overlays"
-  run_id: 48391928940
+  ref_name: "main"
+  run_id: 48393500283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(web): qualify whole-sheet chrome-free exports"
+  message: "Restore Web layout showcase, route detail and embed composition (#382)\n\n* feat(web): restore layout showcase and embed composition\n\n* fix(web): reopen properties and synchronize the system theme\n\n* test(web): verify overlays with the whole-sheet output plan\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:57:25Z"
+  created_at: "2026-12-09T20:05:28Z"
