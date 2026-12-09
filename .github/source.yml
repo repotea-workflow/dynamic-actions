@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "b6fd222e6e166886bd4bbadb83ee2e5cf654e7ea"
+  sha: "082e92c34fd8b466ba85fe329caebbc11be1a94b"
   ref_type: "branch"
-  ref_name: "feat/w23-print-session-geometry"
-  run_id: 48335697050
+  ref_name: "main"
+  run_id: 48337826198
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): port W23 print session and shared physical printable-area geometry"
+  message: "feat(waterfowl): register NSH sources for native releases (#1346)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:23:48Z"
+  created_at: "2026-12-09T15:33:49Z"
