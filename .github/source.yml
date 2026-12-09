@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "b27f176bbe79302fb6a01e82de1fca7ff465cdc9"
+  sha: "5062cd3e683662b3957ca8839424a77117c181f7"
   ref_type: "branch"
-  ref_name: "feat/p10-web-inline-text-editing"
-  run_id: 48348202665
+  ref_name: "main"
+  run_id: 48348633110
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): align multiline inline edit with canvas baselines"
+  message: "feat(web): render editable inspector sections (#365)\n\n* feat(web): render editable inspector sections\n\n* fix(web): preserve inspector field validation and deferred input\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:22:47Z"
+  created_at: "2026-12-09T16:24:44Z"
