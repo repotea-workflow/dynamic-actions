@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "ad9d3948df2575dda988fc89687f0e926911388b"
+  sha: "88c1850757c819a9a0bef89f064143c1c1f23aa9"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48360087949
+  run_id: 48360111114
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): protect worksheet print and restore threshold response (#518)\n\n* fix(image-print): protect worksheet print and restore threshold response\n\n* fix(image-print): address worksheet filter review regressions\n\n* fix(image-print): clear bleed shoulders and ease navy cleanup"
+  message: "Preserve OCR reading order in worksheets and Wrong Question Book (#517)\n\n* fix(ocr): preserve worksheet reading order and inline tables\n\n* fix(ocr): retain editor focus when entering a table\n\n* test(ocr): exercise inline tables through end-to-end flows\n\n* fix(ocr): preserve small grids and native answer boundaries\n\n* fix(ocr): preserve live append edits and wrapped questions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T17:19:11Z"
+  created_at: "2026-12-09T17:19:15Z"
