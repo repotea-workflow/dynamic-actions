@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "7cfe7fc9862a4ce36bd52a2875dbb3028b454f64"
+  sha: "7ab2ab2fd7c48e4d9e5906e86fea976147e5727a"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w15-contract-app-shell"
-  run_id: 48322682280
+  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
+  run_id: 48323927881
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): address app shell review findings"
+  message: "fix(waterfowl-nsh): rollback failed SQLite commits safely and close Flutter rollback claim window"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T14:20:52Z"
+  created_at: "2026-12-09T14:27:02Z"
