@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d08f068ebc44b4b21aba0cd7c664e3d0874a221a"
+  sha: "4e13bc928aa328a177c2a7f789514da4716c0ecc"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w21-image-editing-shaders-raster"
-  run_id: 48345632814
+  ref_name: "main"
+  run_id: 48347603651
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(waterfowl): sync W21 with W34 on main"
+  message: "feat(waterfowl): port W21 image editing, shaders, and raster operations (#1347)\n\n* feat(waterfowl): port deterministic image editing and shaders\n\n* fix(waterfowl): bound image decoding and match shader limits\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:10:43Z"
+  created_at: "2026-12-09T16:20:17Z"
