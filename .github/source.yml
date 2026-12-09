@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "36feca082e20a71d8fead372af21eaf99b19e579"
+  sha: "a93b73d60a0df0ba2ba58534f2cfbeef099e08f8"
   ref_type: "branch"
-  ref_name: "ao/paper-width/custom-width-range"
-  run_id: 48342022841
-  run_attempt: 2
+  ref_name: "ao/ocr-layout/fix-ocr-reading-order"
+  run_id: 48350720958
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): respect stock limits and restore paper geometry"
+  message: "fix(ocr): preserve live append edits and wrapped questions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:05:20Z"
+  created_at: "2026-12-09T16:34:43Z"
