@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "7db209368ac29bef6d2540e5103eb4fab033324e"
+  sha: "3c99ca446fff57eca753da5c46f03e471031c3c1"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w10-platform-media-pdf-qr"
-  run_id: 48308941795
+  ref_name: "feat/waterfowl-w14-shared-avy-widgets"
+  run_id: 48309393791
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): address W10 review #4 launcher, iOS main, FileProvider, and stale batch rollback"
+  message: "fix(waterfowl): clear stale icons after asset failure"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T13:08:24Z"
+  created_at: "2026-12-09T13:10:55Z"
