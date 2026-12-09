@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d4e8657b24a84b7565fb0894a3607705d3e6d50c"
+  sha: "e3bb5f2bd3983bea38f96382755e9012f6d82b10"
   ref_type: "branch"
-  ref_name: "feat/w01-waterfowl-flutter-backup"
-  run_id: 48230339091
+  ref_name: "main"
+  run_id: 48233032148
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): stage i18n bundle for OpenAPI checks"
+  message: "feat(waterfowl): preserve the pinned Flutter oracle (#1324)\n\n* feat(waterfowl): preserve the pinned Flutter oracle\n\n* fix(waterfowl): stage i18n bundle for OpenAPI checks\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T04:41:27Z"
+  created_at: "2026-12-09T05:03:13Z"
