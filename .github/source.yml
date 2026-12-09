@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "90609c038ffe80c920ed89cfc3fdfea0cdcdfd18"
+  sha: "4c4d12fc53930550e036be65e5d3bf85f591e06c"
   ref_type: "branch"
   ref_name: "feat/i13-barcode-table-converter"
-  run_id: 48235189441
+  run_id: 48237240677
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(plugins): atomic promote-first install, exact Labelab schemas, and v0.2 value bindings"
+  message: "fix(plugins): ownership-aware staging rollback and single-pass barcode binding"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T05:20:15Z"
+  created_at: "2026-12-09T05:36:12Z"
