@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "fed997968dbb97e9d37218ca5242b35cf104b75c"
+  sha: "2abb6fe3d99f4a6cb083cb7d43386b1d4ff2558c"
   ref_type: "branch"
-  ref_name: "feat/restore-selection-arrangement"
-  run_id: 48400450495
+  ref_name: "ao/image-picker/fix/p30-image-sources"
+  run_id: 48400746539
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate): restore selection arrangement controls"
+  message: "fix(image): retire unused assets and preserve Flutter import options"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:41:08Z"
+  created_at: "2026-12-09T20:43:00Z"
