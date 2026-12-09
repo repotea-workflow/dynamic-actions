@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8b93acf4467ac6bfaa505bcbbbd1f26ebabc21de"
+  sha: "589e88ecfac014e4de41d55571b31f745f0dcca1"
   ref_type: "branch"
-  ref_name: "feat/p08-web-editable-inspector"
-  run_id: 48339536551
+  ref_name: "fix/plate-p18-clear-paper-canvas-overlays"
+  run_id: 48339822556
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(web): render editable inspector sections"
+  message: "Merge origin/main (ddf71cad) and finalize PR #361 review fixes"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:41:49Z"
+  created_at: "2026-12-09T15:43:13Z"
