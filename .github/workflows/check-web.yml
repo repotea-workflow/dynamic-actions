@@ -1,0 +1,72 @@
+name: "[plate] Web SDK & Static Example"
+
+on:
+  push:
+    branches:
+      - "**"
+    tags:
+      - "v*-plate"
+
+permissions:
+  contents: read
+
+jobs:
+  web:
+    name: Web SDK and static example
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Resolve exact source revision
+        id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        with:
+          repository: boxliy/plate
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+
+      - name: Checkout Plate
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        with:
+          repository: boxliy/plate
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ steps.source.outputs.sha }}
+
+      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6
+        with:
+          version: 10.33.2
+          run_install: false
+
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - run: pnpm install --frozen-lockfile --prefer-offline
+
+      - name: Set up the workspace toolchain
+        run: rustup target add wasm32-unknown-unknown
+
+      - uses: Swatinem/rust-cache@e9d7b9f1e587218970671bac74e5511ed9506e6a # v2
+        with:
+          cache-bin: false
+
+      - name: Read the locked wasm-bindgen version
+        id: wasm_bindgen
+        run: |
+          version="$(awk '/^name = "wasm-bindgen"$/ { getline; gsub(/"/, "", $3); print $3 }' Cargo.lock)"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - uses: taiki-e/install-action@9f78f439ff4ba5688fff80825994fe9316579347 # v2
+        with:
+          tool: wasm-bindgen@${{ steps.wasm_bindgen.outputs.version }}
+
+      - name: Generate the SDK's WASM bindings
+        run: pnpm --filter @boxliy/plate-web build:wasm
+
+      - name: Typecheck the Web SDK and static example
+        run: pnpm --filter @boxliy/plate-web --filter @boxliy/plate-example-web typecheck
+
+      - name: Lint the static example
+        run: pnpm --filter @boxliy/plate-example-web lint

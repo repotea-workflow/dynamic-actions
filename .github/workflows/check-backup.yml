@@ -1,0 +1,65 @@
+name: "[plate] Archived Workspace"
+
+on:
+  push:
+    branches:
+      - "**"
+    tags:
+      - "v*-plate"
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    name: Archived Cargo, Flutter and Dart resolution
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Resolve exact source revision
+        id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        with:
+          repository: boxliy/plate
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+
+      - name: Checkout Plate
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        with:
+          repository: boxliy/plate
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ steps.source.outputs.sha }}
+
+      - name: Check whether archived dependency resolution is affected
+        id: affected
+        env:
+          SOURCE_BRANCH: ${{ steps.source.outputs.branch }}
+        run: |
+          if [[ -n "$SOURCE_BRANCH" && "$SOURCE_BRANCH" != main ]] &&
+             base="$(git merge-base HEAD origin/main)" &&
+             git diff --quiet "$base" HEAD -- backup rust-toolchain.toml .github/dyn-workflows/check-backup.yml; then
+            echo "No changes to archived dependency resolution"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check archived Cargo metadata
+        if: steps.affected.outputs.skip != 'true'
+        working-directory: backup
+        run: cargo metadata --locked --manifest-path rust/plate_core/Cargo.toml --no-deps > /dev/null
+
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        if: steps.affected.outputs.skip != 'true'
+        with:
+          flutter-version-file: backup/.fvmrc
+          cache: true
+
+      - name: Resolve archived Flutter and Dart dependencies
+        if: steps.affected.outputs.skip != 'true'
+        run: |
+          # Keep generated dependency files out of the frozen checkout.
+          cp -a backup "$RUNNER_TEMP/plate-backup"
+          cd "$RUNNER_TEMP/plate-backup"
+          for manifest in apps/*/pubspec.yaml packages/*/pubspec.yaml; do
+            (cd "${manifest%/pubspec.yaml}" && flutter pub get)
+          done

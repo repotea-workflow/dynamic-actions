@@ -1,0 +1,51 @@
+name: "[plate] Rust Workspace & Integrity"
+
+on:
+  push:
+    branches:
+      - "**"
+    tags:
+      - "v*-plate"
+
+permissions:
+  contents: read
+
+env:
+  CARGO_BUILD_JOBS: '2'
+
+jobs:
+  rust:
+    name: Rust workspace and baseline integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Resolve exact source revision
+        id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        with:
+          repository: boxliy/plate
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+
+      - name: Checkout Plate with history for the baseline inventory test
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+        with:
+          repository: boxliy/plate
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ steps.source.outputs.sha }}
+
+      - name: Set up the workspace toolchain
+        run: rustup target add wasm32-unknown-unknown
+
+      - uses: Swatinem/rust-cache@e9d7b9f1e587218970671bac74e5511ed9506e6a # v2
+        with:
+          cache-bin: false
+
+      - run: cargo fmt --all --check
+      - run: cargo run --locked -p xtask -- baseline verify --root backup
+      - run: cargo run --locked -p xtask -- boundaries check
+      - run: cargo test --locked -p xtask
+      - run: cargo check --locked --workspace
+      - run: cargo check --locked -p plate-render --no-default-features
+      - run: cargo check --locked -p plate-render --features all-engines
+      - run: cargo check --locked -p plate-wasm --target wasm32-unknown-unknown
