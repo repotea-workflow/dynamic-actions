@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "25e4a054eafe3eaee8cb42dd221f4428a46e792a"
+  sha: "ba61a277a128a6271ee44c168127c28216c94f34"
   ref_type: "branch"
-  ref_name: "ao/image-editing/fix/image-editing-qa"
-  run_id: 48334221802
+  ref_name: "ao/ocr-layout/fix-ocr-reading-order"
+  run_id: 48335348932
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): protect worksheet print and restore threshold response"
+  message: "test(ocr): exercise inline tables through end-to-end flows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T15:17:07Z"
+  created_at: "2026-12-09T15:22:10Z"
