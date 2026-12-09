@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "d12a46d2de10754d990e2d2fcc2e8c688b960a93"
+  sha: "1945dd6a1729da2b833bd2271f5bec632d940693"
   ref_type: "branch"
   ref_name: "feat/i16-parity-perf-qualification"
-  run_id: 48271901898
+  run_id: 48279492270
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(parity): publish updated qualification report, full-semantics frozen Flutter vs Rust logs, and live Flutter SDK leak evidence"
+  message: "docs(parity): regenerate revision-bound qualification report & raw logs for 76b1d463"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T09:33:30Z"
+  created_at: "2026-12-09T10:17:28Z"
