@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "91c590c9c10414e74052fc140a9f5240d1f1bb38"
+  sha: "db19549f587764eece67c6964d07604c315bf1e2"
   ref_type: "branch"
-  ref_name: "feat/p12-flutter-web-io-print"
-  run_id: 48394133087
+  ref_name: "ao/layout-showcase/feat/p43-layout-showcase"
+  run_id: 48394161490
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): integrate P07 typed toolbar with real file menu"
+  message: "feat(examples-flutter): restore layout showcase and routable host widgets"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:08:43Z"
+  created_at: "2026-12-09T20:08:48Z"
