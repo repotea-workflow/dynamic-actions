@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "dd5638d9999fc643eb2eac5465ad053387b83bb6"
+  sha: "e309ee5a411b5bc47bb7ddf591f167a401b4a86d"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w06-hawk-runtime-client"
-  run_id: 48270381151
+  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
+  run_id: 48270623721
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): generate and freeze the Hawk runtime client"
+  message: "feat(waterfowl-nsh): W08 port secure credentials, preferences and local vault adoption"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T09:25:00Z"
+  created_at: "2026-12-09T09:26:03Z"
