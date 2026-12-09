@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "1411995cfa540209a0f591ed93340e0d71a8f403"
+  sha: "12f90dbb1efcfbaad1edc763919cd2f4b224d20a"
   ref_type: "branch"
-  ref_name: "feat/w35-buildbox-nsh-compile"
-  run_id: 48389085286
+  ref_name: "ao/robin-editor-regions/effective-regions"
+  run_id: 48392200396
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): close W35 review #5 blockers for #1320"
+  message: "fix(robin): address geography and multilingual review findings"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:43:06Z"
+  created_at: "2026-12-09T19:59:05Z"
