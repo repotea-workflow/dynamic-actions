@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0f19d0cbbede66e57f9cc60c20b3100331b39bcd"
+  sha: "d6372d8709ac25b3c3501141780fdcf05a3f7bed"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w11-print-transport-nib"
-  run_id: 48295558190
+  ref_name: "main"
+  run_id: 48295960978
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): port W11 print transport and Nib dispatch"
+  message: "feat(waterfowl-nsh): enforce W13 theme and icon inheritance (#1335)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T11:51:20Z"
+  created_at: "2026-12-09T11:53:39Z"
