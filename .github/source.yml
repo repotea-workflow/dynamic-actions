@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "0b5220301b7e5c8f9f3bad08e8b30a556e200c9e"
+  sha: "6efd9f204f0a9c1bbfc825715bbb486a9e15e122"
   ref_type: "branch"
-  ref_name: "ao/web-glyph-drop/fix-web-glyphs"
-  run_id: 48402535199
+  ref_name: "ao/image-picker/fix/p30-image-sources"
+  run_id: 48403046956
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): restore glyphs the example subset leaves blank\n\nThe bundled example face has an empty .notdef and no h, p, slash, or E.\nKeep every registered face on the text fallback list, and size the photo\nlabel so the full phrase fits on its line."
+  message: "chore(plate): merge P12 and P55 into image source work"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:52:45Z"
+  created_at: "2026-12-09T20:54:55Z"
