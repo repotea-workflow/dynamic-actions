@@ -80,6 +80,7 @@ jobs:
           - lane: oss
             name: Alibaba OSS acceptance
     env:
+      CARGO_BUILD_JOBS: "2"
       CARGO_PROFILE_DEV_DEBUG: "0"
       CARGO_PROFILE_TEST_DEBUG: "0"
       CARGO_INCREMENTAL: "0"
@@ -117,7 +118,7 @@ jobs:
           echo "RUSTC_WRAPPER=sccache" >> "$GITHUB_ENV"
 
       - name: Install Just
-        if: matrix.lane == 'db' || matrix.lane == 'oss'
+        if: matrix.lane == 'db' || matrix.lane == 'oss' || matrix.lane == 'openapi'
         uses: taiki-e/install-action@782607f383d1c9d72a26177e2594cd8dad0f3840
 
       - name: Check Rust formatting, types, and lints
@@ -166,7 +167,7 @@ jobs:
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
         if: matrix.lane == 'openapi'
         with:
-          flutter-version-file: waterfowl/.fvmrc
+          flutter-version-file: waterfowl/fixtures/baseline/hawk/.fvmrc
           channel: stable
           cache: true
           pub-cache-key: 'aviary-openapi-:os:-:arch:-:channel:-:version:'
@@ -175,25 +176,12 @@ jobs:
         if: matrix.lane == 'openapi'
         run: pnpm --dir songbirds install --frozen-lockfile
 
-      - name: Resolve OpenAPI Dart tooling and serializer dependencies
-        if: matrix.lane == 'openapi'
-        working-directory: waterfowl
-        run: |
-          (cd tools/swan_build && dart pub get --enforce-lockfile)
-          # The drift check resolves its temporary Runtime SDK with --offline.
-          # Prime only that package's dependencies, seeded from the workspace lock.
-          runtime_deps="$(mktemp -d)"
-          trap 'rm -rf "$runtime_deps"' EXIT
-          sed '/^resolution: workspace$/d' packages/core/runtime_api/pubspec.yaml > "$runtime_deps/pubspec.yaml"
-          cp pubspec.lock "$runtime_deps/pubspec.lock"
-          (cd "$runtime_deps" && dart pub get)
-
       - name: Verify OpenAPI and generated clients
         if: matrix.lane == 'openapi'
-        working-directory: waterfowl/tools/swan_build
         env:
+          AVIARY_DART: dart
           CARGO_TARGET_DIR: ${{ github.workspace }}/raptors/target
-        run: dart run bin/generate_api.dart check
+        run: just generate-check
 
       - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1
         if: matrix.lane == 'db' && matrix.shard == '0/4'
@@ -210,11 +198,10 @@ jobs:
           path: .contract-buildbox
           persist-credentials: false
 
-      - name: Resolve Dart build tool contracts
+      - name: Resolve the Buildbox contract consumer
         if: matrix.lane == 'db' && matrix.shard == '0/4'
-        run: |
-          (cd waterfowl/tools/swan_build && dart pub get --enforce-lockfile)
-          (cd .contract-buildbox && dart pub get --enforce-lockfile)
+        working-directory: .contract-buildbox
+        run: dart pub get --enforce-lockfile
 
       - name: Verify database migrations and API integration
         if: matrix.lane == 'db'

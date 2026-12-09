@@ -49,107 +49,40 @@ jobs:
   gates:
     needs: source
     if: needs.source.outputs.affected != 'skip'
-    name: ${{ matrix.label || matrix.name }}${{ matrix.count && format(' ({0}/{1})', matrix.shard, matrix.count) || '' }}
+    name: Waterfowl contract probes
     runs-on: ubuntu-24.04
-    strategy:
-      fail-fast: false
-      matrix:
-        lane: [swan, packages]
-        shard: [0, 1, 2, 3, 4, 5]
-        include:
-          - lane: swan
-            count: 6
-            label: Swan widget tests
-          - lane: packages
-            count: 6
-            label: Waterfowl package tests
-          - lane: analysis
-            label: Swan resources, format, and analysis
-          - lane: tools
-            label: Swan build tool tests
-          # Keep the existing Gradle cache identity for the APK job.
-          - lane: apk
-            name: Android debug APK and 16 KB alignment
+    env:
+      CARGO_BUILD_JOBS: "2"
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Checkout source repository
-        uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
+      - name: Checkout contract sources
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
           ref: ${{ needs.source.outputs.sha }}
-      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+          sparse-checkout: |
+            waterfowl/tools/boundary_guard
+            songbirds
+          persist-credentials: false
+
+      - uses: taiki-e/install-action@782607f383d1c9d72a26177e2594cd8dad0f3840
+
+      - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6
         with:
-          flutter-version-file: waterfowl/.fvmrc
-          channel: stable
-          cache: true
-          pub-cache-key: ${{ matrix.lane == 'tools' && 'aviary-swan-build-:os:-:arch:-:version:' || '' }}
-      - name: Resolve locked dependencies
-        if: matrix.lane != 'tools'
-        working-directory: waterfowl
-        env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
-          GIT_TERMINAL_PROMPT: "0"
-          GIT_CONFIG_COUNT: "1"
-          GIT_CONFIG_KEY_0: credential.https://github.com.helper
-          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
-        run: dart tool/develop.dart resolve-deps
-      - name: Pull Git LFS (Swan assets)
-        run: |
-          git lfs install
-          git lfs pull
-      # Av-F3 / Av-E5: Git-pinned theme/icon bytes + bundled index (same as develop.dart check).
-      - name: Verify local Swan resources
-        if: matrix.lane == 'analysis'
-        working-directory: waterfowl
-        run: |
-          dart run tools/swan_build/bin/verify_local_resources.dart --repo ..
-          dart run tools/swan_build/bin/verify_local_resources.dart --repo .. --closure
-      - name: Check Dart formatting
-        if: matrix.lane == 'analysis'
-        working-directory: waterfowl
-        run: dart tool/develop.dart format-check
-      - name: Analyze Flutter workspace
-        if: matrix.lane == 'analysis'
-        working-directory: waterfowl
-        run: dart tool/develop.dart analyze
-      - name: Resolve and test the Swan build tools
-        if: matrix.lane == 'tools'
-        working-directory: waterfowl/tools/swan_build
-        run: |
-          dart pub get --enforce-lockfile
-          dart test --concurrency=2
-      - name: Run Flutter tests
-        if: matrix.count
-        working-directory: waterfowl
-        env:
-          TEST_SHARD: ${{ format('{0}/{1}', matrix.shard, matrix.count) }}
-          TEST_GROUP: ${{ matrix.lane }}
-        run: dart tool/develop.dart test "$TEST_SHARD" "$TEST_GROUP"
-      - name: Set up Gradle caching for the Flutter wrapper
-        if: matrix.lane == 'apk'
-        uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+          version: 10.33.2
+          run_install: false
+
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
         with:
-          cache-read-only: ${{ github.ref_name != 'boxliy/aviary' }}
-      - name: Install the Gradle repository policy
-        if: matrix.lane == 'apk'
-        run: |
-          gradle_home="${GRADLE_USER_HOME:-$HOME/.gradle}"
-          install -D -m 644 .github/ci/gradle-mirror.init.gradle "$gradle_home/init.d/swan-mirror.init.gradle"
-          printf '\norg.gradle.workers.max=2\norg.gradle.daemon=false\norg.gradle.caching=true\n' >> "$gradle_home/gradle.properties"
-      - name: Stage pinned Swan CI App Spec
-        if: matrix.lane == 'apk'
-        working-directory: waterfowl
-        run: dart run tools/swan_build/bin/bootstrap.dart --spec-file tools/swan_build/test/fixtures/ci-android-debug-spec.json
-      # Verbose Flutter output exposes Gradle repository audits and HTTP retries.
-      - name: Build Android APK
-        if: matrix.lane == 'apk'
-        working-directory: waterfowl/apps/swan
-        run: flutter --verbose build apk --debug --no-pub
-      - name: Verify Android APK 16KB ELF & ZIP alignment
-        if: matrix.lane == 'apk'
-        working-directory: waterfowl
-        run: dart run tools/swan_build/bin/verify_android_16kb.dart --require-lib libsqlite3.so apps/swan/build/app/outputs/flutter-apk/app-debug.apk
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: songbirds/pnpm-lock.yaml
+
+      - name: Install TypeScript tooling
+        run: pnpm --dir songbirds --filter @aviary/songbirds install --frozen-lockfile
+
+      - name: Compile and run Rust and TypeScript contracts
+        run: just check-waterfowl
 
   android:
     name: Android Checks
@@ -169,34 +102,3 @@ jobs:
           else
             test "$RESULT" = success
           fi
-# iOS Checks are disabled until a macOS runner is available.
-# Restore this job in a dedicated iOS Checks workflow when re-enabling.
-#   ios:
-#     needs: source
-#     name: iOS Checks
-#     runs-on: macos-15
-#     steps:
-#       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-#       - name: Checkout source repository
-#         uses: repotea-workspace/kangumi/github-actions/clone-dyn@409d2508a6efdd1b6f8ec991ddc8b4f3c944ae5f
-#         with:
-#           repository: boxliy/aviary
-#           token: ${{ secrets.GH_TOKEN_0X128BIT }}
-#           ref: ${{ needs.source.outputs.sha }}
-#       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2
-#         with:
-#           flutter-version: 3.47.4
-#           channel: stable
-#       - name: Resolve locked dependencies
-#         working-directory: waterfowl
-#         env:
-#           GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
-#           GIT_TERMINAL_PROMPT: "0"
-#           GIT_CONFIG_COUNT: "1"
-#           GIT_CONFIG_KEY_0: credential.https://github.com.helper
-#           GIT_CONFIG_VALUE_0: "!gh auth git-credential"
-#         run: dart tool/develop.dart resolve-deps
-#       # Stage an explicit iOS CI App Spec before building.
-#       - name: Build iOS simulator app
-#         working-directory: waterfowl/apps/swan
-#         run: flutter build ios --simulator --debug --no-pub
