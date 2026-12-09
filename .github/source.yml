@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f357a5845675e0da94ce408dd309b1ca2acba2f8"
+  sha: "5b0da853bb5189d76a574a248605b2ba963299d4"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w19-account-services"
-  run_id: 48359375035
+  ref_name: "feat/w35-buildbox-nsh-compile"
+  run_id: 48360493007
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): address W19 session and avatar review"
+  message: "feat(waterfowl-nsh): W35 add Buildbox credential-free NSH compile\n\nMerge W18 swan-build commands and add compile_contract, buildbox_compile orchestration, verify-compile-stage/compile-release CLI, hawk_debug build-spec projection, and TypeScript contract probes."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:15:50Z"
+  created_at: "2026-12-09T17:21:13Z"
