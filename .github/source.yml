@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "c6382cef0a57bc36520cb1aceec2ada58a087568"
+  sha: "7d0298314d23857bb2951d881cce3ee8a5657ae8"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48399685068
+  ref_name: "main"
+  run_id: 48399902164
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(web): build workshop and composer task surfaces\n\nAdd task-focused workshop and Composer chrome around /print-workshop and devhost scenarios, hide generic shell outlets, and cover the workflows with Playwright evidence."
+  message: "[P12] Implement Flutter Web open, download and print controls (#376)\n\n* feat(plate-flutter): add web and native file open, download, and print flows\n\n* fix(plate-flutter): address P12 review findings for web I/O\n\n* fix(plate-flutter): address delta review blockers for web I/O\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:37:36Z"
+  created_at: "2026-12-09T20:38:19Z"
