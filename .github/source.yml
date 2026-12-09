@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "6fa811d0461587d75687c489649270394f8fa592"
+  sha: "b0cbba59fb97438ab5e48d157f3f5aef3172f4e4"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48382270156
+  run_id: 48384303734
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Require explicit App adoption for Creative Editor resources (#1359)\n\n* feat(creative): require explicit app adoption\n\n* fix(creative): preserve eligible legacy delivery and removable adoptions\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(waterfowl-nsh): port W26 feedback and AR-photo galleries (#1355)\n\n* feat(waterfowl-nsh): W26 port feedback and AR-photo galleries, uploads and recovery\n\n* fix(waterfowl): address W26 media and recovery review\n\n* fix(waterfowl): persist AR cleanup and fence album revisions\n\n* fix(waterfowl): retry AR cleanup and refresh adoption snapshots\n\n* fix(waterfowl): preserve initial guest captures through reload\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:08:35Z"
+  created_at: "2026-12-09T19:18:43Z"
