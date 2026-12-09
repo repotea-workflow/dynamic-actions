@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6059faaee9ab9861edcbf3efaac88f8e53397098"
+  sha: "f0ef5a67ca9491087930fcfc5904b897df38124a"
   ref_type: "branch"
-  ref_name: "ao/renderer-readiness/p41-renderer-readiness"
-  run_id: 48380820860
+  ref_name: "ao/view-settings/p17-flutter-view-settings"
+  run_id: 48381439754
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(render): keep renderer readiness on current main\n\nPreserve renderer readiness, CPU fallback, and CanvasKit recovery\nwhile taking the merged editor, barcode, table, and overlay work."
+  message: "fix(plate): address review findings for safe area, snap guides, and minimap drag"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:01:37Z"
+  created_at: "2026-12-09T19:04:25Z"
