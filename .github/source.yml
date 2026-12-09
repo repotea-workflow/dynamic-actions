@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "4a1e9ef7c82097b4ff4e2eb3ef48966ce93722c9"
+  sha: "0c292d47f0e75d8a53a934a36ccb36fe31dc5a3f"
   ref_type: "branch"
-  ref_name: "feat/p12-flutter-web-io-print"
-  run_id: 48397386649
+  ref_name: "ao/dark-mode-labels/dark-label-visibility"
+  run_id: 48398827967
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): integrate renderer readiness"
+  message: "merge(main): keep resolved dark theme with renderer readiness"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:25:43Z"
+  created_at: "2026-12-09T20:33:06Z"
