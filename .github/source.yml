@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9cd55d1850880379a815deb1f06eec5f73cec088"
+  sha: "3d3803108363edacbbe4e2cb2fabac0dc383d624"
   ref_type: "branch"
-  ref_name: "ao/table-parity/p20-table-parity"
-  run_id: 48370281976
+  ref_name: "fix/plate-p18-clear-paper-canvas-overlays"
+  run_id: 48370614501
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(table): preserve merged content and shared interactions"
+  message: "merge: integrate origin/main (PR #368 clipboard and layer commands) (#319)\n\nPreserve PR #368's unified clipboard/layer commands and dynamic canvas geometry\nprojection in selection.spec.ts alongside P18's 80x50 mm ruler-aware fit and\ncompact mobile shell docking."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:09:22Z"
+  created_at: "2026-12-09T18:11:12Z"
