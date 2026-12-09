@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "94e490dfdf8589a15ee7870a67629275220cb1f5"
+  sha: "6f4e4b36ef3c79b5a0998fac8d21f1f7a730cb55"
   ref_type: "branch"
   ref_name: "feat/i16-parity-perf-qualification"
-  run_id: 48260379293
+  run_id: 48265191260
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(parity): publish raw SDK logs, compact replay logs, and verified I16 report"
+  message: "docs(parity): publish revision-bound qualification report, frozen Flutter vs Rust replay logs, and Wave 3 baseline capture"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T08:23:37Z"
+  created_at: "2026-12-09T08:53:43Z"
