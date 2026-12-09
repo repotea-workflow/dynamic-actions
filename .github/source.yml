@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5b0da853bb5189d76a574a248605b2ba963299d4"
+  sha: "42eaed6d7a5aa8177b41d42896b8cac46b3896fa"
   ref_type: "branch"
-  ref_name: "feat/w35-buildbox-nsh-compile"
-  run_id: 48360493007
+  ref_name: "ao/swan-build-commands/waterfowl-w18-swan-build"
+  run_id: 48361030270
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): W35 add Buildbox credential-free NSH compile\n\nMerge W18 swan-build commands and add compile_contract, buildbox_compile orchestration, verify-compile-stage/compile-release CLI, hawk_debug build-spec projection, and TypeScript contract probes."
+  message: "fix(waterfowl): address Swan build command review"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:21:13Z"
+  created_at: "2026-12-09T17:23:53Z"
