@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "cc2320a5a7c02360c9b0f43120ac3585bb4e75a7"
+  sha: "bd277fd8b82a0ded6bb23c3568fd1cdfba2c327f"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w15-contract-app-shell"
-  run_id: 48317965088
+  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
+  run_id: 48318070724
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl): rebuild the contract-only app shell"
+  message: "fix(waterfowl-nsh): isolate staged payloads, revalidate destination live, and copy source pre-commit"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T13:56:57Z"
+  created_at: "2026-12-09T13:57:44Z"
