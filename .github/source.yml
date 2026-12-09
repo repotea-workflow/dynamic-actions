@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "40a9fb2ccaaf85a9d635be69ac843aacaf670591"
+  sha: "5af19bc7219abfe8971a9e59dda7f875e6e8d41f"
   ref_type: "branch"
-  ref_name: "ao/web-layout-parity/feat/p42-layout-showcase"
-  run_id: 48391249459
+  ref_name: "main"
+  run_id: 48391482626
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(web): verify overlays with the whole-sheet output plan"
+  message: "feat(plate-flutter): send typed toolbar commands for dynamic text and emoji (#373)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:54:07Z"
+  created_at: "2026-12-09T19:55:44Z"
