@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "4e1d1f5629dbcd9c224068f5b5f59a54c77ca412"
+  sha: "25e4a054eafe3eaee8cb42dd221f4428a46e792a"
   ref_type: "branch"
-  ref_name: "ao/ocr-layout/fix-ocr-reading-order"
-  run_id: 48332426911
+  ref_name: "ao/image-editing/fix/image-editing-qa"
+  run_id: 48334221802
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): retain editor focus when entering a table"
+  message: "fix(image-print): protect worksheet print and restore threshold response"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T15:08:18Z"
+  created_at: "2026-12-09T15:17:07Z"
