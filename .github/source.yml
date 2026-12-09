@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a705c463cbc7bda31bbb219920f198d1a2a494eb"
+  sha: "8112b95d219863b1a96ae3239857682c724ffd02"
   ref_type: "branch"
   ref_name: "feat/w35-buildbox-nsh-compile"
-  run_id: 48399505233
+  run_id: 48403130580
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): integrate W20 after 8ed59ed5 for PR #1356\n\n# Conflicts:\n#\twaterfowl/tools/swan_build/src/hawk_debug.rs\n#\twaterfowl/tools/swan_build/src/native_closure.rs\n#\twaterfowl/tools/swan_build/src/platform_assembly.rs"
+  message: "fix(swan-build): pin NSH Android lock and freeze iOS embed-runtime"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:36:19Z"
+  created_at: "2026-12-09T20:55:24Z"
