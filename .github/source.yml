@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "b87135914180310a80f6f3ffe9071c7f73350f75"
+  sha: "5a9042d2794118665fdd76af282c8595c231f70c"
   ref_type: "branch"
-  ref_name: "feat/p12-flutter-web-io-print"
-  run_id: 48370879712
+  ref_name: "ao/barcode-inspector/p19-barcode-parity"
+  run_id: 48370874251
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate-flutter): add web and native file open, download, and print flows"
+  message: "fix(barcode): preserve transparent and tight code defaults"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:12:11Z"
+  created_at: "2026-12-09T18:12:27Z"
