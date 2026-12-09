@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f2b2d1ad013c9b7465415e9c4072cc1e241d89b2"
+  sha: "a8fde2add33ffacf9198f05c332a45d5c321ac34"
   ref_type: "branch"
-  ref_name: "feat/hawk-1325-runtime-font-languages"
-  run_id: 48242101440
+  ref_name: "main"
+  run_id: 48245570584
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): add runtime font languages, paging, and ID filtering"
+  message: "feat(waterfowl-nsh): scaffold reusable NSH workspace and boundary guard (#1326)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T06:14:11Z"
+  created_at: "2026-12-09T06:40:33Z"
