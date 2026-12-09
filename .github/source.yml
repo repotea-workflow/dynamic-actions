@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "cefd516e944274c34adfad31c38adad4ebbb8911"
+  sha: "48135152b497f91198eb6c47bf50ee37ba6b4fb4"
   ref_type: "branch"
-  ref_name: "feat/w20-creative-assets-banners"
-  run_id: 48380138461
+  ref_name: "main"
+  run_id: 48380666186
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): wire the Swan catalog runtime and guard banner links"
+  message: "feat(waterfowl-nsh): W23 port print session and shared physical printable-area geometry (#1348)\n\n* feat(waterfowl-nsh): port W23 print session and shared physical printable-area geometry\n\n* fix(waterfowl-nsh): address W23 review #1 parity findings\n\n* fix(waterfowl-nsh): wire native print raster preparer and Rust geometry bootstrap\n\n* fix(waterfowl-nsh): wire live Swan print dispatch, active-write cancel, and stale geometry validation\n\n* fix(waterfowl-nsh): export real editor PNG, share stock margins across preview and job, and render viewport-tied editor guide\n\n* fix(waterfowl-nsh): align editor scene guide with export crop and match preview fit/rotation to print\n\n* fix(waterfowl-nsh): rotate physical tile preview about full tile center and flip odd-turn dimensions\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:58:05Z"
+  created_at: "2026-12-09T19:01:07Z"
