@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f5852bca9a7a2b6ea24e4d22165e66cf4bc97975"
+  sha: "5d701559c9971df6c86dbe2d2692e3d403a20a13"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48372886722
+  ref_name: "ao/renderer-readiness/p41-renderer-readiness"
+  run_id: 48373906518
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(barcode): restore code inspection and scanning (#374)\n\n* fix(barcode): restore code inspection and scanning\n\n* fix(barcode): preserve transparent and tight code defaults\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(render): expose renderer readiness, fallback, and recovery\n\nPublish the active engine, execution mode, requested backend, failed asset,\nand recovery state. Keep the last painted frame when CanvasKit fails and\noffer a retry. CPU fallback is explicit when the GPU path is unavailable."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:22:18Z"
+  created_at: "2026-12-09T18:27:11Z"
