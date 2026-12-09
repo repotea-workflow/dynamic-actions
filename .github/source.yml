@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "445cdba0ca0ec5cf6312a0f726e430fd717da71c"
+  sha: "cfdad5f95226fd244385a9a8aefb0de92dd33a51"
   ref_type: "branch"
-  ref_name: "ao/barcode-inspector/p19-barcode-parity"
-  run_id: 48366770335
+  ref_name: "main"
+  run_id: 48368764658
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(barcode): restore code inspection and scanning"
+  message: "Unify editor clipboard and layer commands (#368)\n\n* feat(editor): unify clipboard and layer commands\n\n* fix(flutter): keep selection actions visible\n\n* test(flutter): use the SDK widget exports\n\n* test(web): project Flutter selection from canvas geometry\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:51:53Z"
+  created_at: "2026-12-09T18:02:34Z"
