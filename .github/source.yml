@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "bce8815e243844272fffeb6927690a3d2324f283"
+  sha: "78d890538f724bd8a814681cd93e5764ff0f129a"
   ref_type: "branch"
-  ref_name: "fix/migrate-to-dyn-actions"
-  run_id: 48228440979
+  ref_name: "main"
+  run_id: 48230854605
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): migrate Plate checks to dyn-actions"
+  message: "fix(ci): migrate Plate checks to dyn-actions (#299)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T04:26:21Z"
+  created_at: "2026-12-09T04:45:32Z"
