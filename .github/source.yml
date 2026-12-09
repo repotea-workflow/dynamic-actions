@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "cfdad5f95226fd244385a9a8aefb0de92dd33a51"
+  sha: "267efbbff532018c3988f5ac07dc8f9be5b6285c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48368764658
+  ref_name: "fix/plate-p18-clear-paper-canvas-overlays"
+  run_id: 48369540446
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Unify editor clipboard and layer commands (#368)\n\n* feat(editor): unify clipboard and layer commands\n\n* fix(flutter): keep selection actions visible\n\n* test(flutter): use the SDK widget exports\n\n* test(web): project Flutter selection from canvas geometry\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "test(web): merge PR #360 and parse balanced PDF stream dicts (#319)\n\nMerge origin/main (7310e3d8, PR #360 Flutter insert actions) cleanly while\npreserving P18's dark theme sync, legacy DejaVu font preservation, and clear\noverlays, and address PR #361 review #6:\n- Parse the complete balanced << ... >> stream dictionary before each stream\n  token in overlays.spec.ts so nested dicts (e.g. Form XObject /Group << ... >>)\n  never hide /Filter /FlateDecode or /Length.\n- Sample the cream card before re-enabling the minimap and give the 12-combo\n  DPR matrix a 150s budget under software SwiftShader."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:02:34Z"
+  created_at: "2026-12-09T18:05:47Z"
