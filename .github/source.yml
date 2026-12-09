@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "dbbbd1c2f1e9134b53a64caccbd85ed42ea68923"
+  sha: "dad7f38d41051553d1b2fd629c60d8a83dcac6ee"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48265987297
+  ref_name: "feat/waterfowl-w03-unsigned-packages-floor"
+  run_id: 48270152851
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): extract runtime contracts, IDs, services and utilities (#1330)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "chore(waterfowl-nsh): merge origin/main (W05) into W03 unsigned packages branch"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T08:58:41Z"
+  created_at: "2026-12-09T09:23:25Z"
