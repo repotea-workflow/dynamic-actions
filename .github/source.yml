@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "4f2dc95faa44a1233fa7f970f16f87137c1ccc96"
+  sha: "846f585bb2b330840e0692c9f5e93f07c8379471"
   ref_type: "branch"
-  ref_name: "feat/i16-parity-perf-qualification"
-  run_id: 48289079410
-  run_attempt: 2
+  ref_name: "main"
+  run_id: 48291247820
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(parity): sync Cargo.lock for plate-parity -> plate-flutter dependency"
+  message: "feat(plate): I16 full parity, 3-engine performance & qualification report (#300)\n\n* feat(plugins): port image, shape, drawing, and SVG tools\n\n* test(parity): implement I16 parity manifests, 3-engine qualification harness, and perf/stress suite\n\n* feat(parity): add I13 qualification checks and final Web/Flutter E2E parity reports\n\n* fix(parity): enforce revision-bound SDK logs, executable route/feature probes, and 3-engine perf/leak gates\n\n* docs(parity): publish revision-bound I16 qualification report and SDK evidence\n\n* fix(parity): expose Atlas tile telemetry, real ImagePlugin grant gate, individual 103/90/43 assertions, and non-vacuous replay checks\n\n* docs(parity): publish raw SDK logs, compact replay logs, and verified I16 report\n\n* fix(parity): bind frozen Flutter legacy replay, granular feature/plugin/route probes, unpacked archive grant print, and Wave 3 d8b29e0f regression gate\n\n* docs(parity): publish revision-bound qualification report, frozen Flutter vs Rust replay logs, and Wave 3 baseline capture\n\n* fix(parity): real legacy Flutter export/history/provenance, falsifiable F10/F12/F15/P04/P06b/tool probes, dynamic Wave 3 parser, and live SDK leak probe\n\n* docs(parity): publish updated qualification report, full-semantics frozen Flutter vs Rust logs, and live Flutter SDK leak evidence\n\n* fix(parity): track Wave 3 baseline, native FFI leak counters, full R22 semantics & live plugin commands\n\n* docs(parity): regenerate revision-bound qualification report & raw logs for 76b1d463\n\n* fix(parity): propagate Wave 3 DEFERRED, align drain-before-dispose probe, add R22 locale/placement & INSERT_IMAGE\n\n* docs(parity): regenerate revision-bound qualification report & raw logs for eb8373ac\n\n* fix(parity): exercise shipped plate_flutter insert_image & rollback, revert parallel plate.image.insert\n\n* docs(parity): regenerate revision-bound qualification report & raw logs for 7bf3acea\n\n* chore(parity): sync Cargo.lock for plate-parity -> plate-flutter dependency\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T11:22:29Z"
+  created_at: "2026-12-09T11:25:52Z"
