@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a99012d7a641bb29c0339c60c885cf468296d8dc"
+  sha: "ae75fe38fef926aaee47014392c5e939c07364d8"
   ref_type: "branch"
   ref_name: "feat/waterfowl-w10-platform-media-pdf-qr"
-  run_id: 48298255746
+  run_id: 48298395286
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): address W10 review findings across native host, handles, QR JNI, PDF, PNG, and guard"
+  message: "Merge remote-tracking branch 'origin/main' into feat/waterfowl-w10-platform-media-pdf-qr\n\n# Conflicts:\n#\twaterfowl/Cargo.lock"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T12:07:10Z"
+  created_at: "2026-12-09T12:08:00Z"
