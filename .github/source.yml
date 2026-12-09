@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d82913b18640f3248b83d62d987606e9d2933162"
+  sha: "dbbbd1c2f1e9134b53a64caccbd85ed42ea68923"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w03-unsigned-packages-floor"
-  run_id: 48261069915
+  ref_name: "main"
+  run_id: 48265987297
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): stage real NSH bytecode and enforce frozen iOS Info.plist policy"
+  message: "feat(waterfowl-nsh): extract runtime contracts, IDs, services and utilities (#1330)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T08:28:08Z"
+  created_at: "2026-12-09T08:58:41Z"
