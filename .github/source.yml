@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "bc059cc7d7ef61e8df5f73c950107e7c0f87668c"
+  sha: "d6bae16f7e564def744e488b9553a09e57526475"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
-  run_id: 48287113462
+  ref_name: "main"
+  run_id: 48287325052
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): harden W08 leases, scope registry, claim cleanup, DataStore and TS prefs"
+  message: "feat(waterfowl-nsh): W09 port Fluent packs, resource caches and verified offline fallbacks (#1333)\n\n* feat(waterfowl-nsh): port W09 Fluent packs and resource caches\n\n* fix(waterfowl-nsh): discard superseded resource responses\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T11:01:43Z"
+  created_at: "2026-12-09T11:03:07Z"
