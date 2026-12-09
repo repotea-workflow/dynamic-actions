@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "42eaed6d7a5aa8177b41d42896b8cac46b3896fa"
+  sha: "fd46393f28617f799e68e073ad2b3d2675016355"
   ref_type: "branch"
-  ref_name: "ao/swan-build-commands/waterfowl-w18-swan-build"
-  run_id: 48361030270
+  ref_name: "main"
+  run_id: 48361315760
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): address Swan build command review"
+  message: "feat(waterfowl): port W19 account, auth, preferences and support services (#1349)\n\n* feat(waterfowl): port account, auth, preferences and support services\n\n* fix(waterfowl): address W19 session and avatar review\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:23:53Z"
+  created_at: "2026-12-09T17:25:06Z"
