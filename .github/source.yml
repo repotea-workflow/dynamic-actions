@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "f0749178dc5e25f67afc08fcf5364f25a1c4a452"
+  sha: "1411995cfa540209a0f591ed93340e0d71a8f403"
   ref_type: "branch"
-  ref_name: "feat/w20-creative-assets-banners"
-  run_id: 48387728683
+  ref_name: "feat/w35-buildbox-nsh-compile"
+  run_id: 48389085286
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(waterfowl): reconcile W20 with W26 runtime transport"
+  message: "fix(waterfowl-nsh): close W35 review #5 blockers for #1320"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:35:51Z"
+  created_at: "2026-12-09T19:43:06Z"
