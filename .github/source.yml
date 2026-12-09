@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8f306266676609a2aebcfb0a9170c0c4640e22bf"
+  sha: "4f2dc95faa44a1233fa7f970f16f87137c1ccc96"
   ref_type: "branch"
   ref_name: "feat/i16-parity-perf-qualification"
-  run_id: 48288392822
+  run_id: 48289079410
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(parity): regenerate revision-bound qualification report & raw logs for 7bf3acea"
+  message: "chore(parity): sync Cargo.lock for plate-parity -> plate-flutter dependency"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T11:09:07Z"
+  created_at: "2026-12-09T11:13:03Z"
