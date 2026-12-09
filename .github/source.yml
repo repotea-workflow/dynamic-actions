@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6f593f87014e686dfa2df0a3dce8b52a146acbff"
+  sha: "8617ccb51e0b020360fa4e6ac5b5cbdb001a45c9"
   ref_type: "branch"
-  ref_name: "ao/web-layout-parity/feat/p42-layout-showcase"
-  run_id: 48390357505
+  ref_name: "ao/dark-mode-labels/dark-label-visibility"
+  run_id: 48390635622
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): merge typed inspector changes from main"
+  message: "merge(main): keep dark-mode paper colors with the typed inspector"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:49:25Z"
+  created_at: "2026-12-09T19:51:09Z"
