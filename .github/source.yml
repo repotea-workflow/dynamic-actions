@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "b7e7cf5fe85937e35173ace0d6581ab61a64c4d2"
+  sha: "90609c038ffe80c920ed89cfc3fdfea0cdcdfd18"
   ref_type: "branch"
   ref_name: "feat/i13-barcode-table-converter"
-  run_id: 48232095518
+  run_id: 48235189441
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into feat/i13-barcode-table-converter"
+  message: "fix(plugins): atomic promote-first install, exact Labelab schemas, and v0.2 value bindings"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T04:55:46Z"
+  created_at: "2026-12-09T05:20:15Z"
