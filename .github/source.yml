@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "61b8497f98a58542bf5b6c7cb1843ed8fd427bac"
+  sha: "52544c7e51130344247ff8db734f423964cc3106"
   ref_type: "branch"
-  ref_name: "fix/plate-p05-web-table-creation-editing"
-  run_id: 48342397462
+  ref_name: "main"
+  run_id: 48343887670
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(table): correct italic slant and validate physical sizes"
+  message: "fix(barcode): match Web barcode and QR rendering to Flutter (#363)\n\n* fix(barcode): match Web barcode and QR rendering to Flutter\n\n* fix(barcode): repair dialog dismissal and inspector footer\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:55:33Z"
+  created_at: "2026-12-09T16:02:42Z"
