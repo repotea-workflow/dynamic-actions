@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "8939b23f1ed2206202b9791aace0dd135f5f9382"
+  sha: "4e1d1f5629dbcd9c224068f5b5f59a54c77ca412"
   ref_type: "branch"
   ref_name: "ao/ocr-layout/fix-ocr-reading-order"
-  run_id: 48331665112
+  run_id: 48332426911
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): preserve worksheet reading order and inline tables"
+  message: "fix(ocr): retain editor focus when entering a table"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T15:04:52Z"
+  created_at: "2026-12-09T15:08:18Z"
