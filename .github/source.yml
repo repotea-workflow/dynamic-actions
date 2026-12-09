@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "841b71deb6fc7673d7f0a3d6fa1e55e50a91dc11"
+  sha: "4172eae50f5188c47deb95cd517224923c70dbb2"
   ref_type: "branch"
   ref_name: "feat/waterfowl-w03-unsigned-packages-floor"
-  run_id: 48251976171
+  run_id: 48254472036
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): prove unsigned NSH packages and exact Swan support floor"
+  message: "fix(waterfowl-nsh): enforce real binary packaging checks and clean-checkout CI gates"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T07:26:24Z"
+  created_at: "2026-12-09T07:44:04Z"
