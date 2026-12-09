@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a007d3fd99943be643ae6e5992979d7f7083ff10"
+  sha: "c9c0b3b1b29fb6237ff1b9ba493ea89bf19a20ea"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
-  run_id: 48329717764
+  ref_name: "main"
+  run_id: 48331684178
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): reconcile each skipped remap dest record and propagate cleanup errors"
+  message: "feat(waterfowl): rebuild the contract-only app shell (#1345)\n\n* feat(waterfowl): rebuild the contract-only app shell\n\n* fix(waterfowl): address app shell review findings\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T14:55:13Z"
+  created_at: "2026-12-09T15:05:12Z"
