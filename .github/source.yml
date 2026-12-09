@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "41cc48921aa7de4522309dbf42baace9f2dd8f3c"
+  sha: "ef6d26f43be64d779397dc87599f4422de9cb93b"
   ref_type: "branch"
-  ref_name: "feat/p14-clipboard-ordering-commands"
-  run_id: 48365180135
+  ref_name: "feat/p07-flutter-dynamic-text-emoji"
+  run_id: 48365635962
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(web): project Flutter selection from canvas geometry"
+  message: "feat(plate-flutter): send typed toolbar commands for dynamic text and emoji"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:44:05Z"
+  created_at: "2026-12-09T17:46:32Z"
