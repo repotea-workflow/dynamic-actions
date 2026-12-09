@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "e41918560b747b1867aefe06fb1273ab00c39b25"
+  sha: "897e2cba8b8fff75730554dc2218d6d18cd282bb"
   ref_type: "branch"
-  ref_name: "feat/w26-feedback-ar-photo-galleries"
-  run_id: 48369445636
+  ref_name: "ao/robin-table-actions/robin-action-tooltips"
+  run_id: 48370449456
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(waterfowl): refresh W26 against main"
+  message: "fix(robin): guard indexed store report controls"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:05:10Z"
+  created_at: "2026-12-09T18:10:26Z"
