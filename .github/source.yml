@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6e78446b7a63f3ece3674688b012e2a26e3ef9e7"
+  sha: "d9d35b1c0e6e4579754cd266e77d30d65b73fc03"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48353370959
+  ref_name: "fix/plate-p18-clear-paper-canvas-overlays"
+  run_id: 48354866541
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): enable table creation and cell editing (#362)\n\n* fix(web): enable table creation and cell editing\n\n* fix(table): correct italic slant and validate physical sizes\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "Merge origin/main (6e78446b, PR #362) and finalize PR #361 delta #4 test coverage"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:47:29Z"
+  created_at: "2026-12-09T16:54:19Z"
