@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "a093294435f8ea79efe7b53b0533299cfdb883df"
+  sha: "f584b6555df2c45bf698e544fabd8cf4504ba953"
   ref_type: "branch"
-  ref_name: "fix/plate-p04-web-barcode-qr-insertion"
-  run_id: 48324472628
+  ref_name: "main"
+  run_id: 48326821187
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): wire barcode and QR insertion"
+  message: "fix(web): wire barcode and QR insertion (#357)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T14:29:47Z"
+  created_at: "2026-12-09T14:41:11Z"
