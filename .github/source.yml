@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "8ed59ed5ffc66e8f237c6e2b1b72e965b5e06ce2"
+  sha: "f231d76755fbfaaf09b1a2c71c830c7f9ded865b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48396689566
+  run_id: 48399025673
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl): port W20 creative assets, home placements, and banners (#1358)\n\n* feat(waterfowl): port creative assets, home placements, and banners\n\n* fix(waterfowl): wire the Swan catalog runtime and guard banner links\n\n* fix(waterfowl): start the packaged catalog and pause banner autoplay\n\n* fix(waterfowl): preserve frozen catalog hosts and selected routes\n\n* test(hawk): refresh the NSH source registration fixture\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "Unify Robin multilingual editing and effective regions (#1360)\n\n* feat(robin): unify multilingual editing and region targeting\n\n* fix(robin): address geography and multilingual review findings\n\n* fix(robin): honor runtime tiers and template region eligibility\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:21:37Z"
+  created_at: "2026-12-09T20:33:43Z"
