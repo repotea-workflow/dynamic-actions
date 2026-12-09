@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "05576a9b7d320d1e310b76638b54465584191e21"
+  sha: "bf5187d87cf197b06a1ec5dcd851416f513e1a95"
   ref_type: "branch"
-  ref_name: "feat/i13-barcode-table-converter"
-  run_id: 48245686595
+  ref_name: "main"
+  run_id: 48247291344
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(converter): unify MemoryAssetStagingPort state under single Mutex"
+  message: "feat(plugins): port barcode, table, and upper-layer legacy converter (I13) (#296)\n\n* feat(plugins): port barcode, table, and upper-layer legacy converter (I13)\n\n* fix(plugins): address PR #296 review findings for barcode, table, and converter\n\n* fix(plugins): resolve PR #296 delta review findings\n\n* fix(plugins): atomic promote-first install, exact Labelab schemas, and v0.2 value bindings\n\n* fix(plugins): ownership-aware staging rollback and single-pass barcode binding\n\n* fix(converter): unify MemoryAssetStagingPort state under single Mutex\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T06:41:21Z"
+  created_at: "2026-12-09T06:53:15Z"
