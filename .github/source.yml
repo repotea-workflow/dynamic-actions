@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "781d61acd92664d38a0c422fc3204d3223e2dc2d"
+  sha: "90a571d2ecbe8fe57f25e614b7c457ee8d5ebe40"
   ref_type: "branch"
-  ref_name: "feat/p10-web-inline-text-editing"
-  run_id: 48345070103
+  ref_name: "fix/plate-p18-clear-paper-canvas-overlays"
+  run_id: 48346019318
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): preserve emoji rendering and integrate current main"
+  message: "Merge origin/main (52544c7e) and finalize PR #361 delta #2 fixes"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:08:03Z"
+  created_at: "2026-12-09T16:12:33Z"
