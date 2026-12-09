@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "7310e3d8ab647c1c13a7d10379cf833250d09469"
+  sha: "41cc48921aa7de4522309dbf42baace9f2dd8f3c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48365084872
+  ref_name: "feat/p14-clipboard-ordering-commands"
+  run_id: 48365180135
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(plate-flutter): separate Flutter insert actions from pointer tool activation (#360)\n\n* fix(plate-flutter): separate insert actions from pointer tool activation\n\n* fix(plate-flutter): address review findings for quiet-zone, picker safety, and ABI v2\n\n* fix(plate-flutter): bound quietZone, close picker race, unify photo replace, and add measured sizing & emoji picker\n\n* fix(plate-flutter): register bundled symbol font for emoji picker glyphs and bold serial\n\n* fix(plate-flutter): restore regular Time weight, back bold Serial with variable Roboto, and verify PNG emoji glyphs vs notdef\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "test(web): project Flutter selection from canvas geometry"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:43:33Z"
+  created_at: "2026-12-09T17:44:05Z"
