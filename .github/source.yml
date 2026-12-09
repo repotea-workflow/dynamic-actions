@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "be0207a2b59f0bfbfd1b811dccf2f7f00da849f0"
+  sha: "089bbf80497dca578013d11b179607b6e505e3f0"
   ref_type: "branch"
-  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
-  run_id: 48401102721
+  ref_name: "main"
+  run_id: 48401226811
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(drawing): restore full drawing and eraser tool lifecycle"
+  message: "fix(theme): keep dark-mode label ink readable on white paper (#383)\n\nSeparate on-screen chrome from document paint so dark mode keeps a light\nthermal sheet and dark ink, without leaking chrome into exports.\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:44:40Z"
+  created_at: "2026-12-09T20:45:16Z"
