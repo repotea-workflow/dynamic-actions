@@ -49,23 +49,43 @@ jobs:
   gates:
     needs: source
     if: needs.source.outputs.affected != 'skip'
-    name: Waterfowl contract probes
+    name: Waterfowl contracts and NSH workspace
     runs-on: ubuntu-24.04
     env:
       CARGO_BUILD_JOBS: "2"
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_PROFILE_TEST_DEBUG: "0"
+      CARGO_INCREMENTAL: "0"
     steps:
-      - name: Checkout contract sources
+      - name: Checkout Waterfowl and its baseline history
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           repository: boxliy/aviary
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
           ref: ${{ needs.source.outputs.sha }}
+          fetch-depth: 0
           sparse-checkout: |
-            waterfowl/tools/boundary_guard
+            waterfowl
             songbirds
           persist-credentials: false
 
       - uses: taiki-e/install-action@782607f383d1c9d72a26177e2594cd8dad0f3840
+
+      - name: Install pinned Rust and NSH
+        run: |
+          rust="$(jq -er .rust.version waterfowl/toolchain.lock.json)"
+          rustup toolchain install "$rust" --profile minimal --component clippy --component rustfmt
+          (cd waterfowl && just install-nsh "$RUNNER_TEMP/nsh")
+          echo "$RUNNER_TEMP/nsh/bin" >> "$GITHUB_PATH"
+
+      - name: Verify the frozen Flutter backup
+        run: |
+          test "$(git rev-parse HEAD:waterfowl_flutter_backup)" = 60fe6e58cfc99f24aa692e8e1daed60c925016d0
+          just verify-flutter-backup
+
+      - name: Verify Waterfowl boundaries and headless NSH builds
+        working-directory: waterfowl
+        run: just guard check-nsh check-reproducible
 
       - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6
         with:
@@ -79,9 +99,11 @@ jobs:
           cache-dependency-path: songbirds/pnpm-lock.yaml
 
       - name: Install TypeScript tooling
-        run: pnpm --dir songbirds --filter @aviary/songbirds install --frozen-lockfile
+        run: |
+          test "$(pnpm --version)" = "$(jq -er .pnpm.version waterfowl/toolchain.lock.json)"
+          pnpm --dir songbirds --filter @aviary/songbirds install --frozen-lockfile
 
-      - name: Compile and run Rust and TypeScript contracts
+      - name: Compile and run W01 backup contracts
         run: just check-waterfowl
 
   android:
