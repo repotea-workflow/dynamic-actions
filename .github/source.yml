@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8617ccb51e0b020360fa4e6ac5b5cbdb001a45c9"
+  sha: "c68b13f6387545bda29064c25d2ffe368a082675"
   ref_type: "branch"
-  ref_name: "ao/dark-mode-labels/dark-label-visibility"
-  run_id: 48390635622
+  ref_name: "ao/renderer-readiness/p41-renderer-readiness"
+  run_id: 48391044978
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): keep dark-mode paper colors with the typed inspector"
+  message: "chore(render): merge latest origin/main into renderer readiness\n\nKeep readiness, fallback, and recovery alongside inspector sections\nand the shared output sheet."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:51:09Z"
+  created_at: "2026-12-09T19:52:55Z"
