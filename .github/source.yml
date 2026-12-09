@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "2abb6fe3d99f4a6cb083cb7d43386b1d4ff2558c"
+  sha: "be0207a2b59f0bfbfd1b811dccf2f7f00da849f0"
   ref_type: "branch"
-  ref_name: "ao/image-picker/fix/p30-image-sources"
-  run_id: 48400746539
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48401102721
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image): retire unused assets and preserve Flutter import options"
+  message: "feat(drawing): restore full drawing and eraser tool lifecycle"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:43:00Z"
+  created_at: "2026-12-09T20:44:40Z"
