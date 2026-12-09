@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "ddf71caddd17e427c96ddfbf397ebc702531147c"
+  sha: "e93d82ad70db1a859f6d921e2ccff404eaccdb5a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48335302090
+  ref_name: "fix/plate-p06-flutter-insert-actions-vs-tools"
+  run_id: 48336168105
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): restore canvas selection and direct manipulation (#358)\n\n* fix(editor): restore canvas selection and direct manipulation\n\n* fix(handles): align controls and respect tool escape handling\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(plate-flutter): address review findings for quiet-zone, picker safety, and ABI v2"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:22:02Z"
+  created_at: "2026-12-09T15:25:58Z"
