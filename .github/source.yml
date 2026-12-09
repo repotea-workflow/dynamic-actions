@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "74561a2033775286703782aa4ec545eb74bfc616"
+  sha: "6c290411246e58ef9f936c893e9931031671922b"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
-  run_id: 48301848253
+  ref_name: "main"
+  run_id: 48302151806
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): capture claimed JSON bytes and commit cleanup strip before rename"
+  message: "feat(waterfowl-nsh): port W11 print transport and Nib dispatch (#1340)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T12:28:09Z"
+  created_at: "2026-12-09T12:30:10Z"
