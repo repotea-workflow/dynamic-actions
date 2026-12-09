@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "d42ce927d8898715ee6205244791e4eacc3d6838"
+  sha: "b2511b7f80a7ccd613a9cc965a82a041780f72fb"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48387873908
+  ref_name: "ao/dark-mode-labels/dark-label-visibility"
+  run_id: 48388814951
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(flutter): render typed inspector sections (#369)\n\n* feat(flutter): render typed inspector sections\n\n* fix(inspector): complete Flutter property editing\n\n* test(flutter): open inspector drawer in surface coverage\n\n* fix(inspector): advance EAN-13 serial data digits\n\n* fix(barcode): show EAN-13 serial check digit in labels\n\n* fix(web): show the EAN-13 serial preview check digit\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(theme): keep dark-mode label ink readable on white paper\n\nSeparate on-screen chrome from document paint so dark mode keeps a light\nthermal sheet and dark ink, without leaking chrome into exports."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:36:36Z"
+  created_at: "2026-12-09T19:41:40Z"
