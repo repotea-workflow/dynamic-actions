@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "2fa105e6fd56855042c39fc2aefd29d7b6734ad5"
+  sha: "e1a5ba01b1ca57cb3c6e83c18367081b27f0c435"
   ref_type: "branch"
-  ref_name: "fix/plate-p06-flutter-insert-actions-vs-tools"
-  run_id: 48350118421
+  ref_name: "fix/plate-p18-clear-paper-canvas-overlays"
+  run_id: 48351239188
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge: integrate origin/main (PR #365 editable inspector)"
+  message: "Merge origin/main (5062cd3e) and finalize PR #361 delta #3 fixes"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:32:13Z"
+  created_at: "2026-12-09T16:37:14Z"
