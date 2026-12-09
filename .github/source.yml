@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "61be2768a0c0c7ce39b6059e4a308f6b70c5b689"
+  sha: "b6fd222e6e166886bd4bbadb83ee2e5cf654e7ea"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48333542256
+  ref_name: "feat/w23-print-session-geometry"
+  run_id: 48335697050
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): W08 port secure credentials, preferences and local vault adoption (#1332)\n\n* feat(waterfowl-nsh): W08 port secure credentials, preferences and local vault adoption\n\n* fix(waterfowl-nsh): address W08 storage, adoption and keychain review findings\n\n* fix(waterfowl-nsh): harden W08 leases, scope registry, claim cleanup, DataStore and TS prefs\n\n* fix(waterfowl-nsh): address W08 delta review #3 sweep, commit, scope and cleanup findings\n\n* fix(waterfowl-nsh): address W08 delta review #4 versioned deletes, JSON lock and once-only counts\n\n* fix(waterfowl-nsh): capture claimed JSON bytes and commit cleanup strip before rename\n\n* fix(waterfowl-nsh): version JSON files with immutable SQLite-indexed generations\n\n* fix(waterfowl-nsh): add authoritative JSON tombstones and post-commit flat mirrors\n\n* fix(waterfowl-nsh): track JSON mirror sync state and propagate mirror failures\n\n* fix(waterfowl-nsh): defer JSON prune post-commit, propagate open repair errors, and track pre-op flat digest\n\n* refactor(waterfowl-nsh): use single authoritative JSON file with atomic adoption_staging moves\n\n* fix(waterfowl-nsh): isolate staged payloads, revalidate destination live, and copy source pre-commit\n\n* fix(waterfowl-nsh): hold lock on rollback, propagate unlink errors, and isolate v2 adoption journal\n\n* fix(waterfowl-nsh): rollback failed SQLite commits safely and close Flutter rollback claim window\n\n* fix(waterfowl-nsh): check dest identity on commit-failure rollback and persist published_dest manifest\n\n* fix(waterfowl-nsh): reconcile each skipped remap dest record and propagate cleanup errors\n\n* fix(waterfowl-nsh): finish skipped-remap cleanup before retained duplicate checks\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(waterfowl-nsh): port W23 print session and shared physical printable-area geometry"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:13:40Z"
+  created_at: "2026-12-09T15:23:48Z"
