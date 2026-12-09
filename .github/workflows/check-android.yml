@@ -71,11 +71,6 @@ jobs:
 
       - uses: taiki-e/install-action@782607f383d1c9d72a26177e2594cd8dad0f3840
 
-      - name: Install the D-Bus development headers
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends libdbus-1-dev pkg-config
-
       - name: Install pinned Rust and NSH
         run: |
           rust="$(jq -er .rust.version waterfowl/toolchain.lock.json)"

@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5d586df688b4ebdd4823c23faeec45759e5e8c85"
+  sha: "92c0e8bbc0251efb443ab5e6632e251e9638eeb5"
   ref_type: "branch"
-  ref_name: "feat/w35-buildbox-nsh-compile"
-  run_id: 48372790408
+  ref_name: "ao/robin-table-actions/robin-action-tooltips"
+  run_id: 48373989031
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): address W35 Buildbox review blockers for #1320\n\nUse sibling assembly output with inline branding bundles, materialize Android host artifacts from the frozen closure, stage full iOS Swan.app shells, and gate compile without injected prebuilts."
+  message: "fix(robin): bind indexed cells to their column keys"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:21:57Z"
+  created_at: "2026-12-09T18:27:39Z"
