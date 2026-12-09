@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "3d05da805968b73c40c9a4d461c6d503586d12fe"
+  sha: "1b0a751f69269b975719114bb64a3a4c9885b53c"
   ref_type: "branch"
-  ref_name: "ao/table-parity/p20-table-parity"
-  run_id: 48363313149
+  ref_name: "fix/plate-p06-flutter-insert-actions-vs-tools"
+  run_id: 48363464767
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(table): restore structural and cell formatting parity"
+  message: "merge: integrate origin/main (PR #367 inline text editing)"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:34:54Z"
+  created_at: "2026-12-09T17:35:35Z"
