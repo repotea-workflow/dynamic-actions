@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "6778caf261c179bd9ca5374f58bf69586c129bcd"
+  sha: "cc400e82719919978db1f993170ee45b7f5c11e8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48250440269
+  ref_name: "feat/waterfowl-w04-editor-adapter-surfaces"
+  run_id: 48251768715
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(hawk): add runtime font languages, paging, and ID filtering (#1327)\n\n* feat(hawk): add runtime font languages, paging, and ID filtering\n\n* fix(hawk): preserve runtime font pagination and locale defaults\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(waterfowl-nsh): check imports before NSH generates types"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T07:15:34Z"
+  created_at: "2026-12-09T07:25:05Z"
