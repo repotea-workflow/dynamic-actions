@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f89b728a9c60f09b0c782b402e6ad75d66282134"
+  sha: "5623caec27575552b74a611ee191c596047fa6d9"
   ref_type: "branch"
-  ref_name: "feat/p13-web-export-print-workflow"
-  run_id: 48383005235
+  ref_name: "main"
+  run_id: 48383114112
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): drop stale print output before it downloads"
+  message: "feat(plate-flutter): restore Flutter Web view settings and focal navigation (#377)\n\n* feat(plate-flutter): restore Flutter Web view settings and focal navigation\n\n* fix(plate): address review findings for safe area, snap guides, and minimap drag\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:12:18Z"
+  created_at: "2026-12-09T19:13:00Z"
