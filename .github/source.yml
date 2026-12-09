@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "5f34c7947fd7de50ea1f3cf793714a3b050ed731"
+  sha: "8f0bec14c9a649dd8b6dee0d08d220aebdda9212"
   ref_type: "branch"
   ref_name: "feat/i16-parity-perf-qualification"
-  run_id: 48251418222
+  run_id: 48254719271
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(parity): add I13 qualification checks and final Web/Flutter E2E parity reports"
+  message: "docs(parity): publish revision-bound I16 qualification report and SDK evidence"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T07:22:27Z"
+  created_at: "2026-12-09T07:46:00Z"
