@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "78d890538f724bd8a814681cd93e5764ff0f129a"
+  sha: "b7e7cf5fe85937e35173ace0d6581ab61a64c4d2"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48230854605
+  ref_name: "feat/i13-barcode-table-converter"
+  run_id: 48232095518
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): migrate Plate checks to dyn-actions (#299)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "Merge remote-tracking branch 'origin/main' into feat/i13-barcode-table-converter"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T04:45:32Z"
+  created_at: "2026-12-09T04:55:46Z"
