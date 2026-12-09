@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "90d0b85a9e6bd568322014512408521b96b9c69f"
+  sha: "3878647490b0fe04eb43a46ae1d33724c76b1899"
   ref_type: "branch"
-  ref_name: "feat/p16-viewport-overlays"
-  run_id: 48381619781
+  ref_name: "ao/table-parity/p20-table-parity"
+  run_id: 48381834790
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): integrate current main with viewport overlays"
+  message: "fix(table): preserve untouched border fields on split"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:05:23Z"
+  created_at: "2026-12-09T19:06:39Z"
