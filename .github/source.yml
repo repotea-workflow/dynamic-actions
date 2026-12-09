@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "6d7c43cbca101e668290e267a2b9163be519d51a"
+  sha: "ee85bc7d1d2dd34b5ad1a7ad65fe2641dbbe34c1"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
-  run_id: 48309879071
+  ref_name: "main"
+  run_id: 48310835312
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): track JSON mirror sync state and propagate mirror failures"
+  message: "feat(waterfowl): port shared Avy widgets to NSH (#1343)\n\n* feat(waterfowl): port shared Avy widgets to NSH\n\n* fix(waterfowl): address shared widget review feedback\n\n* fix(waterfowl): clear stale icons after asset failure\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T13:13:31Z"
+  created_at: "2026-12-09T13:18:54Z"
