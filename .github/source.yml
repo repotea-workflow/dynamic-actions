@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "0c292d47f0e75d8a53a934a36ccb36fe31dc5a3f"
+  sha: "0a06f01ee9eb4e36d3f2c5244129b64d22042c6d"
   ref_type: "branch"
-  ref_name: "ao/dark-mode-labels/dark-label-visibility"
-  run_id: 48398827967
+  ref_name: "ao/flutter-text-editing/fix/p11-positioned-text"
+  run_id: 48399002635
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): keep resolved dark theme with renderer readiness"
+  message: "fix(flutter): integrate renderer recovery with inline editing"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:33:06Z"
+  created_at: "2026-12-09T20:33:35Z"
