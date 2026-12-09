@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9f932748119c57bbb091663229018eb793c32faf"
+  sha: "40a9fb2ccaaf85a9d635be69ac843aacaf670591"
   ref_type: "branch"
-  ref_name: "feat/p12-flutter-web-io-print"
-  run_id: 48391186975
+  ref_name: "ao/web-layout-parity/feat/p42-layout-showcase"
+  run_id: 48391249459
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(plate-flutter): address P12 review findings for web I/O"
+  message: "test(web): verify overlays with the whole-sheet output plan"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:53:40Z"
+  created_at: "2026-12-09T19:54:07Z"
