@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5ec878814373e2033774b2890f31ca6b09d45a9c"
+  sha: "069c1f78327dbff7ccc74e5cc32eaafeb5049699"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48364279363
+  ref_name: "ao/robin-table-actions/robin-action-tooltips"
+  run_id: 48365543059
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl): complete Swan developer and verification commands (#1351)\n\n* feat(waterfowl): complete Swan developer and verification commands\n\n* fix(waterfowl): address Swan build command review\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(robin): require icon-only table actions with tooltips"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:39:33Z"
+  created_at: "2026-12-09T17:45:50Z"
