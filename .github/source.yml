@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "88c1850757c819a9a0bef89f064143c1c1f23aa9"
+  sha: "aab771d0cdc525bffec55a993187518f0fccb039"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48360111114
+  run_id: 48362004525
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Preserve OCR reading order in worksheets and Wrong Question Book (#517)\n\n* fix(ocr): preserve worksheet reading order and inline tables\n\n* fix(ocr): retain editor focus when entering a table\n\n* test(ocr): exercise inline tables through end-to-end flows\n\n* fix(ocr): preserve small grids and native answer boundaries\n\n* fix(ocr): preserve live append edits and wrapped questions"
+  message: "fix(print): allow 220 mm custom paper on A4 printers (#516)\n\n* fix(print): allow 220 mm custom paper on A4 printers\n\n* fix(print): respect stock limits and restore paper geometry\n\n* fix(print): align catalog width limits and compact preview"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T17:19:15Z"
+  created_at: "2026-12-09T17:28:25Z"
