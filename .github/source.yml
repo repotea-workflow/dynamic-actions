@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "2369242177f5eee75962ac9b4cbbee3e4bcaae00"
+  sha: "52798aad289f77002eff64121e6211649c0d9ffa"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48384262155
+  run_id: 48384922862
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(table): restore structural and cell formatting parity (#372)\n\n* fix(table): restore structural and cell formatting parity\n\n* fix(table): preserve merged content and shared interactions\n\n* fix(table): restore surviving cells after a promoted merge splits\n\n* fix(web): settle cell text before closing the editor\n\n* fix(table): keep post-promotion edits when splitting\n\n* fix(table): preserve untouched border fields on split\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(web): make export and print one output sheet (#371)\n\n* feat(web): share one print and export sheet\n\nUse one output sheet for PNG, PDF, named tiles, and print preview.\nThe proof uses the same DPI and pixels as the download, and document\nJSON stays separate from the tile manifest.\n\n* fix(web): keep export and print on the current sheet\n\n* fix(web): drop stale print output before it downloads\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:18:27Z"
+  created_at: "2026-12-09T19:21:48Z"
