@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d6bae16f7e564def744e488b9553a09e57526475"
+  sha: "eb7f80a7c4e38702dbddbf8ec4e969c40f0ebfa1"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48287325052
+  run_id: 48288975386
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): W09 port Fluent packs, resource caches and verified offline fallbacks (#1333)\n\n* feat(waterfowl-nsh): port W09 Fluent packs and resource caches\n\n* fix(waterfowl-nsh): discard superseded resource responses\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(waterfowl-nsh): port W07 runtime state and control-plane policies (#1334)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T11:03:07Z"
+  created_at: "2026-12-09T11:12:25Z"
