@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "2074f8d1f2027879bb1ae0dc6b61d956cb875b49"
+  sha: "4040eb5afbf8cae3d9cd17cf493a61d0e2832a7b"
   ref_type: "branch"
   ref_name: "feat/p14-clipboard-ordering-commands"
-  run_id: 48360242287
+  run_id: 48361595569
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(editor): unify clipboard and layer commands"
+  message: "fix(flutter): keep selection actions visible"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:20:10Z"
+  created_at: "2026-12-09T17:26:28Z"
