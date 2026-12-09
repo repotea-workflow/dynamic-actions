@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "b8d87193b8f965b647326b8253043b6219583ff8"
+  sha: "ad9d3948df2575dda988fc89687f0e926911388b"
   ref_type: "branch"
-  ref_name: "ao/image-editing/fix/image-editing-qa"
-  run_id: 48352222310
+  ref_name: "main"
+  run_id: 48360087949
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(image-print): clear bleed shoulders and ease navy cleanup"
+  message: "fix(image-print): protect worksheet print and restore threshold response (#518)\n\n* fix(image-print): protect worksheet print and restore threshold response\n\n* fix(image-print): address worksheet filter review regressions\n\n* fix(image-print): clear bleed shoulders and ease navy cleanup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-09T16:41:40Z"
+  created_at: "2026-12-09T17:19:11Z"
