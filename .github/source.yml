@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "818cca410b1a7e6344633f5af53531d8cb94ae8c"
+  sha: "da929e984e9cce35f4e86aff2832a18eda5c1161"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48366572903
+  ref_name: "feat/w26-feedback-ar-photo-galleries"
+  run_id: 48367520714
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl): port device management and printer lifecycle (#1350)\n\n* feat(waterfowl): port device management and printer lifecycle\n\n* fix(waterfowl): preserve printer lifecycle parity\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(waterfowl): address W26 media and recovery review"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:50:52Z"
+  created_at: "2026-12-09T17:55:33Z"
