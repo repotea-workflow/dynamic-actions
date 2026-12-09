@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "35f074985b40ba3e65bb0a3bc176a310e4287418"
+  sha: "20ab7fdbc66eb489e545ecf8acdc0dd30d1cbc43"
   ref_type: "branch"
-  ref_name: "feat/p02-web-resize-rotate-handles"
-  run_id: 48351531989
+  ref_name: "fix/plate-p05-web-table-creation-editing"
+  run_id: 48351566809
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(handles): preserve sub-mm proportional group floor and post-snap zero-delta rotation"
+  message: "fix(web): integrate table editing with the typed inspector"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:38:23Z"
+  created_at: "2026-12-09T16:38:37Z"
