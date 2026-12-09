@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "91e119785f85ec3a553867adb29f0745c54b0748"
+  sha: "d42ce927d8898715ee6205244791e4eacc3d6838"
   ref_type: "branch"
-  ref_name: "feat/p09-flutter-typed-inspector"
-  run_id: 48386167073
+  ref_name: "main"
+  run_id: 48387873908
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(plate): merge main through P20"
+  message: "feat(flutter): render typed inspector sections (#369)\n\n* feat(flutter): render typed inspector sections\n\n* fix(inspector): complete Flutter property editing\n\n* test(flutter): open inspector drawer in surface coverage\n\n* fix(inspector): advance EAN-13 serial data digits\n\n* fix(barcode): show EAN-13 serial check digit in labels\n\n* fix(web): show the EAN-13 serial preview check digit\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:28:05Z"
+  created_at: "2026-12-09T19:36:36Z"
