@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "ce7a27ec10ae443c00a39f7e19904dcd96167612"
+  sha: "3c2669baec2682985dbd6d87729ecd1b0f5c4f02"
   ref_type: "branch"
-  ref_name: "feat/w23-print-session-geometry"
-  run_id: 48376190718
+  ref_name: "ao/creative-opt-in/slice-1"
+  run_id: 48377932851
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): align editor scene guide with export crop and match preview fit/rotation to print"
+  message: "fix(creative): preserve eligible legacy delivery and removable adoptions"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:38:16Z"
+  created_at: "2026-12-09T18:46:58Z"
