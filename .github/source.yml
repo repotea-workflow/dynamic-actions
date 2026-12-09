@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "d6703b8577b01f8d477bf79e4b7a8a9010475d9a"
+  sha: "b1fc0a0b086ddb9d1fd7147fe9ed6f5ed9353a57"
   ref_type: "branch"
-  ref_name: "feat/p03-flutter-web-handle-gesture-parity"
-  run_id: 48394753213
+  ref_name: "ao/renderer-readiness/p41-renderer-readiness"
+  run_id: 48394973958
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(flutter): align Playwright assertions with typed inspector UI"
+  message: "chore(render): merge layout showcase into renderer readiness\n\nKeep readiness, fallback, and recovery on the updated workbench\nand file dialogs."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:11:42Z"
+  created_at: "2026-12-09T20:13:02Z"
