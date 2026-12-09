@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "985f2c981a1f251ab0067fb5d9777d645fd12a85"
+  sha: "0d1ff2c93ddaecf3ed4038987ffc2fdc0f10cd4b"
   ref_type: "branch"
-  ref_name: "feat/w35-buildbox-nsh-compile"
-  run_id: 48395937775
+  ref_name: "ao/robin-editor-regions/effective-regions"
+  run_id: 48396218668
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan-build): close W35 review #7 toolchain lock and NativeShell static lib"
+  message: "fix(robin): honor runtime tiers and template region eligibility"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:17:43Z"
+  created_at: "2026-12-09T20:19:12Z"
