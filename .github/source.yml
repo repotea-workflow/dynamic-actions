@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "cc17e063bfa684bacccb9040e733d04a83e5b3f4"
+  sha: "a2fe83d4e3012948924c6b651bccbe79e7ade1f1"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w10-platform-media-pdf-qr"
-  run_id: 48320349459
+  ref_name: "main"
+  run_id: 48322190705
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): stage Android FileProvider xml resources in W17 assembly"
+  message: "feat(waterfowl-nsh): W10 reuse native media pickers, PDF, camera, QR, links and capability signals (#1336)\n\n* feat(waterfowl-nsh): W10 reuse native media pickers, PDF, camera, QR, links and capability signals\n\n* fix(waterfowl-nsh): address W10 review findings across native host, handles, QR JNI, PDF, PNG, and guard\n\n* fix(waterfowl-nsh): wire real NSH mobile services, native entry points, and live async PDF cancellation\n\n* fix(waterfowl-nsh): address W10 review #3 startup, C-ABI, PNG, PDF, cancel, and QR findings\n\n* fix(waterfowl-nsh): address W10 review #4 launcher, iOS main, FileProvider, and stale batch rollback\n\n* fix(waterfowl-nsh): address W10 review #5 NSH bridge, DEX class_defs, iOS LC_SYMTAB/bootstrap, and batch guard\n\n* fix(waterfowl-nsh): address W10 review #6 iOS NativeShell module wiring and exact delegate class symbol\n\n* fix(waterfowl-nsh): fix stage-nsh-shell.sh python/workspace execution and project.yml outputFiles\n\n* fix(waterfowl-nsh): keep NativeShell as single producer of staged iOS shell outputs\n\n* fix(waterfowl-nsh): scope native source-tree checks to checkout in W17 assembled apps\n\n* fix(waterfowl-nsh): stage Android FileProvider xml resources in W17 assembly\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T14:09:19Z"
+  created_at: "2026-12-09T14:18:34Z"
