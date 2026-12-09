@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "2f971676a2e6a5bf9e439e539722b200f83c1c3d"
+  sha: "5ec878814373e2033774b2890f31ca6b09d45a9c"
   ref_type: "branch"
-  ref_name: "feat/w22-device-management-lifecycle"
-  run_id: 48363988199
+  ref_name: "main"
+  run_id: 48364279363
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(waterfowl): reconcile device lifecycle with W19"
+  message: "feat(waterfowl): complete Swan developer and verification commands (#1351)\n\n* feat(waterfowl): complete Swan developer and verification commands\n\n* fix(waterfowl): address Swan build command review\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:38:21Z"
+  created_at: "2026-12-09T17:39:33Z"
