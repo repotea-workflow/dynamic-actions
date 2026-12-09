@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "38e2334f35470c9310b7265c8b622df885e4a4e4"
+  sha: "6059faaee9ab9861edcbf3efaac88f8e53397098"
   ref_type: "branch"
-  ref_name: "feat/p07-flutter-dynamic-text-emoji"
-  run_id: 48380459842
+  ref_name: "ao/renderer-readiness/p41-renderer-readiness"
+  run_id: 48380820860
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate-flutter): send typed toolbar commands for dynamic text and emoji"
+  message: "chore(render): keep renderer readiness on current main\n\nPreserve renderer readiness, CPU fallback, and CanvasKit recovery\nwhile taking the merged editor, barcode, table, and overlay work."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:59:44Z"
+  created_at: "2026-12-09T19:01:37Z"
