@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "2a7a8bcbb0851b3df733142c6c24ad5078f9087c"
+  sha: "ba963aa5b05f2c69e390607a798fff2a6d8a1b8d"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w10-platform-media-pdf-qr"
-  run_id: 48314663101
+  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
+  run_id: 48315110346
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): fix stage-nsh-shell.sh python/workspace execution and project.yml outputFiles"
+  message: "refactor(waterfowl-nsh): use single authoritative JSON file with atomic adoption_staging moves"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T13:39:41Z"
+  created_at: "2026-12-09T13:41:48Z"
