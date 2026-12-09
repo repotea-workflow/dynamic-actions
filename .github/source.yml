@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d47078414cf078384bade3ce2a5d53a4a1e8e6ba"
+  sha: "cc17e063bfa684bacccb9040e733d04a83e5b3f4"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
-  run_id: 48320283934
+  ref_name: "feat/waterfowl-w10-platform-media-pdf-qr"
+  run_id: 48320349459
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): hold lock on rollback, propagate unlink errors, and isolate v2 adoption journal"
+  message: "fix(waterfowl-nsh): stage Android FileProvider xml resources in W17 assembly"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T14:08:57Z"
+  created_at: "2026-12-09T14:09:19Z"
