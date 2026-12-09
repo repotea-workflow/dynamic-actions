@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "5a5de8d657feedaa2e642e0d0d41d9d1893f5b20"
+  sha: "12368cdc05a0e4fdb0bfadc3b0e231c30b09faff"
   ref_type: "branch"
-  ref_name: "feat/p02-web-resize-rotate-handles"
-  run_id: 48341923524
+  ref_name: "feat/p04-barcode-qr-parity"
+  run_id: 48341969995
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(web): complete resize and rotate handle modes, snapping, HUD, and cursors"
+  message: "fix(barcode): repair dialog dismissal and inspector footer"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:53:25Z"
+  created_at: "2026-12-09T15:53:33Z"
