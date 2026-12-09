@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "17d2e74b1187479ea62c1e5c22f6288a1f3081a4"
+  sha: "6778caf261c179bd9ca5374f58bf69586c129bcd"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w04-editor-adapter-surfaces"
-  run_id: 48250359614
+  ref_name: "main"
+  run_id: 48250440269
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): prove the fixture editor adapter and mobile surfaces"
+  message: "feat(hawk): add runtime font languages, paging, and ID filtering (#1327)\n\n* feat(hawk): add runtime font languages, paging, and ID filtering\n\n* fix(hawk): preserve runtime font pagination and locale defaults\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T07:15:03Z"
+  created_at: "2026-12-09T07:15:34Z"
