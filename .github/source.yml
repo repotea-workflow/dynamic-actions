@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "082e92c34fd8b466ba85fe329caebbc11be1a94b"
+  sha: "23e71a32ae522bf7ce0dd95296aed63378ea62a8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48337826198
+  ref_name: "ao/swan-build-commands/waterfowl-w18-swan-build"
+  run_id: 48340974340
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl): register NSH sources for native releases (#1346)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(waterfowl): complete Swan developer and verification commands"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T15:33:49Z"
+  created_at: "2026-12-09T15:49:05Z"
