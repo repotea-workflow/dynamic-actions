@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4172eae50f5188c47deb95cd517224923c70dbb2"
+  sha: "68952043a546a49172eb535dcfb229fd37d299cb"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w03-unsigned-packages-floor"
-  run_id: 48254472036
+  ref_name: "main"
+  run_id: 48255481039
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): enforce real binary packaging checks and clean-checkout CI gates"
+  message: "feat(waterfowl-nsh): W04 prove the fixture editor adapter and mobile surfaces (#1328)\n\n* feat(waterfowl-nsh): prove the fixture editor adapter and mobile surfaces\n\n* fix(waterfowl-nsh): check imports before NSH generates types\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T07:44:04Z"
+  created_at: "2026-12-09T07:51:06Z"
