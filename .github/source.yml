@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "dd0a7adda68edec714b1330fcb8772edeaa8bcae"
+  sha: "0603c5a8796aaf10f287f08b2d56ee0cdf3490b8"
   ref_type: "branch"
-  ref_name: "feat/waterfowl-w14-shared-avy-widgets"
-  run_id: 48307503442
+  ref_name: "feat/waterfowl-w08-storage-vault-credentials"
+  run_id: 48307811223
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): address shared widget review feedback"
+  message: "fix(waterfowl-nsh): add authoritative JSON tombstones and post-commit flat mirrors"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T13:00:35Z"
+  created_at: "2026-12-09T13:02:20Z"
