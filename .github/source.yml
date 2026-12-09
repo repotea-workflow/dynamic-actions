@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "e48886d6f3304640e504bd2013b599caf07c3021"
+  sha: "3d05da805968b73c40c9a4d461c6d503586d12fe"
   ref_type: "branch"
-  ref_name: "feat/p13-web-export-print-workflow"
-  run_id: 48362791835
+  ref_name: "ao/table-parity/p20-table-parity"
+  run_id: 48363313149
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(web): share one print and export sheet\n\nUse one output sheet for PNG, PDF, named tiles, and print preview.\nThe proof uses the same DPI and pixels as the download, and document\nJSON stays separate from the tile manifest."
+  message: "fix(table): restore structural and cell formatting parity"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:32:25Z"
+  created_at: "2026-12-09T17:34:54Z"
