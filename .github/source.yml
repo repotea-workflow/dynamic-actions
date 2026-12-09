@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9ea8e9b4ba70cb67f42e57b566b18ffe905445d9"
+  sha: "94e490dfdf8589a15ee7870a67629275220cb1f5"
   ref_type: "branch"
   ref_name: "feat/i16-parity-perf-qualification"
-  run_id: 48259752847
+  run_id: 48260379293
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(parity): publish raw SDK logs, verified replay logs, and updated I16 qualification report"
+  message: "docs(parity): publish raw SDK logs, compact replay logs, and verified I16 report"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T08:19:39Z"
+  created_at: "2026-12-09T08:23:37Z"
