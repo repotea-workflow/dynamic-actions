@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "cc008719452563ce8fa7c779399cf201b2086ec3"
+  sha: "445cdba0ca0ec5cf6312a0f726e430fd717da71c"
   ref_type: "branch"
-  ref_name: "feat/p14-clipboard-ordering-commands"
-  run_id: 48366176067
+  ref_name: "ao/barcode-inspector/p19-barcode-parity"
+  run_id: 48366770335
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(editor): reconcile P14 with Flutter insert actions"
+  message: "fix(barcode): restore code inspection and scanning"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T17:48:58Z"
+  created_at: "2026-12-09T17:51:53Z"
