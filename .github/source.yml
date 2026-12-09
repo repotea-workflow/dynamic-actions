@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "92c0e8bbc0251efb443ab5e6632e251e9638eeb5"
+  sha: "285e57be3cf31cf8bb6d8cb49c0a559434022fc2"
   ref_type: "branch"
-  ref_name: "ao/robin-table-actions/robin-action-tooltips"
-  run_id: 48373989031
+  ref_name: "feat/w26-feedback-ar-photo-galleries"
+  run_id: 48374653570
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(robin): bind indexed cells to their column keys"
+  message: "fix(waterfowl): persist AR cleanup and fence album revisions"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T18:27:39Z"
+  created_at: "2026-12-09T18:30:57Z"
