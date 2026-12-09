@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "5a3a8356ed3a825e323a9cb06bf92f7b34b39f65"
+  sha: "f6a0cd0142a8f3da13962e18f6a47feb2c86d897"
   ref_type: "branch"
-  ref_name: "feat/p09-flutter-typed-inspector"
-  run_id: 48382598907
+  ref_name: "ao/web-layout-parity/feat/p42-layout-showcase"
+  run_id: 48382843321
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(barcode): show EAN-13 serial check digit in labels"
+  message: "feat(web): restore layout showcase and embed composition"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T19:10:13Z"
+  created_at: "2026-12-09T19:11:26Z"
