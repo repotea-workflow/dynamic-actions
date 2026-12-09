@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "35ad5463079c70e3e8b2016d1475f0e6b9bd2d95"
+  sha: "86e10d4036d02774b04aa626591fd54df9e59331"
   ref_type: "branch"
-  ref_name: "fix/plate-p05-web-table-creation-editing"
-  run_id: 48346731916
+  ref_name: "feat/p02-web-resize-rotate-handles"
+  run_id: 48347577474
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): integrate barcode parity with table editing"
+  message: "fix(handles,web): address PR #366 review edge cases for scale, group floor, shift snap, flipped cursor, free override, and touch capture"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T16:16:01Z"
+  created_at: "2026-12-09T16:19:59Z"
