@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "4c4d12fc53930550e036be65e5d3bf85f591e06c"
+  sha: "05576a9b7d320d1e310b76638b54465584191e21"
   ref_type: "branch"
   ref_name: "feat/i13-barcode-table-converter"
-  run_id: 48237240677
+  run_id: 48245686595
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(plugins): ownership-aware staging rollback and single-pass barcode binding"
+  message: "fix(converter): unify MemoryAssetStagingPort state under single Mutex"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T05:36:12Z"
+  created_at: "2026-12-09T06:41:21Z"
