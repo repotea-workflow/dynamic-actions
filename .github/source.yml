@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a1f2f9db2e449f56ba16887e4b399565901ec94e"
+  sha: "5db05e7853a3546ebf1f2facda503c9ec80c50f5"
   ref_type: "branch"
-  ref_name: "fix/1373-w30-qr-direct-wifi"
-  run_id: 48575729273
+  ref_name: "main"
+  run_id: 48577272737
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): repair device QR and direct Wi-Fi pairing"
+  message: "fix(waterfowl): repair device QR and direct Wi-Fi pairing (#1376)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T15:05:33Z"
+  created_at: "2026-12-10T15:12:50Z"
