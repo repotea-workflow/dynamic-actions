@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9556a58639dd9f22908e5e81e51a6012f4a4dd98"
+  sha: "4ad1eff82e375b38ae0e7b623f23c316cae18bda"
   ref_type: "branch"
-  ref_name: "ao/verified-bundles/feat-p39-verified-bundles-fonts-recovery"
-  run_id: 48593219603
+  ref_name: "main"
+  run_id: 48593308195
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(plate): reject invalid fonts before replacing a document\n\nWire the seven Flutter Web verified-bundle operations, localize the output sheet panel, and keep generation, history, and selection when a font grant is not a real font."
+  message: "Add Flutter Print Workshop and Composer task workbenches (P50). (#428)\n\nRebased on shad Slice 1 (#437); workshop roll-follow clears cache on frame\nhops and routes follow commands through _execute for guarded errors.\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T16:29:00Z"
+  created_at: "2026-12-10T16:29:23Z"
