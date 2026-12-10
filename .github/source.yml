@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "7a29599533d64ace399fae3ec1c87c41f4a41cbb"
+  sha: "132463ddf7a9a709d0a6b50ab9ee8eab3ca76c80"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48456209719
+  ref_name: "ao/formula-editor/p24-formula-workflow"
+  run_id: 48456776757
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(examples-flutter): restore layout showcase and routable host widgets (#386)\n\n* feat(examples-flutter): restore layout showcase and routable host widgets\n\n* fix(examples-flutter): close P43 review gaps for hosts and E2E\n\n* fix(examples-flutter): restore sample images on Flutter Web\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(formula): restore formula preview and edit workflow across Rust, Web, and Flutter"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:24:41Z"
+  created_at: "2026-12-10T02:28:58Z"
