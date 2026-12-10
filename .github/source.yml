@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6db6d7262313f0381f4d0140d65ac242cf7a666c"
+  sha: "4e1ddc8b9a20087564920b87d3428a40478950c2"
   ref_type: "branch"
-  ref_name: "ao/boxliy-1094-p28-shape-line"
-  run_id: 48512109233
+  ref_name: "ao/legacy-conversion/feat/p38-legacy-conversion"
+  run_id: 48512484298
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shape): resolve review #2 chooser parity, routing endpoints, and length scaling"
+  message: "Merge commit '6494f8c243fc72f03d5902899b9e9db9fc3673a4' into ao/legacy-conversion/feat/p38-legacy-conversion\n\n# Conflicts:\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/web_wire.dart\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:12:27Z"
+  created_at: "2026-12-10T09:14:47Z"
