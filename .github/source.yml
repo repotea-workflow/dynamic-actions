@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "785086575c7ca3d7b51341619db29578f270789a"
+  sha: "844d5b4230b682e3dbd670d77c10453835560592"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48549387493
+  ref_name: "feat/p49-web-workshop-composer"
+  run_id: 48551098622
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(web): restore real sample fixtures and template chooser (#327) (#424)\n\n* feat(web): restore real sample fixtures and template chooser (#327)\n\n* fix(web): update multi-engine and insert-code specs and restore lastCommitted on error\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(web): PR390 review 5 merge, stock editPaper, task sheet UX"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T12:48:36Z"
+  created_at: "2026-12-10T12:58:25Z"
