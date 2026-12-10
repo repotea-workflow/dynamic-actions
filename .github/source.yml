@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0b07b0d685a44b49a60179084cbdbd565531f17d"
+  sha: "a49e1e72376c70e2285c10476cb46ea030ff0c66"
   ref_type: "branch"
-  ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48458093710
+  ref_name: "main"
+  run_id: 48458368538
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(clarity): wire Swan CLARITY surfaces and close review findings"
+  message: "Require explicit App adoption for templates and public materials (#1361)\n\n* feat(aviary): require explicit app adoption for public templates and materials\n\n* fix(aviary): address app adoption review findings\n\n* fix(aviary): align app resource adoption with delivery\n\n* fix(aviary): preserve legacy manual links and bind icon regions\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:38:39Z"
+  created_at: "2026-12-10T02:40:45Z"
