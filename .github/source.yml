@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "bb3ff30be35a0d4051ad5db4e293c65bce71cb97"
+  sha: "50df3cdb8f30eeaa44a5e8e686f9110461387719"
   ref_type: "branch"
-  ref_name: "ao/boxliy-1094-p28-shape-line"
-  run_id: 48459608892
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48460298844
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shape): address review #1 parity and line geometry feedback"
+  message: "fix(drawing): preserve all contours in legacy filled path export"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:49:59Z"
+  created_at: "2026-12-10T02:55:50Z"
