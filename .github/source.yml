@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "82a71aa8805c50d8880aa55ead33261c18c19152"
+  sha: "1f4cfef2f5980f57443fb5148c26034149379248"
   ref_type: "branch"
   ref_name: "feat/p26-static-web-templates"
-  run_id: 48546697165
+  run_id: 48548642629
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(web): restore real sample fixtures and template chooser (#327)"
+  message: "fix(web): update multi-engine and insert-code specs and restore lastCommitted on error"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T12:33:13Z"
+  created_at: "2026-12-10T12:44:14Z"
