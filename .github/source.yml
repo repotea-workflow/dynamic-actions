@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6494f8c243fc72f03d5902899b9e9db9fc3673a4"
+  sha: "6db6d7262313f0381f4d0140d65ac242cf7a666c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48509541457
+  ref_name: "ao/boxliy-1094-p28-shape-line"
+  run_id: 48512109233
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dynamic): add typed primary and variable authoring (#418)\n\n* feat(dynamic): add typed primary and variable authoring\n\nReplace placeholder primary and variable text with field key, label, preview, locale, and sample controls across Rust, Web, and Flutter.\n\n* fix(web): place typed text and localize the authoring dialog\n\n* fix(text): persist typed edits and insert primary text in one step\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(shape): resolve review #2 chooser parity, routing endpoints, and length scaling"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T08:57:23Z"
+  created_at: "2026-12-10T09:12:27Z"
