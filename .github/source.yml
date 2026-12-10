@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "844d5b4230b682e3dbd670d77c10453835560592"
+  sha: "fdbe798bc7c6ab05fc34906afa95669811b514d3"
   ref_type: "branch"
   ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48551098622
+  run_id: 48551679710
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): PR390 review 5 merge, stock editPaper, task sheet UX"
+  message: "chore(web): merge origin/main for PR390 review 5"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T12:58:25Z"
+  created_at: "2026-12-10T13:01:39Z"
