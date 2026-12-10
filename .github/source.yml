@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "4f8e555b20951c2dcb5041dcd9334188e144b843"
+  sha: "66dfc36a735080915492ef63ca1f344009fb3fe7"
   ref_type: "branch"
-  ref_name: "feat/p0-399-drag-rotate-text-resize"
-  run_id: 48461625703
+  ref_name: "ao/legacy-conversion/feat/p38-legacy-conversion"
+  run_id: 48461770700
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(editor): restore canvas gesture parity"
+  message: "fix(web): wait for frame measurements after document open"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:05:43Z"
+  created_at: "2026-12-10T03:07:00Z"
