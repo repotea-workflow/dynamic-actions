@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "a6f42bb28749048169411f0a4587698d1751563c"
+  sha: "2ff4f931e25fc395397bef195adf20ca24ac787d"
   ref_type: "branch"
-  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
-  run_id: 48450400438
+  ref_name: "main"
+  run_id: 48450438601
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(drawing): keep types.ts under 500 lines and finalize drawing e2e assertions"
+  message: "feat(web): add viewport controls and overlay settings (#381)\n\n* feat(web): add viewport controls and overlay settings\n\n* chore(web): format output sheet bindings\n\n* refactor(web): capture inspector fonts at presentation\n\n* test(web): qualify whole-sheet chrome-free exports\n\n* chore(web): format merged command definitions\n\n* fix(web): preserve fitted zoom and compact viewport controls\n\n* test(web): cover renderer diagnostics in showcase tab order\n\n* fix(web): restore mount resize-to-fit opt-in\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:41:18Z"
+  created_at: "2026-12-10T01:41:33Z"
