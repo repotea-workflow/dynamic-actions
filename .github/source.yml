@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "3d308b18f98193879426638403f62d5e0727dd21"
+  sha: "b67c01fdc51b811513b47b01b8dfcaf206395cc2"
   ref_type: "branch"
-  ref_name: "ao/formula-editor/p24-formula-workflow"
-  run_id: 48458384490
+  ref_name: "ao/paper-dialogs/feat/p36-paper-dialogs"
+  run_id: 48458858701
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into ao/formula-editor/p24-formula-workflow\n\n# Conflicts:\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts\n#\texamples/web/src/routes/Workbench.tsx"
+  message: "feat(paper): restore paper settings and printable decoration dialogs"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:40:51Z"
+  created_at: "2026-12-10T02:44:46Z"
