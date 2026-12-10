@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "b2cd9a47507f264b6051abd4d8e3565c1c24c36f"
+  sha: "d109f8d2fd841bf91ae75430245bb86aa4241e68"
   ref_type: "branch"
-  ref_name: "ao/enhancement-slider/fix-document-threshold-response"
-  run_id: 48510578504
+  ref_name: "ao/ocr-false-tables/fix-unruled-exam-layout"
+  run_id: 48511294209
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): keep flat document strokes solid"
+  message: "fix(ocr): accept clause punctuation in choice prompts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T09:03:58Z"
+  created_at: "2026-12-10T09:07:50Z"
