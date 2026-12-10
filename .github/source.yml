@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "cd19843e390c01a0559130f03f51b2af2ead2c0f"
+  sha: "6494f8c243fc72f03d5902899b9e9db9fc3673a4"
   ref_type: "branch"
-  ref_name: "ao/typed-authoring/feat/p25-typed-authoring"
-  run_id: 48508769627
+  ref_name: "main"
+  run_id: 48509541457
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(text): persist typed edits and insert primary text in one step"
+  message: "feat(dynamic): add typed primary and variable authoring (#418)\n\n* feat(dynamic): add typed primary and variable authoring\n\nReplace placeholder primary and variable text with field key, label, preview, locale, and sample controls across Rust, Web, and Flutter.\n\n* fix(web): place typed text and localize the authoring dialog\n\n* fix(text): persist typed edits and insert primary text in one step\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T08:52:35Z"
+  created_at: "2026-12-10T08:57:23Z"
