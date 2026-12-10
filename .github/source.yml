@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "89f60cb15e975f1c89691e8565e9bad8df0825b2"
+  sha: "2a3fd5cd47f2ba4927ddfafc5afdc8c833563c6b"
   ref_type: "branch"
-  ref_name: "feat/restore-selection-arrangement"
-  run_id: 48403675220
+  ref_name: "ao/web-glyph-drop/fix-web-glyphs"
+  run_id: 48447719146
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(plate): merge origin/main into selection arrangement"
+  message: "Merge remote-tracking branch 'origin/main' into ao/web-glyph-drop/fix-web-glyphs\n\n# Conflicts:\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/web_wire.dart\n#\tbindings/plate-wasm/src/editor.rs"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-09T20:58:16Z"
+  created_at: "2026-12-10T01:21:54Z"
