@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "e2959f8a202871fb332f9e27e49725ed246d87f5"
+  sha: "30e6c3e0507624c93c58b3262c251d639673cbd0"
   ref_type: "branch"
-  ref_name: "feat/w25-records-history-folders"
-  run_id: 48447258694
+  ref_name: "feat/w30-clarity-home-device-banner"
+  run_id: 48448405792
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): address W25 review and integrate main"
+  message: "fix(waterfowl-nsh): satisfy clippy in clarity contract test"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:18:48Z"
+  created_at: "2026-12-10T01:26:49Z"
