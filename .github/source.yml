@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8e8dbc6370fac168254b01cad9e81e2e185204ef"
+  sha: "f8cd285606fa2ca55c9c36b1c389c8cf14b3ee52"
   ref_type: "branch"
-  ref_name: "feat/p31-interactive-crop"
-  run_id: 48518503311
+  ref_name: "ao/text-options/feat/p21-text-options"
+  run_id: 48518977340
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): address P31 crop review #1 and runtime session wiring"
+  message: "Merge remote-tracking branch 'origin/main' into ao/text-options/feat/p21-text-options\n\n# Conflicts:\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/editor.dart\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/web_session.dart\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/web_wire.dart\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts\n#\tbindings/plate-wasm/src/insert.rs"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:49:29Z"
+  created_at: "2026-12-10T09:52:34Z"
