@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "1ed11913c64aba155392acaf49ba38eeed3371aa"
+  sha: "d47586f00ceea573d156be8436cb916c2df3e35e"
   ref_type: "branch"
   ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48524218764
+  run_id: 48524633031
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(swan): expect saved-printer details route in catalog parity"
+  message: "test(swan): allow CLARITY device details route in catalog parity"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:22:17Z"
+  created_at: "2026-12-10T10:24:38Z"
