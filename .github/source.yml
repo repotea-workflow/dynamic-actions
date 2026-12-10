@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "cbb0e69eafd371b702567b1cb23017cd8b357644"
+  sha: "989165f31266e20604e0f82967aa85d00702edd7"
   ref_type: "branch"
-  ref_name: "feat/w37-qualification-budgets-ci"
-  run_id: 48580330167
+  ref_name: "main"
+  run_id: 48581063363
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): address W37 review blockers for signed-device qualification"
+  message: "feat(waterfowl-nsh): run the W36 Flutter-to-NSH parity corpus (#1375)\n\n* feat(waterfowl-nsh): replay the W36 parity corpus\n\n* fix(waterfowl-nsh): run parity contracts after Node setup\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T15:26:42Z"
+  created_at: "2026-12-10T15:30:07Z"
