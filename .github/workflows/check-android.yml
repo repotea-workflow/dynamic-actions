@@ -88,6 +88,22 @@ jobs:
           test "$(git rev-parse HEAD:waterfowl_flutter_backup)" = 60fe6e58cfc99f24aa692e8e1daed60c925016d0
           just verify-flutter-backup
 
+      - name: Hydrate iOS embed-runtime registry dependencies
+        working-directory: waterfowl
+        run: |
+          cargo fetch --locked
+          cargo fetch --locked --manifest-path apps/swan/native/ios/embed-runtime/Cargo.toml
+
+      - name: Verify iOS embed assembly tests on a cold Cargo home
+        working-directory: waterfowl
+        env:
+          CARGO_HOME: ${{ runner.temp }}/swan-ios-embed-cargo
+          CARGO_TARGET_DIR: ${{ runner.temp }}/swan-ios-embed-target
+        run: |
+          cargo fetch --locked
+          cargo fetch --locked --manifest-path apps/swan/native/ios/embed-runtime/Cargo.toml
+          cargo test --locked -p swan_build ios_embed_runtime_lock -- --test-threads=2
+
       - name: Verify Waterfowl boundaries and headless NSH builds
         working-directory: waterfowl
         run: just guard check-nsh check-reproducible
