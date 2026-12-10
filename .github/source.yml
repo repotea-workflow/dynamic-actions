@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a89bfba720fa9f5d1b874bb671b1db9d8c1557a2"
+  sha: "8c9a3d7b47b31a70ed55099d76d4e08880f0068a"
   ref_type: "branch"
-  ref_name: "feat/w35-buildbox-nsh-compile"
-  run_id: 48455668019
+  ref_name: "ao/plume-surfaces/w27-plume-home-device-banner"
+  run_id: 48455985987
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): hydrate iOS embed-runtime deps before waterfowl guard"
+  message: "feat(waterfowl-nsh): W27 rebuild PLUME Home, onboarding, device and banner surfaces"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:20:47Z"
+  created_at: "2026-12-10T02:23:06Z"
