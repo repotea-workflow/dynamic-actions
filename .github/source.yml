@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "205c7d47eb57ee73dfefb1c24880ed5a41ccb841"
+  sha: "8a0bed854118ad94f5f5c6b5ac0acc147e8fb6c8"
   ref_type: "branch"
-  ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48548650645
+  ref_name: "main"
+  run_id: 48549536451
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): address W30 review #6 W31 and Wi-Fi paths\n\n- Restore packagedClarity routes, records, restore/close hooks and session digest with W30 Home/Device/Banner bindings\n- Fix printer_device compile: unconditional nsh prelude; wifi helpers via print crate; split hotspot join/verify\n- Require printer model for Wi-Fi Direct lease; wire QR port through media host; manual IP connect; fixture contracts; queue iOS BT prompts"
+  message: "Require App adoption for feature catalog and policies (#1372)\n\n* feat(library): require App adoption for features and policies\n\n* fix(library): gate rollout and banner capability on adoption\n\n* fix(library): preserve standalone App rollouts\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T12:44:18Z"
+  created_at: "2026-12-10T12:49:21Z"
