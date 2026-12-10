@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "112c9c79604bbe7511cbe90a8af1667f5c70bfb1"
+  sha: "1a80caebd3cdbb4253fd3ecef5170b181ed2f532"
   ref_type: "branch"
   ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48503338133
+  run_id: 48504980986
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): delta review #3 stock apply, i18n, replace, playwright"
+  message: "fix(web): extract workshop stock hook and editPaper fallback"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T08:18:30Z"
+  created_at: "2026-12-10T08:29:17Z"
