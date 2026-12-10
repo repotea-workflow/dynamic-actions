@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6412490c9206e9b5e9f2cbe41c61447171c6eae3"
+  sha: "9f6c25f699a9fef1546b3c2ecfa3ba7c4f2acad1"
   ref_type: "branch"
-  ref_name: "ao/enhancement-slider/fix-document-threshold-response"
-  run_id: 48501781730
+  ref_name: "ao/ocr-false-tables/fix-unruled-exam-layout"
+  run_id: 48504952566
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): widen document enhancement threshold response"
+  message: "fix(ocr): preserve unruled tables with qualified labels"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T08:08:30Z"
+  created_at: "2026-12-10T08:28:52Z"
