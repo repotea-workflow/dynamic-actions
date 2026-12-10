@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "8583dd2ff5b0dc931b5fda8edfc516880aa8cae9"
+  sha: "02b4ff3dfd6cb47665c7faca6132b0e15cd0aa44"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48527237108
+  ref_name: "feat/w31-clarity-print-template"
+  run_id: 48532694035
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(library): require explicit App adoption for runtime resources (#1370)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(waterfowl): rebuild CLARITY print and template flows"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:39:36Z"
+  created_at: "2026-12-10T11:10:54Z"
