@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "45a375d1f04fb6b586ed035353e9a3609d07467f"
+  sha: "1f2a1e00c16816161fdd7bf4145fd207f99b41f7"
   ref_type: "branch"
-  ref_name: "feat/p50-flutter-workshop-composer"
-  run_id: 48587730435
+  ref_name: "main"
+  run_id: 48588731770
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Add Flutter Print Workshop and Composer task workbenches (P50).\n\nWire P37 frame/roll controls on Workshop via media sheet; assert seeded\ndocument export in Playwright instead of canvas chrome sampling."
+  message: "feat(example-flutter): rebuild the Gallery shell with shad (#437)\n\n* feat(example-flutter): rebuild the gallery shell with shad\n\n* fix(example-flutter): preserve the shared Playwright type import\n\n* chore(example-flutter): bundle the PlateHan font license\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T16:03:06Z"
+  created_at: "2026-12-10T16:07:48Z"
