@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "cbb47bbbc4528cbb1a28f3bed3a697e836e7fc3c"
+  sha: "43d6f35ce3c2e5a514bf69988e66cc94ecc8f0db"
   ref_type: "branch"
-  ref_name: "feat/432-web-shadcn-foundation"
-  run_id: 48569668492
+  ref_name: "feat/p45-flutter-host-bridge-presets"
+  run_id: 48570678949
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(example-web): add shadcn/ui foundation and rebuild gallery shell"
+  message: "feat(flutter): use real parent/child iframe bridge and physical stock presets"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T14:35:48Z"
+  created_at: "2026-12-10T14:40:57Z"
