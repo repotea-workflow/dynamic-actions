@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "5d14488d3d3b90a61f82669a2d67c8f77cdc3dd8"
+  sha: "6b54f3605128593ae2627da0e22d3ee2389c5929"
   ref_type: "branch"
-  ref_name: "feat/p29-asset-catalogues"
-  run_id: 48528547956
+  ref_name: "main"
+  run_id: 48529095489
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "merge(main): keep P29 branch mergeable"
+  message: "[P29] Restore emoji, artwork, material, symbol and border catalogues (#417)\n\n* feat(catalog): restore emoji artwork material symbol and border catalogues\n\n* fix(catalog): address P29 review findings for assets and borders\n\nRegister catalog raster assets through Patch::Asset, commit border changes as undoable frame patches, clone worker ArrayBuffers before transfer, split oversized editor/type modules, tighten fallback tile layout, memoize Workshop CatalogSession, and align Flutter/Web zh locale parity.\n\n* fix(catalog): address P29 review #2 flutter and cleanup\n\nExport plateInsertArtworkCommand, map insert_artwork on Flutter Web, gate catalog replace by element kind, remove empty split stubs, merge emoji asset patches into replace transaction, and widen zh locale matching.\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:47:00Z"
+  created_at: "2026-12-10T10:50:11Z"
