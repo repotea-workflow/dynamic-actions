@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "e828fde41c5c37f6a5693f4a6c205d15b8404fed"
+  sha: "f798cb9e2d776a91fd48f287fa2ae04043c2d5f3"
   ref_type: "branch"
-  ref_name: "ao/boxliy-1094-p28-shape-line"
-  run_id: 48514553381
+  ref_name: "ao/legacy-conversion/feat/p38-legacy-conversion"
+  run_id: 48515226506
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(shape): reject badInput spiral turns on Web and non-decimal counts on Flutter"
+  message: "fix(converter): preserve opacity in legacy image round trips"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:26:55Z"
+  created_at: "2026-12-10T09:30:45Z"
