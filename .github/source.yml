@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "b2205c5a3789eaec0154da87eb4b4c4725c7b9ac"
+  sha: "8987e6e735795b504353a0357e5c80ce9b036ab8"
   ref_type: "branch"
-  ref_name: "feat/p03-flutter-web-handle-gesture-parity"
-  run_id: 48452499541
+  ref_name: "ao/boxliy-1094-p28-shape-line"
+  run_id: 48452643537
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(merge): integrate origin/main 2ff4f931 for PR #379"
+  message: "feat(shape): restore shape and line choosers and geometry options"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:56:58Z"
+  created_at: "2026-12-10T01:58:02Z"
