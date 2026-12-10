@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "419e45d50b6c64a4f9b3721d9599d3f5f130e440"
+  sha: "3ff66499c33af3adb39730dff191586860ef8097"
   ref_type: "branch"
-  ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48451726017
+  ref_name: "ao/composer-template-plaza/w24-product-flows"
+  run_id: 48452534522
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(clarity): align TS types, fixture mount tests, and navigation helpers"
+  message: "feat(waterfowl): port Composer flows and Template Plaza"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:51:14Z"
+  created_at: "2026-12-10T01:57:18Z"
