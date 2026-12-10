@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "94b6b34f4777b7996bb1bf6c72aa60a5065f54d4"
+  sha: "de62ac248d0fea3a34719bb49dd1311ee0f34963"
   ref_type: "branch"
-  ref_name: "feat/w33-plate-render-editor-port"
-  run_id: 48485625571
+  ref_name: "main"
+  run_id: 48486302806
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(waterfowl): sync W33 with Aviary main\n\nMerge main at 45276a17, align the workspace and iOS embed lockfiles, scope Plate credentials to Cargo steps, and retire stale frames after pointer commits."
+  message: "feat(waterfowl): integrate Plate behind the editor port (#1367)\n\n* feat(waterfowl): integrate Plate behind the editor port\n\n* test(waterfowl): verify uniform editor overlay projection\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T06:13:47Z"
+  created_at: "2026-12-10T06:18:55Z"
