@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8987e6e735795b504353a0357e5c80ce9b036ab8"
+  sha: "64139ab3053d926bf0d0b44d402406cc3822603a"
   ref_type: "branch"
-  ref_name: "ao/boxliy-1094-p28-shape-line"
-  run_id: 48452643537
+  ref_name: "feat/p49-web-workshop-composer"
+  run_id: 48452910134
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(shape): restore shape and line choosers and geometry options"
+  message: "chore(web): merge origin/main for P49 viewport controls"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:58:02Z"
+  created_at: "2026-12-10T02:00:08Z"
