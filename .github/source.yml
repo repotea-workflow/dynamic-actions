@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "12f572e6b1a0e6a1b2fc881cbb6c96b7389d008c"
+  sha: "8d13a5441bd5e8f393a278cf5dde11cbddcd14cf"
   ref_type: "branch"
   ref_name: "feat/p53-mobile-editing"
-  run_id: 48484790909
+  run_id: 48485630144
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ui): split compact minimap styles into compact.css"
+  message: "fix(ui): tighten compact minimap selector and css imports"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T06:07:40Z"
+  created_at: "2026-12-10T06:13:47Z"
