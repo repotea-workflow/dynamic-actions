@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f682fff729b11418f6ddda1d5c22f908ad921377"
+  sha: "93efa27b6d8e6c8ee5d6ae2fe58d5808eed5c9d7"
   ref_type: "branch"
-  ref_name: "ao/layout-showcase/feat/p43-layout-showcase"
-  run_id: 48450949090
+  ref_name: "ao/image-picker/fix/p30-image-sources"
+  run_id: 48451652937
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(examples-flutter): close P43 review gaps for hosts and E2E"
+  message: "chore(plate): merge P16 viewport controls"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:45:23Z"
+  created_at: "2026-12-10T01:50:43Z"
