@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "936d6ba255cf56ec593788a9b93b5e275549e689"
+  sha: "bcd32f361a6146fb64f520d9979357f4d98b7dc5"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48453138462
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48453483861
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(flutter): restore positioned inline text editing (#389)\n\n* fix(flutter): restore positioned inline text editing\n\n* fix(flutter): preserve inline composition and edit targets\n\n* fix(flutter): scope composition events to the inline textarea\n\n* fix(flutter): restore original rich text after field undo\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(drawing): isolate drawing session cancel/redo, protect baked legacy drawings, and preserve pre-fix FilledPath geometry"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:01:47Z"
+  created_at: "2026-12-10T02:04:11Z"
