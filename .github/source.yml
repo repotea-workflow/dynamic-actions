@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f1195bb1ef65a23438e32be143a66b0a65851e3b"
+  sha: "8f4d94e65279cd44e793e31de0b7744a1116aebb"
   ref_type: "branch"
-  ref_name: "fix/419-flutter-web-hover-cursor-analyze"
-  run_id: 48526662985
+  ref_name: "main"
+  run_id: 48527273853
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Address PR #420 review: hover guards, marquee capture, wire test split.\n\nGuard hover cursor futures against retired-view rejections, reset web hover state on view attach/retire, clamp near-edge marquee drags while preserving far-outside cancel, move hover wire test under tests/wire/, and add Playwright hover+marquee regression coverage.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>"
+  message: "Fix Flutter Web hover cursor wire ops and flutter analyze cleanups (#420)\n\n* Fix Flutter Web hover cursor wire ops and analyze cleanups.\n\nRoute cursor_at and clear_hover_cursor through the WASM web transport, deserialize cursor coordinates with finite_f64 on the Rust wire, and clear the pre-existing plate_flutter analyzer warnings.\n\nCloses #419\nPart of #301\n\nCo-authored-by: Cursor <cursoragent@cursor.com>\n\n* Address PR #420 review: hover guards, marquee capture, wire test split.\n\nGuard hover cursor futures against retired-view rejections, reset web hover state on view attach/retire, clamp near-edge marquee drags while preserving far-outside cancel, move hover wire test under tests/wire/, and add Playwright hover+marquee regression coverage.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>\nCo-authored-by: Cursor <cursoragent@cursor.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:36:29Z"
+  created_at: "2026-12-10T10:40:08Z"
