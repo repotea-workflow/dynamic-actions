@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "48b83dbeebafe7977ff6f515cdb4c30926a9e4d7"
+  sha: "0b2bdd1d188f1d62a95612981d19780ca4c22432"
   ref_type: "branch"
-  ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48534945456
+  ref_name: "main"
+  run_id: 48535895029
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): address W30 review #4 regressions and transport gaps"
+  message: "feat(waterfowl): rebuild CLARITY print and Template Plaza (W31) (#1371)\n\n* feat(waterfowl): rebuild CLARITY print and template flows\n\n* fix(waterfowl): allow CLARITY scan retakes\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T11:24:03Z"
+  created_at: "2026-12-10T11:29:43Z"
