@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "489f534dd2327da9138f4c1357c5f84310b15974"
+  sha: "ec6ca1a3f68ae08d4543a80c9d53f84f919621d1"
   ref_type: "branch"
-  ref_name: "feat/p50-flutter-workshop-composer"
-  run_id: 48570969307
+  ref_name: "feat/p37-continuous-multiframe-photo-layouts"
+  run_id: 48571074477
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Add Flutter Print Workshop and Composer task workbenches (P50).\n\nRestore #/print-workshop (R04) and #/devhost/p26 (R43) with task chrome,\nexport and print sheets, PlateHan UI fonts, PNG IHDR stock verification,\ndocument layer listing, inspector field controls, and Playwright journeys.\n\nCloses #351."
+  message: "fix(composer): address P37 review after merging main"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T14:42:10Z"
+  created_at: "2026-12-10T14:42:40Z"
