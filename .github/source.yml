@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f8aece726958fa9c2016881b6532c2c1e54c291d"
+  sha: "66e60682bb8f7cedfd4cc74968394208025ce622"
   ref_type: "branch"
-  ref_name: "ao/typed-authoring/feat/p25-typed-authoring"
-  run_id: 48476021254
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48476172457
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): place typed text and localize the authoring dialog"
+  message: "fix(drawing): preserve singleton filled SimpleLine dot on legacy import"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T04:59:17Z"
+  created_at: "2026-12-10T05:00:22Z"
