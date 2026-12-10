@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "d2a225762253df0ce8c806f85777d8a31cdf483e"
+  sha: "a1f2f9db2e449f56ba16887e4b399565901ec94e"
   ref_type: "branch"
-  ref_name: "feat/w36-flutter-nsh-parity-corpus"
-  run_id: 48574180707
+  ref_name: "fix/1373-w30-qr-direct-wifi"
+  run_id: 48575729273
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): replay the W36 parity corpus"
+  message: "fix(waterfowl): repair device QR and direct Wi-Fi pairing"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T14:58:03Z"
+  created_at: "2026-12-10T15:05:33Z"
