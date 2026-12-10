@@ -144,6 +144,18 @@ jobs:
       - name: Compile and run W01 backup contracts
         run: just check-waterfowl
 
+
+      - name: Verify W37 signed-device evidence and regression budgets
+        working-directory: waterfowl
+        run: |
+          cargo test --locked -p swan_build --test device_qualification -- --test-threads=1
+          cargo run --locked -p swan_build -- verify-device-qualification             --evidence fixtures/native/upgrade/signed-device-evidence.v1.json
+          node ../songbirds/node_modules/typescript/bin/tsc --strict --noEmit --target es2022 --module nodenext --allowImportingTsExtensions packages/core/contracts/src/device-qualification.ts
+          node --test packages/core/contracts/src/device-qualification.test.ts
+          node ../songbirds/node_modules/typescript/bin/tsc --strict --noEmit --target es2022 --module esnext --moduleResolution bundler --allowImportingTsExtensions apps/swan/tests/device/signed-qualification.test.ts
+          node --test apps/swan/tests/device/signed-qualification.test.ts
+          node ../songbirds/node_modules/typescript/bin/tsc --strict --noEmit --target es2022 --module esnext --moduleResolution bundler --allowImportingTsExtensions apps/swan/tests/packaged/signed_package_evidence.test.ts
+          node --test apps/swan/tests/packaged/signed_package_evidence.test.ts
       - name: Compile and run W03 packaging contracts
         run: |
           node songbirds/node_modules/typescript/bin/tsc --strict --noEmit --target es2022 --module nodenext --allowImportingTsExtensions waterfowl/packages/core/contracts/src/packager.ts
