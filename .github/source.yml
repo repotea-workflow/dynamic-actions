@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "c57940ebebd877684b3e7527117a409115833808"
+  sha: "01fc58638c02ea07c4294b47b67f67e635ad5411"
   ref_type: "branch"
-  ref_name: "feat/p22-clock-datetime-parity"
-  run_id: 48523554834
+  ref_name: "main"
+  run_id: 48523818283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(plate): merge origin/main e741d391 for PR396 mergeability"
+  message: "Restore text styling, measurement and axis options (#405)\n\n* feat(text): restore styling, measurement and axis options\n\n* fix(text): address layout and SVG review findings\n\n* fix(text): preserve tight boxes and saved line spacing\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:18:27Z"
+  created_at: "2026-12-10T10:20:13Z"
