@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9ceff447531108dbe2961381b424a4c099c834c3"
+  sha: "9223caa891a9e197a7ad6469047ae639061a92f9"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48571850144
+  run_id: 48572055824
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(flutter): use real parent/child iframe bridge and physical stock presets (#435)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(example-web): add shadcn/ui foundation and rebuild gallery shell (#434)\n\n* feat(example-web): add shadcn/ui foundation and rebuild gallery shell\n\n* style(example-web): align shadcn/ui tokens to neutral zinc palette\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T14:46:32Z"
+  created_at: "2026-12-10T14:48:01Z"
