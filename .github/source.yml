@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "d978bebc674688a40d87bb922f3c7744564ec20a"
+  sha: "1b93da8ad6ee9fe73dcfc46a3698788fdfa4c5f7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48470348751
+  ref_name: "ao/typed-authoring/feat/p25-typed-authoring"
+  run_id: 48471299439
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Fix canvas drag, rotation, and text resize parity (#413)\n\n* fix(editor): restore canvas gesture parity\n\n* fix(editor): address canvas parity review findings\n\n* fix(text): constrain bordered text handle resizing\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(dynamic): add typed primary and variable authoring\n\nReplace placeholder primary and variable text with field key, label, preview, locale, and sample controls across Rust, Web, and Flutter."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T04:13:53Z"
+  created_at: "2026-12-10T04:21:40Z"
