@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "fcc0488cac9076644cca011b548b808671505ab7"
+  sha: "925653ab86cbfef7e384343e786944bc8c364352"
   ref_type: "branch"
-  ref_name: "feat/p22-clock-datetime-parity"
-  run_id: 48554801724
+  ref_name: "main"
+  run_id: 48554826517
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(plate): close P22 review #5 compile and DST gap parity"
+  message: "feat(web): interactive image crop tool (P31) (#404)\n\n* feat(web): add interactive image crop tool and session API\n\nReplace the fixed crop dialog with an interactive viewport, aspect\nratio toolbar, rotate/flip/reset actions, and guarded entry points.\nExpose readImageCropSource/applyCrop through the Web SDK.\n\nCloses #332\nPart of #301\n\n* fix(web): render crop preview before evidence capture\n\nWait for decoded preview bytes and img onLoad before enabling the\ncrop toolbar. Playwright waits for data-crop-ready and handles\nbefore after-p3080-crop-open.png.\n\n* chore: apply cargo fmt for crop modules\n\n* fix(web): address P31 crop review #1 and runtime session wiring\n\n* fix(web): resolve P31 crop review #2 findings\n\nMerge latest main and fix the remaining crop-session regressions: rotate/flip preview order, free reset behavior, ratio-locked edge grips, real compare preview, stale in-place source guards, and the readImageCropSource alias shape. Expand Playwright coverage for stale replace, compare, reset, and route-specific crop entry.\n\n* fix(web): resolve P31 crop review #3 findings\n\nKeep Compare toggling enabled, constrain locked edge drags before clamping, apply fine rotation after mirror in preview, return source-space bounds from readImageCropSource, and expand crop regression coverage.\n\n* chore(plate-flutter): normalize hover_cursor test EOF\n\n* fix(crop): match preview bounds and fine rotation to apply\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T13:18:39Z"
+  created_at: "2026-12-10T13:18:48Z"
