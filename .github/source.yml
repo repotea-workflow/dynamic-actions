@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "933f4fa5a981c254f0dd4b64cf2efa52b92618c5"
+  sha: "a6f6b41d41c05566cddfcafd16ab0739e2e004ad"
   ref_type: "branch"
-  ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48521554557
+  ref_name: "main"
+  run_id: 48521621675
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(swan): allow saved-printer details route in catalog registry"
+  message: "feat(waterfowl): rebuild PLUME auth and personal flows (W29) (#1368)\n\n* feat(waterfowl): rebuild PLUME personal and account flows\n\n* fix(waterfowl): preserve PLUME preferences and mounted flows\n\n* chore(waterfowl): refresh internal PLUME package lock\n\n* fix(waterfowl): stage catalog dependencies for packaged PLUME\n\n* fix(waterfowl): stage native manual checks in PLUME builds\n\n* fix(waterfowl): keep developer copy out of PLUME releases\n\n* chore(waterfowl): refresh Swan iOS native dependencies\n\n* chore(waterfowl): format build tooling on the W35 base\n\n* fix(waterfowl): satisfy Buildbox test lints\n\n* fix(plume): restore W29 auth and settings parity\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:07:00Z"
+  created_at: "2026-12-10T10:07:17Z"
