@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "230b5da3156e0f495df5bf584f3a4cd9fe4b6610"
+  sha: "23c3daa894c51ba8755adc6e9fe85e77d472eadf"
   ref_type: "branch"
-  ref_name: "feat/mode-a-slice-2"
-  run_id: 48453951943
+  ref_name: "main"
+  run_id: 48454431181
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(aviary): align app resource adoption with delivery"
+  message: "feat(waterfowl): port Composer flows and Template Plaza (#1364)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:07:57Z"
+  created_at: "2026-12-10T02:11:44Z"
