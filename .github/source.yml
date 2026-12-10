@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "294e812807e857b4901fefda2f53fc2f92832522"
+  sha: "f682fff729b11418f6ddda1d5c22f908ad921377"
   ref_type: "branch"
-  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
-  run_id: 48450732471
+  ref_name: "ao/layout-showcase/feat/p43-layout-showcase"
+  run_id: 48450949090
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into ao/drawing-eraser/p35-drawing-eraser\n\n# Conflicts:\n#\tbindings/plate-wasm/packages/plate-web/src/layout.ts\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts\n#\tbindings/plate-wasm/src/editor/configure.rs\n#\tbindings/plate-wasm/src/editor/presentation.rs\n#\tbindings/plate-wasm/src/plugin.rs\n#\tbindings/plate-wasm/src/presentation.rs\n#\texamples/web/src/routes/files.tsx"
+  message: "fix(examples-flutter): close P43 review gaps for hosts and E2E"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:43:53Z"
+  created_at: "2026-12-10T01:45:23Z"
