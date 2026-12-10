@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6b54f3605128593ae2627da0e22d3ee2389c5929"
+  sha: "3e98e584f0a1008b0cd3c626bd7671a66e2bbca5"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48529095489
+  ref_name: "feat/p51-static-web-hierarchy-theme"
+  run_id: 48529802073
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "[P29] Restore emoji, artwork, material, symbol and border catalogues (#417)\n\n* feat(catalog): restore emoji artwork material symbol and border catalogues\n\n* fix(catalog): address P29 review findings for assets and borders\n\nRegister catalog raster assets through Patch::Asset, commit border changes as undoable frame patches, clone worker ArrayBuffers before transfer, split oversized editor/type modules, tighten fallback tile layout, memoize Workshop CatalogSession, and align Flutter/Web zh locale parity.\n\n* fix(catalog): address P29 review #2 flutter and cleanup\n\nExport plateInsertArtworkCommand, map insert_artwork on Flutter Web, gate catalog replace by element kind, remove empty split stubs, merge emoji asset patches into replace transaction, and widen zh locale matching.\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(web): refine static web hierarchy, light/dark themes, and localization"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:50:11Z"
+  created_at: "2026-12-10T10:54:37Z"
