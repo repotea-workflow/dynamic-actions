@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "dffd20ca5757b1fa7421fa0ec86c299bcf33c073"
+  sha: "1da974ce317769efcef00e113392d82866f48952"
   ref_type: "branch"
-  ref_name: "feat/433-flutter-shad-foundation"
-  run_id: 48583614156
+  ref_name: "ao/verified-bundles/feat-p39-verified-bundles-fonts-recovery"
+  run_id: 48584094588
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(example-flutter): rebuild the gallery shell with shad"
+  message: "feat(plate): restore verified bundles, fonts, and staged recovery\n\nKeep checksum verification, font fallback, and atomic staged asset recovery across the converter, text engine, WASM, Flutter bindings, and example flows."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T15:42:52Z"
+  created_at: "2026-12-10T15:44:48Z"
