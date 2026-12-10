@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "d109f8d2fd841bf91ae75430245bb86aa4241e68"
+  sha: "c84c1d7cef76c3a1004b7f51c1ce800ed7ef74c6"
   ref_type: "branch"
-  ref_name: "ao/ocr-false-tables/fix-unruled-exam-layout"
-  run_id: 48511294209
+  ref_name: "main"
+  run_id: 48516700440
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): accept clause punctuation in choice prompts"
+  message: "fix(ocr): keep worksheet fill-in lists as prose (#520)\n\n* fix(ocr): keep worksheet fill-in lists as prose\n\n* fix(ocr): preserve unruled tables with qualified labels\n\n* fix(ocr): recognize choose-one exam prompts\n\n* fix(ocr): accept clause punctuation in choice prompts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T09:07:50Z"
+  created_at: "2026-12-10T09:39:09Z"
