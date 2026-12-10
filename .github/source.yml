@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "66b3383e743568b421fec6d494c08e6586918213"
+  sha: "e225547a5445b64c1b1fefb384927ca2ea27aaa3"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48551905637
+  ref_name: "feat/p22-clock-datetime-parity"
+  run_id: 48552414430
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): bilingual OutputSheet JSON labels in typed-text spec"
+  message: "chore(plate): merge origin/main into feat/p22-clock-datetime-parity"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T13:02:52Z"
+  created_at: "2026-12-10T13:05:44Z"
