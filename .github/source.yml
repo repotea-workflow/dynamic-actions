@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "5b6fe9a075a0bcb82b7426ce6ec83c03384e7c92"
+  sha: "a69659d0cff536783fea84159318ed3513a61fa6"
   ref_type: "branch"
-  ref_name: "fix/425-426-static-web-file-dialog-dock"
-  run_id: 48555828598
+  ref_name: "main"
+  run_id: 48557016212
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): localize output sheet and restore 19-tool Static Web dock (#425)"
+  message: "fix(web): localize output sheet and restore 19-tool Static Web dock (#425) (#426)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T13:24:24Z"
+  created_at: "2026-12-10T13:30:46Z"
