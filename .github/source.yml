@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "132463ddf7a9a709d0a6b50ab9ee8eab3ca76c80"
+  sha: "97b26e7ed207106adf3a998e6faaba4856dece56"
   ref_type: "branch"
-  ref_name: "ao/formula-editor/p24-formula-workflow"
-  run_id: 48456776757
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48457210984
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(formula): restore formula preview and edit workflow across Rust, Web, and Flutter"
+  message: "fix(drawing): seal keyboard/history session boundaries and emit legacy-compatible FilledPath exports"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:28:58Z"
+  created_at: "2026-12-10T02:32:09Z"
