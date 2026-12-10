@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "07901d55379e4d177bcba9208568f8c2824b19e2"
+  sha: "6ddc82eb23ca9f793cf347ab0f03bc53ad2b6956"
   ref_type: "branch"
-  ref_name: "feat/p03-flutter-web-handle-gesture-parity"
-  run_id: 48465515076
+  ref_name: "main"
+  run_id: 48466206688
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(flutter): review #3 touch cleanup, rotate stem parity, mobile e2e, fw split"
+  message: "fix(serial): restore exact large serial inputs (#416)\n\n* fix(serial): restore exact large serial inputs\n\nStore start and step as canonical decimal strings and advance them with\narbitrary precision. Web and Flutter authoring accepts prefix, suffix,\nzero-padding, and decimal, hex, alphabetic, base36, and custom radices\nwithout rounding values past 2^53.\n\n* fix(serial): drop unused wasm serial rule import\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:35:42Z"
+  created_at: "2026-12-10T03:41:15Z"
