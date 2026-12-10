@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "83c3b2e95bcd77ae9653d54a8717bc07b45a1ce0"
+  sha: "bcfb4de8c8364235091d5afebc7ebb5c6dea5fbd"
   ref_type: "branch"
-  ref_name: "feat/p50-flutter-workshop-composer"
-  run_id: 48558914756
+  ref_name: "main"
+  run_id: 48559453452
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Match workshop-composer E2E to bilingual sample picker labels.\n\nAccept zh sample-image strings after P52 localization on rebased main.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>"
+  message: "feat(flutter): replace sample title resets with real template chooser (#427)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T13:40:55Z"
+  created_at: "2026-12-10T13:43:57Z"
