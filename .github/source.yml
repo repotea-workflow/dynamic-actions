@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "b67c01fdc51b811513b47b01b8dfcaf206395cc2"
+  sha: "8723fafd76a63d8d9ef599048bce0915564abb6e"
   ref_type: "branch"
-  ref_name: "ao/paper-dialogs/feat/p36-paper-dialogs"
-  run_id: 48458858701
+  ref_name: "ao/text-options/feat/p21-text-options"
+  run_id: 48459170891
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(paper): restore paper settings and printable decoration dialogs"
+  message: "feat(text): restore styling, measurement and axis options"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:44:46Z"
+  created_at: "2026-12-10T02:46:53Z"
