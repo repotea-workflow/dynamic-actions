@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "36455fb2ca26840c68145d96405428328a02bac1"
+  sha: "7340a96cd1f3d774ce6f0c03bc48d138acf9d3b2"
   ref_type: "branch"
-  ref_name: "feat/p44-web-host-bridge-presets"
-  run_id: 48562130734
+  ref_name: "main"
+  run_id: 48563455856
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(web): verify Web host bridge and production sample presets (#345)"
+  message: "feat(web): verify Web host bridge and production sample presets (#345) (#429)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T13:58:23Z"
+  created_at: "2026-12-10T14:04:55Z"
