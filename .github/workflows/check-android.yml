@@ -90,6 +90,12 @@ jobs:
 
       - name: Hydrate iOS embed-runtime registry dependencies
         working-directory: waterfowl
+        env:
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://github.com/boxliy/plate.git.helper
+          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
         run: |
           cargo fetch --locked
           cargo fetch --locked --manifest-path apps/swan/native/ios/embed-runtime/Cargo.toml
@@ -99,6 +105,11 @@ jobs:
         env:
           CARGO_HOME: ${{ runner.temp }}/swan-ios-embed-cargo
           CARGO_TARGET_DIR: ${{ runner.temp }}/swan-ios-embed-target
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://github.com/boxliy/plate.git.helper
+          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
         run: |
           cargo fetch --locked
           cargo fetch --locked --manifest-path apps/swan/native/ios/embed-runtime/Cargo.toml
@@ -106,6 +117,12 @@ jobs:
 
       - name: Verify Waterfowl boundaries and headless NSH builds
         working-directory: waterfowl
+        env:
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://github.com/boxliy/plate.git.helper
+          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
         run: just guard check-nsh check-reproducible
 
       - uses: pnpm/action-setup@0ebf47130e4866e96fce0953f49152a61190b271 # v6
