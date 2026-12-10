@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "9be754997a7cb9f8ed57dbf557ec0d07daf04fb9"
+  sha: "963aa0b3285b60661c6b37706ab7a2fc0f912b4b"
   ref_type: "branch"
-  ref_name: "chore/upgrade-allblue-0.2.11"
-  run_id: 48547768178
+  ref_name: "main"
+  run_id: 48548736087
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(deps): upgrade ALLBlue to 0.2.11"
+  message: "chore(deps): upgrade ALLBlue to 0.2.11 (#67)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T12:39:11Z"
+  created_at: "2026-12-10T12:44:54Z"
