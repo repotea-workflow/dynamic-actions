@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "cb59fa4d5ff70eace806c3889b8ce5d78fb253bb"
+  sha: "3e216c58fbdab877bb97fae4ddb6b42be5305535"
   ref_type: "branch"
-  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
-  run_id: 48488862696
+  ref_name: "main"
+  run_id: 48489753946
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into ao/drawing-eraser/p35-drawing-eraser\n\n# Conflicts:\n#\tbindings/plate-flutter/src/assets.rs\n#\tbindings/plate-flutter/src/plugins.rs\n#\tbindings/plate-flutter/src/session.rs\n#\tbindings/plate-wasm/src/ports.rs"
+  message: "feat(drawing): restore full drawing and eraser tool lifecycle (#393)\n\n* feat(drawing): restore full drawing and eraser tool lifecycle\n\n* fix(drawing): address review findings for session history, erase hit-testing, and legacy round-trip\n\n* chore(drawing): keep types.ts under 500 lines and finalize drawing e2e assertions\n\n* fix(drawing): isolate drawing session cancel/redo, protect baked legacy drawings, and preserve pre-fix FilledPath geometry\n\n* fix(drawing): seal keyboard/history session boundaries and emit legacy-compatible FilledPath exports\n\n* fix(drawing): preserve all contours in legacy filled path export\n\n* fix(drawing): keep legacy filled path fallback non-empty in Flutter Workshop\n\n* fix(drawing): preserve singleton filled SimpleLine dot on legacy import\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T06:37:45Z"
+  created_at: "2026-12-10T06:44:26Z"
