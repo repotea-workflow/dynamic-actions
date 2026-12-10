@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "72f8191875d543d05e27f5225aba8a8422232560"
+  sha: "8d0d7e4742dc88d922b7b465245254aa9b3af8e9"
   ref_type: "branch"
   ref_name: "feat/p31-interactive-crop"
-  run_id: 48531753122
+  run_id: 48532533448
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): resolve P31 crop review #3 findings\n\nKeep Compare toggling enabled, constrain locked edge drags before clamping, apply fine rotation after mirror in preview, return source-space bounds from readImageCropSource, and expand crop regression coverage."
+  message: "chore(plate-flutter): normalize hover_cursor test EOF"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T11:05:29Z"
+  created_at: "2026-12-10T11:10:11Z"
