@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "2568788f6d20c0afeabae486db90c466854fcb3c"
+  sha: "e741d3919d39a1edae68258d01993f208fe6a56d"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 48515757096
+  run_id: 48516802448
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(shape): restore shape and line choosers and geometry options (#395)\n\n* feat(shape): restore shape and line choosers and geometry options\n\n* fix(shape): address review #1 parity and line geometry feedback\n\n* fix(shape): resolve review #2 chooser parity, routing endpoints, and length scaling\n\n* fix(shape): reject badInput spiral turns on Web and non-decimal counts on Flutter\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "Open and convert legacy documents in both web examples (#411)\n\n* feat(plate): open and convert legacy documents in web examples\n\n* fix(plate): retain bundled fonts when opening documents\n\n* fix(converter): report malformed PLTB before size mismatch\n\n* fix(web): wait for frame measurements after document open\n\n* fix(plate): preserve valid document data through legacy conversion\n\n* fix(converter): preserve opacity in legacy image round trips\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:33:46Z"
+  created_at: "2026-12-10T09:39:47Z"
