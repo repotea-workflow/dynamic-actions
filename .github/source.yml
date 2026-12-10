@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "d789c9f490d6aa6212666bf39cf084de56c29f98"
+  sha: "4f90eeac257e6355e63b6cef0dfc5c750fc717ab"
   ref_type: "branch"
-  ref_name: "feat/p22-clock-datetime-parity"
-  run_id: 48521536861
+  ref_name: "ao/text-options/feat/p21-text-options"
+  run_id: 48521824684
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(time): resolve PR396 review parity after main merge"
+  message: "fix(text): preserve tight boxes and saved line spacing"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:07:04Z"
+  created_at: "2026-12-10T10:08:59Z"
