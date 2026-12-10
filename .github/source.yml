@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "2b944b3de9077f936a2b07f57f8b4c507c2e7fc6"
+  sha: "41fb7298b8e21b9a6e7c2eb5bb8d6b4398c82a4e"
   ref_type: "branch"
-  ref_name: "feat/p03-flutter-web-handle-gesture-parity"
-  run_id: 48483840302
+  ref_name: "main"
+  run_id: 48484546624
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(merge): integrate main and verify CDP touch gestures"
+  message: "feat(flutter): complete Flutter Web handle and gesture parity (#304) (#379)\n\n* feat(flutter): complete Flutter Web handle and gesture parity (#304)\n\n* fix(flutter): project Web handles in E2E and restore pinch zoom\n\n* test(flutter): align Playwright assertions with typed inspector UI\n\n* fix(flutter): address P03 review #1 for Web handle and gesture parity\n\n- Split presentation wiring; idle hover cursor via cursor_at/clear_hover\n- navigation: pinch cancel, capture loss, forward local moves for drag\n- Group selection: expose_transform_handles gates multi-unlocked handles\n- HUD Positioned as direct Stack child with canvas clamping\n- Expand Playwright coverage; e2e export revision + selection hook\n- Remove committed Playwright last-run and example e2e duplicates\n\nCloses #304 (delta). Part of #301.\n\n* fix(flutter): review #2 pointer routing, group outline config, e2e touch, session split\n\n* fix(flutter): review #3 touch cleanup, rotate stem parity, mobile e2e, fw split\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T06:00:38Z"
+  created_at: "2026-12-10T06:05:48Z"
