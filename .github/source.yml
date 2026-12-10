@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "4e1ddc8b9a20087564920b87d3428a40478950c2"
+  sha: "648f497ed0491c491697b37ca17eba18056e630c"
   ref_type: "branch"
-  ref_name: "ao/legacy-conversion/feat/p38-legacy-conversion"
-  run_id: 48512484298
+  ref_name: "ao/boxliy-1094-p28-shape-line"
+  run_id: 48512598846
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge commit '6494f8c243fc72f03d5902899b9e9db9fc3673a4' into ao/legacy-conversion/feat/p38-legacy-conversion\n\n# Conflicts:\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/web_wire.dart\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts"
+  message: "Merge remote-tracking branch 'origin/main' into ao/boxliy-1094-p28-shape-line\n\n# Conflicts:\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:14:47Z"
+  created_at: "2026-12-10T09:15:27Z"
