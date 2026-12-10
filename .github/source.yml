@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8f4d94e65279cd44e793e31de0b7744a1116aebb"
+  sha: "317bbe7481613550852488114e356bd1987119bf"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48527273853
+  ref_name: "feat/p31-interactive-crop"
+  run_id: 48527884683
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Fix Flutter Web hover cursor wire ops and flutter analyze cleanups (#420)\n\n* Fix Flutter Web hover cursor wire ops and analyze cleanups.\n\nRoute cursor_at and clear_hover_cursor through the WASM web transport, deserialize cursor coordinates with finite_f64 on the Rust wire, and clear the pre-existing plate_flutter analyzer warnings.\n\nCloses #419\nPart of #301\n\nCo-authored-by: Cursor <cursoragent@cursor.com>\n\n* Address PR #420 review: hover guards, marquee capture, wire test split.\n\nGuard hover cursor futures against retired-view rejections, reset web hover state on view attach/retire, clamp near-edge marquee drags while preserving far-outside cancel, move hover wire test under tests/wire/, and add Playwright hover+marquee regression coverage.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>\nCo-authored-by: Cursor <cursoragent@cursor.com>"
+  message: "fix(web): resolve P31 crop review #2 findings\n\nMerge latest main and fix the remaining crop-session regressions: rotate/flip preview order, free reset behavior, ratio-locked edge grips, real compare preview, stale in-place source guards, and the readImageCropSource alias shape. Expand Playwright coverage for stale replace, compare, reset, and route-specific crop entry."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:40:08Z"
+  created_at: "2026-12-10T10:43:15Z"
