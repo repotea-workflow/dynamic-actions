@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9e1c66257fee5f81d8b37b48efa9168b62fa4325"
+  sha: "e828fde41c5c37f6a5693f4a6c205d15b8404fed"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48513799309
+  ref_name: "ao/boxliy-1094-p28-shape-line"
+  run_id: 48514553381
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): merge main for PR390 conflict resolve"
+  message: "fix(shape): reject badInput spiral turns on Web and non-decimal counts on Flutter"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:22:23Z"
+  created_at: "2026-12-10T09:26:55Z"
