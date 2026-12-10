@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "739803282496852725e77d483cd5fbcfbf3c558d"
+  sha: "bb3ff30be35a0d4051ad5db4e293c65bce71cb97"
   ref_type: "branch"
-  ref_name: "feat/p53-mobile-editing"
-  run_id: 48459498321
+  ref_name: "ao/boxliy-1094-p28-shape-line"
+  run_id: 48459608892
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ui): keep mobile editing controls reachable without obscuring paper\n\nImprove compact layouts for Web and Flutter shells with scrollable toolbars,\nbottom-sheet inspector positioning, auto-fit on compact breakpoints, and\nPlaywright mobile coverage at 390\u00d7844.\n\nCloses #354\nPart of #301"
+  message: "fix(shape): address review #1 parity and line geometry feedback"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:49:10Z"
+  created_at: "2026-12-10T02:49:59Z"
