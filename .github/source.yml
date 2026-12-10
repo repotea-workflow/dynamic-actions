@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "3c18bb00e488bf1315cb0301122e2d40fd5c4bca"
+  sha: "86519f5fa4607cab52ec48bf1c39206e6cf0f9bd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48447860719
+  ref_name: "ao/image-picker/fix/p30-image-sources"
+  run_id: 48449263924
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate): restore selection arrangement controls (#391)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "chore(plate): merge P15 arrangement controls"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:23:00Z"
+  created_at: "2026-12-10T01:32:51Z"
