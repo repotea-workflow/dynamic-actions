@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "1b93da8ad6ee9fe73dcfc46a3698788fdfa4c5f7"
+  sha: "be20a7637e10b1a56d8e92d822a815f534080b3b"
   ref_type: "branch"
-  ref_name: "ao/typed-authoring/feat/p25-typed-authoring"
-  run_id: 48471299439
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48473274633
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(dynamic): add typed primary and variable authoring\n\nReplace placeholder primary and variable text with field key, label, preview, locale, and sample controls across Rust, Web, and Flutter."
+  message: "fix(drawing): keep legacy filled path fallback non-empty in Flutter Workshop"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T04:21:40Z"
+  created_at: "2026-12-10T04:37:17Z"
