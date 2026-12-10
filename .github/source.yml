@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "360e544ec061adf8615c47aafa9807d82b59244a"
+  sha: "72ddbf896e95e45c107f2da4061cecc0b46e2cd1"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48564451819
+  ref_name: "main"
+  run_id: 48566563871
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): merge origin/main for PR390 mergeability"
+  message: "feat(image): restore cutout brushes, masks and outlines (#430)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T14:10:04Z"
+  created_at: "2026-12-10T14:20:38Z"
