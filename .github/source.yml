@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "bb52084003ee5f65f940b449c34403ceed53e477"
+  sha: "a611aa877803309230c0348332e49b447644d009"
   ref_type: "branch"
-  ref_name: "feat/p0-399-drag-rotate-text-resize"
-  run_id: 48467297357
+  ref_name: "main"
+  run_id: 48467540503
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(text): constrain bordered text handle resizing"
+  message: "fix(render): keep browser engine switches interactive (#415)\n\n* fix(render): keep browser engine switches interactive\n\n* fix(render): reject superseded browser engine switches\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:49:49Z"
+  created_at: "2026-12-10T03:51:45Z"
