@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4ee80228fa05ff138b0e3547d8b136cf765168ca"
+  sha: "1d1e26c4f14b5c5216658fcb8d28fba2c8efb697"
   ref_type: "branch"
   ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48520222874
+  run_id: 48520912693
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(clarity): merge main and close W30 review #3 findings"
+  message: "fix(swan): align CLARITY device details route with capability registry"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:59:43Z"
+  created_at: "2026-12-10T10:03:19Z"
