@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "e74f792dcedd9605f96c58f9b77a77906156ac93"
+  sha: "08479da859a4f43ab97ad9328ae08a7eb27ff40d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48476452278
+  ref_name: "feat/p53-mobile-editing"
+  run_id: 48478889126
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(paper): restore paper settings and printable decoration dialogs (#406)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(ui): align compact minimap target with padding band\n\nKeep expanded mobile minimap in the stage padding band with a visible DOM fallback when wasm overview is hidden, suppress compact-expanded canvas overlay, and preserve Flutter desktop two-row toolbars.\n\nCloses #354\n\nPart of #301"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T05:02:36Z"
+  created_at: "2026-12-10T05:21:31Z"
