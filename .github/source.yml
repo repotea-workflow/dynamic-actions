@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "64139ab3053d926bf0d0b44d402406cc3822603a"
+  sha: "172ca4c7a34e9d6607bbb191a236b45c51e18a15"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48452910134
+  ref_name: "main"
+  run_id: 48453051916
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): merge origin/main for P49 viewport controls"
+  message: "fix(image): restore source choice and in-place replacement (#387)\n\n* fix(image): restore source choice and in-place replacement\n\n* fix(image): retire unused assets and preserve Flutter import options\n\n* fix(image): pin copied assets outside the document\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:00:08Z"
+  created_at: "2026-12-10T02:01:29Z"
