@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "1dfc8d7894c9d824bf0709dba2f1fdd34ccb6b4f"
+  sha: "8f9e2cd69054d0ccd6488fea1c3e7289a9c8c19d"
   ref_type: "branch"
-  ref_name: "feat/p29-asset-catalogues"
-  run_id: 48464788894
+  ref_name: "ao/exact-serial/feat/p23-exact-serial"
+  run_id: 48465123208
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(catalog): restore emoji artwork material symbol and border catalogues"
+  message: "fix(serial): drop unused wasm serial rule import"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:30:07Z"
+  created_at: "2026-12-10T03:32:30Z"
