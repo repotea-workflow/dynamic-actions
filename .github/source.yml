@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "01fc58638c02ea07c4294b47b67f67e635ad5411"
+  sha: "392a0148c015ac428b56c4df7b9c39a883f22f9d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48523818283
+  ref_name: "fix/419-flutter-web-hover-cursor-analyze"
+  run_id: 48524378231
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Restore text styling, measurement and axis options (#405)\n\n* feat(text): restore styling, measurement and axis options\n\n* fix(text): address layout and SVG review findings\n\n* fix(text): preserve tight boxes and saved line spacing\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "Fix Flutter Web hover cursor wire ops and analyze cleanups.\n\nRoute cursor_at and clear_hover_cursor through the WASM web transport, deserialize cursor coordinates with finite_f64 on the Rust wire, and clear the pre-existing plate_flutter analyzer warnings.\n\nCloses #419\nPart of #301\n\nCo-authored-by: Cursor <cursoragent@cursor.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:20:13Z"
+  created_at: "2026-12-10T10:23:05Z"
