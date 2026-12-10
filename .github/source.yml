@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0f4dc8fcc2f137b5f0e83ba343f849a3c07f318f"
+  sha: "07f66617d5f967efa517f419832dfb6dd6c8883e"
   ref_type: "branch"
-  ref_name: "feat/w28-plume-editor-template-preview"
-  run_id: 48565857480
+  ref_name: "main"
+  run_id: 48568308969
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl): integrate W30 CLARITY with W28 PLUME"
+  message: "feat(waterfowl-nsh): rebuild PLUME print and editor presentation flows (W28) (#1366)\n\n* feat(waterfowl-nsh): rebuild PLUME print and editor presentation flows (W28)\n\nAdd waterfowl-plume-presentation with image/document/AR/editor/template/print-preview screens, preview handoff contracts, and print-flow tests. Register the Rust W28 contract probe in boundary_guard.\n\nCloses boxliy/aviary#1313\n\nPart of boxliy/aviary#1285\n\n* feat(waterfowl-nsh): wire PLUME flows into Swan host (W28)\n\nBind PLUME presentation routes through Swan compose with media,\ncomposer, template, document, AR, and print adapters. Replace page-level\nrender thunks with stable JSX trees, add scope-aware preview gating,\nshared print settings, and expanded flow contract tests.\n\n* fix(waterfowl): address PLUME print flow review\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T14:17:10Z"
+  created_at: "2026-12-10T14:29:15Z"
