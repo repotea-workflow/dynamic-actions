@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "8d13a5441bd5e8f393a278cf5dde11cbddcd14cf"
+  sha: "28dcd372c05e9fca70d3bac123feb6cd498ce055"
   ref_type: "branch"
-  ref_name: "feat/p53-mobile-editing"
-  run_id: 48485630144
+  ref_name: "main"
+  run_id: 48486212664
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ui): tighten compact minimap selector and css imports"
+  message: "fix(ui): keep mobile editing controls reachable without obscuring paper (#407)\n\n* fix(ui): keep mobile editing controls reachable without obscuring paper\n\nImprove compact layouts for Web and Flutter shells with scrollable toolbars,\nbottom-sheet inspector positioning, auto-fit on compact breakpoints, and\nPlaywright mobile coverage at 390\u00d7844.\n\nCloses #354\nPart of #301\n\n* fix(ui): keep compact minimap and inspector off mobile paper\n\nTreat shell compact layout separately from wasm viewport size, reserve a viewport band for controls/minimap with auto-fit, collapsible bottom inspector chrome, dark fallback contrast, and Playwright overlap guards.\n\nCloses #354\n\nPart of #301\n\n* fix(theme): keep compact viewport zoom pill readable in dark mode\n\nStyle the floating zoom controls with dark role tokens and assert contrast in mobile Playwright coverage.\n\n* fix(ui): align compact minimap target with padding band\n\nKeep expanded mobile minimap in the stage padding band with a visible DOM fallback when wasm overview is hidden, suppress compact-expanded canvas overlay, and preserve Flutter desktop two-row toolbars.\n\nCloses #354\n\nPart of #301\n\n* fix(ui): show compact minimap preview in mobile band\n\n* chore(ui): split compact minimap styles into compact.css\n\n* fix(ui): tighten compact minimap selector and css imports\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T06:13:47Z"
+  created_at: "2026-12-10T06:18:13Z"
