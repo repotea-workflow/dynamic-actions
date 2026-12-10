@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "1544c813de43725afdb552c0a828bd80310cda45"
+  sha: "fb73cb4b21f693dbdae2b96f4ae9430f3e28d4f6"
   ref_type: "branch"
   ref_name: "ao/handwriting-removal-3/fix-handwriting-strokes"
-  run_id: 48540644914
+  run_id: 48544154121
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(handwriting): require stroke color and grid junction evidence"
+  message: "fix(handwriting): share print anchor detection"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T11:58:01Z"
+  created_at: "2026-12-10T12:18:30Z"
