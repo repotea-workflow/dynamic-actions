@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f29841ed25ed07b6767d94855bb5f8af934ac9bb"
+  sha: "f2dfc051e9250d9299440135ab787c5e8ebcfafc"
   ref_type: "branch"
-  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
-  run_id: 48453927297
+  ref_name: "ao/layout-showcase/feat/p43-layout-showcase"
+  run_id: 48453933741
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge remote-tracking branch 'origin/main' into ao/drawing-eraser/p35-drawing-eraser\n\n# Conflicts:\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/fw_surface_shell.dart\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/shell_view.dart\n#\tbindings/plate-flutter/src/assets.rs\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts\n#\tbindings/plate-wasm/src/editor.rs\n#\tbindings/plate-wasm/src/ports.rs\n#\texamples/web/src/routes/Workbench.tsx"
+  message: "fix(examples-flutter): merge origin/main and parent plate:load handshake"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:07:37Z"
+  created_at: "2026-12-10T02:07:42Z"
