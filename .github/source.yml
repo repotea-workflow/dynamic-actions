@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "2a1169b257fc4670c1cb7c641a680fc998b4867e"
+  sha: "b2205c5a3789eaec0154da87eb4b4c4725c7b9ac"
   ref_type: "branch"
   ref_name: "feat/p03-flutter-web-handle-gesture-parity"
-  run_id: 48452083894
+  run_id: 48452499541
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(flutter): address P03 review #1 for Web handle and gesture parity\n\n- Split presentation wiring; idle hover cursor via cursor_at/clear_hover\n- navigation: pinch cancel, capture loss, forward local moves for drag\n- Group selection: expose_transform_handles gates multi-unlocked handles\n- HUD Positioned as direct Stack child with canvas clamping\n- Expand Playwright coverage; e2e export revision + selection hook\n- Remove committed Playwright last-run and example e2e duplicates\n\nCloses #304 (delta). Part of #301."
+  message: "chore(merge): integrate origin/main 2ff4f931 for PR #379"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:53:50Z"
+  created_at: "2026-12-10T01:56:58Z"
