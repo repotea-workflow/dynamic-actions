@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "a49e1e72376c70e2285c10476cb46ea030ff0c66"
+  sha: "aba464f72bffe469a9c02d513c7f087ebaab027d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48458368538
+  ref_name: "feat/w35-buildbox-nsh-compile"
+  run_id: 48459269296
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Require explicit App adoption for templates and public materials (#1361)\n\n* feat(aviary): require explicit app adoption for public templates and materials\n\n* fix(aviary): address app adoption review findings\n\n* fix(aviary): align app resource adoption with delivery\n\n* fix(aviary): preserve legacy manual links and bind icon regions\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "chore(swan-build): fix selection.rs trailing whitespace for fmt"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:40:45Z"
+  created_at: "2026-12-10T02:47:29Z"
