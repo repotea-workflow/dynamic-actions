@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "ae582907a01c7761b9c74c1cac2d5e8c19d5f4f7"
+  sha: "8903bca1d7cf0135b49177ab45fefa0a856ab29b"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48539380777
+  ref_name: "main"
+  run_id: 48539635509
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): workshop task fallback and inspector-only stock apply (review 5)"
+  message: "feat(web): refine Static Web gallery and editor hierarchy in light and dark (#352) (#421)\n\n* feat(web): refine static web hierarchy, light/dark themes, and localization\n\n* fix(web): update Static Web Playwright specs and Review #1 polish\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T11:50:24Z"
+  created_at: "2026-12-10T11:52:00Z"
