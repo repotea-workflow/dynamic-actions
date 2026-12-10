@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "ff8020aa02510e0caed8d19a1cb6cb598b66f9dd"
+  sha: "1d07d690be06bb5a0c232c74d40f7bf05671185b"
   ref_type: "branch"
-  ref_name: "feat/p33-image-adjustment-dither-compare"
-  run_id: 48536039338
+  ref_name: "main"
+  run_id: 48537370987
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(image): restore adjustment, dither and comparison panels"
+  message: "feat(image): restore adjustment, dither and comparison panels (#423)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T11:30:42Z"
+  created_at: "2026-12-10T11:38:31Z"
