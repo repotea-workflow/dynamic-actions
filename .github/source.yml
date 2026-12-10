@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "fdbe798bc7c6ab05fc34906afa95669811b514d3"
+  sha: "66b3383e743568b421fec6d494c08e6586918213"
   ref_type: "branch"
   ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48551679710
+  run_id: 48551905637
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): merge origin/main for PR390 review 5"
+  message: "fix(web): bilingual OutputSheet JSON labels in typed-text spec"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T13:01:39Z"
+  created_at: "2026-12-10T13:02:52Z"
