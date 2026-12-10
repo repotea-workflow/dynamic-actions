@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "f8f3077c9d82b2df832c5552ef6cddb2f6d43549"
+  sha: "9e1c66257fee5f81d8b37b48efa9168b62fa4325"
   ref_type: "branch"
   ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48512838620
+  run_id: 48513799309
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): stabilize P49 stock hook and workshop-composer evidence"
+  message: "chore(web): merge main for PR390 conflict resolve"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:16:58Z"
+  created_at: "2026-12-10T09:22:23Z"
