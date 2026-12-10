@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "e741d3919d39a1edae68258d01993f208fe6a56d"
+  sha: "8e8dbc6370fac168254b01cad9e81e2e185204ef"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48516802448
+  ref_name: "feat/p31-interactive-crop"
+  run_id: 48518503311
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Open and convert legacy documents in both web examples (#411)\n\n* feat(plate): open and convert legacy documents in web examples\n\n* fix(plate): retain bundled fonts when opening documents\n\n* fix(converter): report malformed PLTB before size mismatch\n\n* fix(web): wait for frame measurements after document open\n\n* fix(plate): preserve valid document data through legacy conversion\n\n* fix(converter): preserve opacity in legacy image round trips\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(web): address P31 crop review #1 and runtime session wiring"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T09:39:47Z"
+  created_at: "2026-12-10T09:49:29Z"
