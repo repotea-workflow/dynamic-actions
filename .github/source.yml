@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "152dc61ac51a39f0e4a692a6795223de8216d937"
+  sha: "4e6a2e852f7f078ee41a1ccc33cefdd4c20bd24e"
   ref_type: "branch"
-  ref_name: "feat/p0-400-multi-engine-skia-freeze"
-  run_id: 48462554466
+  ref_name: "main"
+  run_id: 48462775229
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(render): keep browser engine switches interactive"
+  message: "feat(flutter): restore photo picking, interactive crop and orientation (#412)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:13:03Z"
+  created_at: "2026-12-10T03:14:28Z"
