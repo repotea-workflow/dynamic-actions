@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "26d82b330671b091d5a71d9dcb003f7e629f8c98"
+  sha: "d978bebc674688a40d87bb922f3c7744564ec20a"
   ref_type: "branch"
-  ref_name: "feat/p53-mobile-editing"
-  run_id: 48469239615
+  ref_name: "main"
+  run_id: 48470348751
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(theme): keep compact viewport zoom pill readable in dark mode\n\nStyle the floating zoom controls with dark role tokens and assert contrast in mobile Playwright coverage."
+  message: "Fix canvas drag, rotation, and text resize parity (#413)\n\n* fix(editor): restore canvas gesture parity\n\n* fix(editor): address canvas parity review findings\n\n* fix(text): constrain bordered text handle resizing\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T04:05:13Z"
+  created_at: "2026-12-10T04:13:53Z"
