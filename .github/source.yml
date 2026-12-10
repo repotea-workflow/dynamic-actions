@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "7d45f0b414e4aabe434bd6b11605f699e3a84380"
+  sha: "3712d474c760ba6df3ac8081b3c6c2e5460f83f9"
   ref_type: "branch"
   ref_name: "feat/1352-mode-a-slice4-final"
-  run_id: 48544866607
+  run_id: 48548266240
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(library): gate rollout and banner capability on adoption"
+  message: "fix(library): preserve standalone App rollouts"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T12:22:55Z"
+  created_at: "2026-12-10T12:42:28Z"
