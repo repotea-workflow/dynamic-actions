@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "80f6d94eb2f6a59e9602a05a145d487c97723646"
+  sha: "eb76edf2fa4e1dc294980ef265be09285d50eb8a"
   ref_type: "branch"
-  ref_name: "feat/w33-plate-render-editor-port"
-  run_id: 48463322719
+  ref_name: "ao/plume-surfaces/w27-plume-home-device-banner"
+  run_id: 48464133536
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(waterfowl): verify uniform editor overlay projection"
+  message: "fix(waterfowl): address PLUME review #1 reactivity, parity, and Swan host wiring"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:18:45Z"
+  created_at: "2026-12-10T03:24:57Z"
