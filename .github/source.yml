@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "7f1c830c6beda213d0327a935f1a2d9a3c97db45"
+  sha: "f1195bb1ef65a23438e32be143a66b0a65851e3b"
   ref_type: "branch"
-  ref_name: "feat/p22-clock-datetime-parity"
-  run_id: 48524838756
+  ref_name: "fix/419-flutter-web-hover-cursor-analyze"
+  run_id: 48526662985
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(plate): merge origin/main 01fc5863 for PR396 mergeability"
+  message: "Address PR #420 review: hover guards, marquee capture, wire test split.\n\nGuard hover cursor futures against retired-view rejections, reset web hover state on view attach/retire, clamp near-edge marquee drags while preserving far-outside cancel, move hover wire test under tests/wire/, and add Playwright hover+marquee regression coverage.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T10:25:44Z"
+  created_at: "2026-12-10T10:36:29Z"
