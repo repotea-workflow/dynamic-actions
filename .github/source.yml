@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "367131b268321cec4e5bb58048fa425b28c05def"
+  sha: "0b07b0d685a44b49a60179084cbdbd565531f17d"
   ref_type: "branch"
   ref_name: "feat/w30-clarity-home-device-banner"
-  run_id: 48457783439
+  run_id: 48458093710
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(clarity): wire Swan CLARITY surfaces and close review findings"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:36:17Z"
+  created_at: "2026-12-10T02:38:39Z"
