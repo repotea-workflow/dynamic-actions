@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "bc57c8c2f525668897fc9d62fe71d21d60a8500d"
+  sha: "6412490c9206e9b5e9f2cbe41c61447171c6eae3"
   ref_type: "branch"
-  ref_name: "ao/ocr-false-tables/fix-unruled-exam-layout"
-  run_id: 48501498236
+  ref_name: "ao/enhancement-slider/fix-document-threshold-response"
+  run_id: 48501781730
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): keep worksheet fill-in lists as prose"
+  message: "fix(mobile): widen document enhancement threshold response"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T08:07:15Z"
+  created_at: "2026-12-10T08:08:30Z"
