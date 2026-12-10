@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "8c9a3d7b47b31a70ed55099d76d4e08880f0068a"
+  sha: "bda757093f479e4a5f3b364cb68b7924b56b29e4"
   ref_type: "branch"
-  ref_name: "ao/plume-surfaces/w27-plume-home-device-banner"
-  run_id: 48455985987
+  ref_name: "feat/mode-a-slice-2"
+  run_id: 48457105711
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl-nsh): W27 rebuild PLUME Home, onboarding, device and banner surfaces"
+  message: "fix(aviary): preserve legacy manual links and bind icon regions"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:23:06Z"
+  created_at: "2026-12-10T02:31:24Z"
