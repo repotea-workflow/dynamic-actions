@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "02b4ff3dfd6cb47665c7faca6132b0e15cd0aa44"
+  sha: "7782adeee589b865d979f20a1d5bcc281bb90852"
   ref_type: "branch"
   ref_name: "feat/w31-clarity-print-template"
-  run_id: 48532694035
+  run_id: 48534865605
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl): rebuild CLARITY print and template flows"
+  message: "fix(waterfowl): allow CLARITY scan retakes"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T11:10:54Z"
+  created_at: "2026-12-10T11:23:38Z"
