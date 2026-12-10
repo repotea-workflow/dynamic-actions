@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "6d773b3749a1a5d2113cc894f904c64f8584d1ae"
+  sha: "f8aece726958fa9c2016881b6532c2c1e54c291d"
   ref_type: "branch"
-  ref_name: "ao/paper-dialogs/feat/p36-paper-dialogs"
-  run_id: 48475869616
+  ref_name: "ao/typed-authoring/feat/p25-typed-authoring"
+  run_id: 48476021254
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(paper): preserve continuous borders and document paint order\n\nMerge current main while resolving the paper dialog review findings."
+  message: "fix(web): place typed text and localize the authoring dialog"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T04:57:51Z"
+  created_at: "2026-12-10T04:59:17Z"
