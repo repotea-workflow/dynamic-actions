@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9fda6809d9c2fcaae72d14cf8e6fa0dd9f41aa4c"
+  sha: "988461565e5ac769c5a5c15b66e395929fe8fa2a"
   ref_type: "branch"
   ref_name: "feat/p50-flutter-workshop-composer"
-  run_id: 48590706115
+  run_id: 48590801246
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "Add Flutter Print Workshop and Composer task workbenches (P50).\n\nRebased on shad Slice 1 (#437); workshop action row scrolls at 390px; Follow end\npersists across Frames and roll sheet; JSON seed checks in Playwright."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T16:17:18Z"
+  created_at: "2026-12-10T16:17:29Z"
