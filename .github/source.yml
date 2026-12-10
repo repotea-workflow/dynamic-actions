@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "1da974ce317769efcef00e113392d82866f48952"
+  sha: "337fa891934fbbec9b0c6801557170bec76dfa63"
   ref_type: "branch"
-  ref_name: "ao/verified-bundles/feat-p39-verified-bundles-fonts-recovery"
-  run_id: 48584094588
+  ref_name: "feat/p50-flutter-workshop-composer"
+  run_id: 48585490240
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(plate): restore verified bundles, fonts, and staged recovery\n\nKeep checksum verification, font fallback, and atomic staged asset recovery across the converter, text engine, WASM, Flutter bindings, and example flows."
+  message: "Add Flutter Print Workshop and Composer task workbenches (P50).\n\nRe-apply P50 on latest main without reverting P37 media bindings; tighten\nworkshop/composer E2E ink and layer-order checks; keep workbench under 500 lines."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T15:44:48Z"
+  created_at: "2026-12-10T15:52:39Z"
