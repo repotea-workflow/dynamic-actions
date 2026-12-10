@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "972dddfb5c725a9a4daf94259cbbb89a4c4c15fd"
+  sha: "294e812807e857b4901fefda2f53fc2f92832522"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48450489699
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48450732471
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): address P49 review feedback and merge main"
+  message: "Merge remote-tracking branch 'origin/main' into ao/drawing-eraser/p35-drawing-eraser\n\n# Conflicts:\n#\tbindings/plate-wasm/packages/plate-web/src/layout.ts\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts\n#\tbindings/plate-wasm/src/editor/configure.rs\n#\tbindings/plate-wasm/src/editor/presentation.rs\n#\tbindings/plate-wasm/src/plugin.rs\n#\tbindings/plate-wasm/src/presentation.rs\n#\texamples/web/src/routes/files.tsx"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:41:57Z"
+  created_at: "2026-12-10T01:43:53Z"
