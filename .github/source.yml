@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "7fefcb26cdfec5ca0112e40e3870658b3f361c74"
+  sha: "72f8191875d543d05e27f5225aba8a8422232560"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48531381752
+  ref_name: "feat/p31-interactive-crop"
+  run_id: 48531753122
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(web): gate workshop export on stock-ready paper edits (review 5)"
+  message: "fix(web): resolve P31 crop review #3 findings\n\nKeep Compare toggling enabled, constrain locked edge drags before clamping, apply fine rotation after mirror in preview, return source-space bounds from readImageCropSource, and expand crop regression coverage."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T11:03:26Z"
+  created_at: "2026-12-10T11:05:29Z"
