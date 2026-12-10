@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "ec6ca1a3f68ae08d4543a80c9d53f84f919621d1"
+  sha: "9ceff447531108dbe2961381b424a4c099c834c3"
   ref_type: "branch"
-  ref_name: "feat/p37-continuous-multiframe-photo-layouts"
-  run_id: 48571074477
+  ref_name: "main"
+  run_id: 48571850144
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(composer): address P37 review after merging main"
+  message: "feat(flutter): use real parent/child iframe bridge and physical stock presets (#435)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T14:42:40Z"
+  created_at: "2026-12-10T14:46:32Z"
