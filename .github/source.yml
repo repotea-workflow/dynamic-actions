@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "0b2bdd1d188f1d62a95612981d19780ca4c22432"
+  sha: "8ce8e75930e95dfa3c22bbd664bf188f6e5de9bc"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48535895029
+  ref_name: "feat/1352-mode-a-slice4-final"
+  run_id: 48539073015
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(waterfowl): rebuild CLARITY print and Template Plaza (W31) (#1371)\n\n* feat(waterfowl): rebuild CLARITY print and template flows\n\n* fix(waterfowl): allow CLARITY scan retakes\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(library): require App adoption for features and policies"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T11:29:43Z"
+  created_at: "2026-12-10T11:48:39Z"
