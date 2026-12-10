@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "c3d529f78fcd422767519bcd072be1f29e804828"
+  sha: "f29841ed25ed07b6767d94855bb5f8af934ac9bb"
   ref_type: "branch"
-  ref_name: "ao/boxliy-1094-p28-shape-line"
-  run_id: 48453633143
+  ref_name: "ao/drawing-eraser/p35-drawing-eraser"
+  run_id: 48453927297
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(shape): merge origin/main into p28 shape and line choosers"
+  message: "Merge remote-tracking branch 'origin/main' into ao/drawing-eraser/p35-drawing-eraser\n\n# Conflicts:\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/fw_surface_shell.dart\n#\tbindings/plate-flutter/packages/plate_flutter/lib/src/shell_view.dart\n#\tbindings/plate-flutter/src/assets.rs\n#\tbindings/plate-wasm/packages/plate-web/src/types.ts\n#\tbindings/plate-wasm/src/editor.rs\n#\tbindings/plate-wasm/src/ports.rs\n#\texamples/web/src/routes/Workbench.tsx"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:05:19Z"
+  created_at: "2026-12-10T02:07:37Z"
