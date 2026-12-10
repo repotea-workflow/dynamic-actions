@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "9f4277992a07ff787053c8d7da69a16152f14326"
+  sha: "6f614fd96a73af20f8152971272cae879ae036f5"
   ref_type: "branch"
-  ref_name: "feat/p03-flutter-web-handle-gesture-parity"
-  run_id: 48461994337
+  ref_name: "main"
+  run_id: 48462074283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(flutter): merge origin/main and unblock Flutter Web pointer drag"
+  message: "feat(formula): restore formula preview and edit workflow across Rust, Web, and Flutter (#398)\n\n* feat(formula): restore formula preview and edit workflow across Rust, Web, and Flutter\n\n* fix(flutter): disable formula Apply button on malformed draft preview errors\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:08:31Z"
+  created_at: "2026-12-10T03:09:06Z"
