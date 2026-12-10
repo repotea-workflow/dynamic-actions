@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "93efa27b6d8e6c8ee5d6ae2fe58d5808eed5c9d7"
+  sha: "2eddea44cc5ced5ad2d9a358a74452b45cccb105"
   ref_type: "branch"
-  ref_name: "ao/image-picker/fix/p30-image-sources"
-  run_id: 48451652937
+  ref_name: "ao/flutter-text-editing/fix/p11-positioned-text"
+  run_id: 48451991299
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(plate): merge P16 viewport controls"
+  message: "fix(flutter): restore original rich text after field undo"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T01:50:43Z"
+  created_at: "2026-12-10T01:53:06Z"
