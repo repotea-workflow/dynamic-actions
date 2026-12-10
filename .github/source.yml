@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "90310613f71f75392e162f0667ad804e8483a9e9"
+  sha: "fdbd227b49364ceb6fcab464e029c96b68790f53"
   ref_type: "branch"
-  ref_name: "feat/p49-web-workshop-composer"
-  run_id: 48454117552
+  ref_name: "ao/layout-showcase/feat/p43-layout-showcase"
+  run_id: 48455107704
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(web): merge main image chooser with P49 task surfaces"
+  message: "fix(examples-flutter): restore sample images on Flutter Web"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:08:58Z"
+  created_at: "2026-12-10T02:16:50Z"
