@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "7da012c70a91d093fe5aa53740ad296364741d4a"
+  sha: "012954be82d1ebf3135c113d5b3a69ff07319e05"
   ref_type: "branch"
-  ref_name: "ao/handwriting-removal-3/fix-handwriting-strokes"
-  run_id: 48553987867
+  ref_name: "main"
+  run_id: 48558165859
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(handwriting): protect faintly tinted print anchors"
+  message: "fix(handwriting): recover colored pen cores and preserve grid lines (#522)\n\n* fix(handwriting): recover colored pen cores and preserve grid lines\n\n* fix(handwriting): protect neutral print beside colored ink\n\n* fix(handwriting): require stroke color and grid junction evidence\n\n* fix(handwriting): share print anchor detection\n\n* fix(handwriting): preserve print-only tinted fringes\n\n* fix(handwriting): protect faintly tinted print anchors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-10T13:14:36Z"
+  created_at: "2026-12-10T13:36:43Z"
