@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "a611aa877803309230c0348332e49b447644d009"
+  sha: "892288fd4894c972754c4e38e850a66d5fda2506"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 48467540503
+  ref_name: "feat/p53-mobile-editing"
+  run_id: 48468639092
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(render): keep browser engine switches interactive (#415)\n\n* fix(render): keep browser engine switches interactive\n\n* fix(render): reject superseded browser engine switches\n\n---------\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(ui): keep compact minimap and inspector off mobile paper\n\nTreat shell compact layout separately from wasm viewport size, reserve a viewport band for controls/minimap with auto-fit, collapsible bottom inspector chrome, dark fallback contrast, and Playwright overlap guards.\n\nCloses #354\n\nPart of #301"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:51:45Z"
+  created_at: "2026-12-10T04:00:35Z"
