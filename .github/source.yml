@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "d54f7b760352da2a9ed8d66ae540d784846104a9"
+  sha: "df25d8d4e9e11f6c2577fe8905a0a4a0fc08c035"
   ref_type: "branch"
-  ref_name: "feat/p03-flutter-web-handle-gesture-parity"
-  run_id: 48463168647
+  ref_name: "feat/p49-web-workshop-composer"
+  run_id: 48463598133
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(merge): origin/main through 4e6a2e85 (P43/P24/P32)"
+  message: "chore(web): merge main for PR390 (formula + playwright video)"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T03:17:21Z"
+  created_at: "2026-12-10T03:20:43Z"
