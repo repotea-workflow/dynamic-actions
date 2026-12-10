@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "bc33a42751f7db0728403a03550056499652c834"
+  sha: "e7dfa947dc5098d6a247ba9a4d3fd6559c1b1111"
   ref_type: "branch"
-  ref_name: "feat/432-web-shadcn-workbench-dialogs"
-  run_id: 48591939807
+  ref_name: "feat/p50-flutter-workshop-composer"
+  run_id: 48592082208
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(example-web): preserve drawing and layout interactions"
+  message: "Add Flutter Print Workshop and Composer task workbenches (P50).\n\nRebased on shad Slice 1 (#437); workshop roll-follow clears cache on frame\nhops and routes follow commands through _execute for guarded errors."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T16:23:02Z"
+  created_at: "2026-12-10T16:23:45Z"
