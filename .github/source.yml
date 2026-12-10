@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/plate"
   repository_id: 1306519625
-  sha: "25dad82bb60ba8d92d1f7e7dde27b2b9713bedd5"
+  sha: "c3d529f78fcd422767519bcd072be1f29e804828"
   ref_type: "branch"
-  ref_name: "feat/p22-clock-datetime-parity"
-  run_id: 48453535513
+  ref_name: "ao/boxliy-1094-p28-shape-line"
+  run_id: 48453633143
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(inspector): restore clock and date/time control parity"
+  message: "chore(shape): merge origin/main into p28 shape and line choosers"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T02:04:35Z"
+  created_at: "2026-12-10T02:05:19Z"
