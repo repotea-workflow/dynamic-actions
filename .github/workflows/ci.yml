@@ -128,6 +128,9 @@ jobs:
           repository: prtmax/colorful-engine
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
 
+      - uses: ilammy/msvc-dev-cmd@v1
+        if: runner.os == 'Windows'
+
       - uses: dtolnay/rust-toolchain@stable
 
       - *cargo-cache
