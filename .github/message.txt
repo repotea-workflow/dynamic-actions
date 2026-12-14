@@ -1,1 +1,1 @@
-fix(ffi): gate CStr import in common.rs for non-windows targets
+fix(xtask): skip -Cforce-unwind-tables=no on Windows PE targets
