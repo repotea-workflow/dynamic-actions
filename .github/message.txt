@@ -1,1 +1,1 @@
-fix(xtask): skip -Cforce-unwind-tables=no on Windows PE targets
+feat(xtask): inject all 3 XCFramework variants into Package.swift on public-sdk release
