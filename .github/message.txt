@@ -1,1 +1,1 @@
-fix(xtask): raise xcframework size budget to 96 MiB and use explicit tag refspec
+chore(xtask): use github-actions[bot] author identity for automated release commits
