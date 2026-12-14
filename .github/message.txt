@@ -1,1 +1,1 @@
-fix(xtask,wasm): strip WASM doc/debug leaks and set Apple @rpath install_name
+ci: add dynamic-dispatch-status workflow for repotea-workflow/dynamic-actions
