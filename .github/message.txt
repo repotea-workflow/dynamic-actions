@@ -1,6 +1,1 @@
-feat!: release v2.0.0 modular engine, 42-symbol C ABI, WASM, and binary slimming
-
-- Split colorful-core into colorful-color, colorful-image, and colorful-thermal
-- Port print halftoning, T.82/LZO1X codecs, canvas geometry, and sublimation planes to pure Rust
-- Export 42 C ABI symbols in colorful-ffi and 23 wasm-bindgen functions in colorful-wasm
-- Slim release artifacts with build-std, opt-level=z, wasm-opt, and tightened size budgets
+fix(ffi): gate CStr import in common.rs for non-windows targets
