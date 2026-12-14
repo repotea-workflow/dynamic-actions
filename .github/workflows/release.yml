@@ -161,7 +161,7 @@ jobs:
             echo "Verifying $artifact"
             cargo xtask verify-artifact --artifact "$artifact"
             verified=$((verified + 1))
-          done < <(find "$verify_dir" -type f \( -name 'libcolorful.so' -o -name 'libcolorful.dylib' -o -name 'colorful.dll' -o -name 'colorful_wasm.wasm' \) -print0)
+          done < <(find "$verify_dir" -type f \( -name 'libcolorocket.so' -o -name 'libcolorocket.dylib' -o -name 'colorocket.dll' -o -name 'colorocket_wasm.wasm' \) -print0)
           if [[ "$verified" -eq 0 ]]; then
             echo "No public artifacts found in dist-public/ to verify" >&2
             exit 1
@@ -534,7 +534,7 @@ jobs:
           if-no-files-found: error
 
   publish-release:
-    name: Verify & Dual-Publish (prtmax/colorful & prtmax/colorful-engine)
+    name: Verify & Dual-Publish (prtmax/colorocket & prtmax/colorful-engine)
     needs: [prepare, build-linux, build-windows, build-apple, build-android, build-ohos, build-wasm]
     permissions:
       contents: read
@@ -563,7 +563,7 @@ jobs:
           path: dist-public
           merge-multiple: true
 
-      - name: Generate public manifest, enforce size budgets, and publish to prtmax/colorful
+      - name: Generate public manifest, enforce size budgets, and publish to prtmax/colorocket
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
@@ -573,7 +573,7 @@ jobs:
           set -euo pipefail
           cargo xtask manifest --version "$VERSION" --commit "$SOURCE_SHA" --dist dist-public
           cargo xtask check-size --dist dist-public
-          cargo xtask publish-release --mode public-sdk --target-repo prtmax/colorful --tag "v$VERSION" --dist dist-public
+          cargo xtask publish-release --mode public-sdk --target-repo prtmax/colorocket --tag "v$VERSION" --dist dist-public
 
       - name: Download un-obfuscated internal engine artifacts
         uses: actions/download-artifact@v8

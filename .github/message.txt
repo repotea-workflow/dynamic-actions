@@ -1,1 +1,1 @@
-feat(xtask): inject all 3 XCFramework variants into Package.swift on public-sdk release
+chore: rebrand public C ABI/artifacts to colorocket v2.0.1 and move backup to upstream/rgb2cmy-cpp
