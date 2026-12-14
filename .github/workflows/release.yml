@@ -1,0 +1,583 @@
+name: "[colorful-engine] Release"
+
+on:
+  push:
+    tags: ["v*-colorful-engine"]
+
+concurrency:
+  group: colorful-engine-release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions: {}
+
+env:
+  CARGO_BUILD_JOBS: "2"
+  CARGO_TERM_COLOR: always
+
+jobs:
+  prepare:
+    name: Prepare Release Metadata
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      source_sha: ${{ steps.meta.outputs.source_sha }}
+      tag: ${{ steps.meta.outputs.tag }}
+      version: ${{ steps.meta.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Resolve source tag, version, and commit SHA
+        id: meta
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+        run: |
+          set -euo pipefail
+          repository=$(cat .github/repository.txt)
+          [[ "$repository" == "prtmax/colorful-engine" ]]
+
+          ref=$(cat .github/commit.txt)
+          [[ "$ref" =~ ^[0-9a-f]{7,64}$ ]]
+          source_sha=$(gh api "repos/$repository/commits/$ref" --jq .sha)
+          [[ "$source_sha" =~ ^([0-9a-f]{40}|[0-9a-f]{64})$ ]]
+
+          if [[ -f .github/tag.txt ]]; then
+            tag=$(cat .github/tag.txt)
+          else
+            tag="${GITHUB_REF_NAME%-colorful-engine}"
+          fi
+          [[ "$GITHUB_REF_NAME" == "${tag}-colorful-engine" ]]
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+([-.][0-9A-Za-z.]+)?$ ]]
+
+          tag_sha=$(gh api "repos/$repository/commits/$tag" --jq .sha)
+          [[ "$tag_sha" == "$source_sha" ]]
+
+          version="${tag#v}"
+          echo "source_sha=$source_sha" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+  build-linux:
+    name: Build Linux (glibc 2.17 Multi-Arch)
+    needs: [prepare]
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ needs.prepare.outputs.source_sha }}
+
+      - name: Install Linux cross-link binutils
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            binutils-aarch64-linux-gnu binutils-arm-linux-gnueabihf
+
+      - name: Cache Zig 0.14.1
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/zig-toolchain/0.14.1
+          key: zig-toolchain-linux-x86_64-0.14.1
+
+      - name: Set up Zig 0.14.1
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=0.14.1
+          checksum=24aeeec8af16c381934a6cd7d95c807a8cb2cf7df9fa40d359aa884195c4716c
+          cache="$HOME/.cache/zig-toolchain"
+          install_dir="$cache/$version"
+          if [[ ! -x "$install_dir/zig" ]]; then
+            mkdir -p "$cache"
+            stage=$(mktemp -d "$cache/download.XXXXXX")
+            trap 'rm -rf "$stage"' EXIT
+            archive="$stage/zig.tar.xz"
+            curl --fail --silent --show-error --location --retry 3 \
+              "https://ziglang.org/download/$version/zig-x86_64-linux-$version.tar.xz" -o "$archive"
+            printf '%s  %s\n' "$checksum" "$archive" | sha256sum --check
+            tar -xJf "$archive" -C "$stage"
+            mv "$stage/zig-x86_64-linux-$version" "$install_dir"
+          fi
+          test "$("$install_dir/zig" version)" = "$version"
+          echo "$install_dir" >> "$GITHUB_PATH"
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-unknown-linux-gnu,aarch64-unknown-linux-gnu,armv7-unknown-linux-gnueabihf
+
+      - &cargo-cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "rust -> target"
+
+      - uses: taiki-e/install-action@cargo-zigbuild
+
+      - name: Build obfuscated Linux archives (public SDK)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform linux --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+
+      - &verify-public-artifacts
+        name: Verify obfuscated public artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          verify_dir="$RUNNER_TEMP/verify-public"
+          rm -rf "$verify_dir"
+          mkdir -p "$verify_dir"
+          shopt -s nullglob
+          for archive in dist-public/*.tar.gz dist-public/*.zip; do
+            name=$(basename "$archive")
+            dest="$verify_dir/$name"
+            mkdir -p "$dest"
+            if [[ "$archive" == *.tar.gz ]]; then
+              tar -xzf "$archive" -C "$dest"
+            elif command -v unzip >/dev/null 2>&1; then
+              unzip -q "$archive" -d "$dest"
+            elif command -v python3 >/dev/null 2>&1; then
+              python3 -m zipfile -e "$archive" "$dest"
+            else
+              python -m zipfile -e "$archive" "$dest"
+            fi
+          done
+          verified=0
+          while IFS= read -r -d '' artifact; do
+            echo "Verifying $artifact"
+            cargo xtask verify-artifact --artifact "$artifact"
+            verified=$((verified + 1))
+          done < <(find "$verify_dir" -type f \( -name 'libcolorful.so' -o -name 'libcolorful.dylib' -o -name 'colorful.dll' -o -name 'colorful_wasm.wasm' \) -print0)
+          if [[ "$verified" -eq 0 ]]; then
+            echo "No public artifacts found in dist-public/ to verify" >&2
+            exit 1
+          fi
+
+      - name: Build un-obfuscated Linux archives (internal engine)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform linux --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-public-linux
+          path: dist-public/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-internal-linux
+          path: dist-internal/
+          if-no-files-found: error
+
+  build-windows:
+    name: Build Windows (MSVC Multi-Arch)
+    needs: [prepare]
+    permissions:
+      contents: read
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ needs.prepare.outputs.source_sha }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc,i686-pc-windows-msvc,aarch64-pc-windows-msvc
+
+      - *cargo-cache
+
+      - name: Build obfuscated Windows MSVC archives (public SDK)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform windows --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+
+      - *verify-public-artifacts
+
+      - name: Build un-obfuscated Windows MSVC archives (internal engine)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform windows --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-public-windows
+          path: dist-public/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-internal-windows
+          path: dist-internal/
+          if-no-files-found: error
+
+  build-apple:
+    name: Build Apple (Universal macOS & 5-Slice XCFramework)
+    needs: [prepare]
+    permissions:
+      contents: read
+    runs-on: macos-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ needs.prepare.outputs.source_sha }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin,aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
+
+      - *cargo-cache
+
+      - name: Build obfuscated Apple archives (public SDK)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          MACOSX_DEPLOYMENT_TARGET: "10.15"
+        run: cargo xtask build --platform apple --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+
+      - *verify-public-artifacts
+
+      - name: Build un-obfuscated Apple archives (internal engine)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          MACOSX_DEPLOYMENT_TARGET: "10.15"
+        run: cargo xtask build --platform apple --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-public-apple
+          path: dist-public/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-internal-apple
+          path: dist-internal/
+          if-no-files-found: error
+
+  build-android:
+    name: Build Android (NDK r27, 16KB Page-Aligned)
+    needs: [prepare]
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ needs.prepare.outputs.source_sha }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android,i686-linux-android
+
+      - *cargo-cache
+
+      - name: Install Android NDK r27
+        shell: bash
+        run: |
+          set -euo pipefail
+          ndk_version="27.2.12479018"
+          yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
+          "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" "ndk;${ndk_version}"
+          echo "ANDROID_NDK_HOME=${ANDROID_HOME}/ndk/${ndk_version}" >> "$GITHUB_ENV"
+
+      - name: Build obfuscated Android archives (public SDK)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform android --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+
+      - *verify-public-artifacts
+
+      - name: Build un-obfuscated Android archives (internal engine)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform android --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-public-android
+          path: dist-public/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-internal-android
+          path: dist-internal/
+          if-no-files-found: error
+
+  build-ohos:
+    name: Build HarmonyOS / OpenHarmony (API 12, arm64-v8a & x86_64)
+    needs: [prepare]
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ needs.prepare.outputs.source_sha }}
+
+      - name: Cache OpenHarmony 5.0.0 Native SDK
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ohos-ndk/5.0.0/native
+          key: ohos-ndk-5.0.0-f06a2a8ae38a3cf01c583557f5a4bb1e6e3626df975599aa71f4a59e9af70ecc-${{ runner.os }}-${{ runner.arch }}
+
+      - name: Set up OpenHarmony 5.0.0 (API 12) Native SDK and clang wrappers
+        shell: bash
+        run: |
+          set -euo pipefail
+          version=5.0.0
+          checksum=f06a2a8ae38a3cf01c583557f5a4bb1e6e3626df975599aa71f4a59e9af70ecc
+          cache="$HOME/.cache/ohos-ndk/$version"
+          ndk="$cache/native"
+          if [[ ! -x "$ndk/llvm/bin/clang" || ! -f "$ndk/sysroot/usr/lib/aarch64-linux-ohos/libace_napi.z.so" ]]; then
+            mkdir -p "$cache"
+            stage=$(mktemp -d "$cache/download.XXXXXX")
+            trap 'rm -rf "$stage"' EXIT
+            archive="$stage/ohos-sdk-windows_linux-public.tar.gz"
+            mirror="https://github.com/openharmony-rs/ohos-sdk/releases/download/v${version}"
+            official="https://repo.huaweicloud.com/openharmony/os/${version}-Release/ohos-sdk-windows_linux-public.tar.gz"
+            if curl --fail --silent --show-error --location --retry 3 \
+                "${mirror}/ohos-sdk-windows_linux-public.tar.gz.aa" -o "${archive}.aa" && \
+               curl --fail --silent --show-error --location --retry 3 \
+                "${mirror}/ohos-sdk-windows_linux-public.tar.gz.ab" -o "${archive}.ab"; then
+              cat "${archive}.aa" "${archive}.ab" > "$archive"
+              rm -f "${archive}.aa" "${archive}.ab"
+            else
+              rm -f "${archive}.aa" "${archive}.ab"
+              curl --fail --silent --show-error --location --retry 3 "$official" -o "$archive"
+            fi
+            printf '%s  %s\n' "$checksum" "$archive" | sha256sum --check
+            tar -xzf "$archive" -C "$stage" --wildcards '*linux/native-*.zip'
+            rm -f "$archive"
+            native_zip=$(find "$stage" -type f -name 'native-*.zip' | head -n 1)
+            if [[ -z "$native_zip" ]]; then
+              echo "Expected linux/native-*.zip in OpenHarmony SDK archive" >&2
+              exit 1
+            fi
+            unzip -q "$native_zip" -d "$stage/unpacked"
+            rm -rf "$ndk"
+            mv "$stage/unpacked/native" "$ndk"
+          fi
+          for tool in clang llvm-ar llvm-strip llvm-readelf llvm-nm; do
+            test -x "$ndk/llvm/bin/$tool"
+          done
+          wrappers="$RUNNER_TEMP/ohos-ndk-wrappers"
+          mkdir -p "$wrappers"
+          for abi_triple in aarch64-linux-ohos x86_64-linux-ohos; do
+            wrapper="$wrappers/${abi_triple}-clang"
+            cat > "$wrapper" <<EOF
+          #!/usr/bin/env bash
+          exec "$ndk/llvm/bin/clang" --target=${abi_triple} --sysroot="$ndk/sysroot" -D__MUSL__ "\$@"
+          EOF
+            chmod +x "$wrapper"
+          done
+          {
+            echo "OHOS_NDK_HOME=$ndk"
+            echo "OHOS_NDK_WRAPPERS=$wrappers"
+            echo "CC_aarch64_unknown_linux_ohos=$wrappers/aarch64-linux-ohos-clang"
+            echo "AR_aarch64_unknown_linux_ohos=$ndk/llvm/bin/llvm-ar"
+            echo "CARGO_TARGET_AARCH64_UNKNOWN_LINUX_OHOS_LINKER=$wrappers/aarch64-linux-ohos-clang"
+            echo "CC_x86_64_unknown_linux_ohos=$wrappers/x86_64-linux-ohos-clang"
+            echo "AR_x86_64_unknown_linux_ohos=$ndk/llvm/bin/llvm-ar"
+            echo "CARGO_TARGET_X86_64_UNKNOWN_LINUX_OHOS_LINKER=$wrappers/x86_64-linux-ohos-clang"
+          } >> "$GITHUB_ENV"
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-unknown-linux-ohos,x86_64-unknown-linux-ohos
+
+      - *cargo-cache
+
+      - name: Build obfuscated OpenHarmony archives (public SDK)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform ohos --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+
+      - *verify-public-artifacts
+
+      - name: Build un-obfuscated OpenHarmony archives (internal engine)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform ohos --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-public-ohos
+          path: dist-public/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-internal-ohos
+          path: dist-internal/
+          if-no-files-found: error
+
+  build-wasm:
+    name: Build WASM (wasm-opt -Oz)
+    needs: [prepare]
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ needs.prepare.outputs.source_sha }}
+
+      - name: Install binaryen
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends binaryen
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - *cargo-cache
+
+      - name: Build obfuscated WASM archive (public SDK)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform wasm --variants moxcms --version "$VERSION" --obfuscate --out-dir dist-public
+
+      - *verify-public-artifacts
+
+      - name: Build un-obfuscated WASM archive (internal engine)
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: cargo xtask build --platform wasm --variants moxcms --version "$VERSION" --out-dir dist-internal
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-public-wasm
+          path: dist-public/
+          if-no-files-found: error
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-internal-wasm
+          path: dist-internal/
+          if-no-files-found: error
+
+  publish-release:
+    name: Verify & Dual-Publish (prtmax/colorful & prtmax/colorful-engine)
+    needs: [prepare, build-linux, build-windows, build-apple, build-android, build-ohos, build-wasm]
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ needs.prepare.outputs.source_sha }}
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - *cargo-cache
+
+      - name: Download obfuscated public SDK artifacts
+        uses: actions/download-artifact@v8
+        with:
+          pattern: release-public-*
+          path: dist-public
+          merge-multiple: true
+
+      - name: Generate public manifest, enforce size budgets, and publish to prtmax/colorful
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          SOURCE_SHA: ${{ needs.prepare.outputs.source_sha }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+        run: |
+          set -euo pipefail
+          cargo xtask manifest --version "$VERSION" --commit "$SOURCE_SHA" --dist dist-public
+          cargo xtask check-size --dist dist-public
+          cargo xtask publish-release --mode public-sdk --target-repo prtmax/colorful --tag "v$VERSION" --dist dist-public
+
+      - name: Download un-obfuscated internal engine artifacts
+        uses: actions/download-artifact@v8
+        with:
+          pattern: release-internal-*
+          path: dist-internal
+          merge-multiple: true
+
+      - name: Package assets, generate internal manifest, and publish to prtmax/colorful-engine
+        shell: bash
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          SOURCE_SHA: ${{ needs.prepare.outputs.source_sha }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+        run: |
+          set -euo pipefail
+          cargo xtask package-assets --version "$VERSION" --output dist-internal
+          cargo xtask manifest --version "$VERSION" --commit "$SOURCE_SHA" --dist dist-internal
+          cargo xtask publish-release --mode internal-engine --target-repo prtmax/colorful-engine --tag "v$VERSION" --dist dist-internal

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "prtmax/colorful-engine",
+    "repository_id": 1495899427,
+    "sha": "fec422a18777f4e64a0c9cc65c8e8d59219ddec99aa3a87b642d3add846e0cad",
+    "ref_type": "branch",
+    "ref_name": "main",
+    "run_id": 49234425930,
+    "run_attempt": 1,
+    "workflow": ".github/workflows/trigger-branch.yml"
+  },
+  "execution_repository": "repotea-workflow/dynamic-actions",
+  "policy": null
+}

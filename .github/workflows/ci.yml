@@ -1,0 +1,195 @@
+name: "[colorful-engine] CI"
+
+on:
+  push:
+    branches: ["prtmax/colorful-engine"]
+
+concurrency:
+  group: colorful-engine-ci-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions: {}
+
+env:
+  CARGO_BUILD_JOBS: "2"
+  CARGO_TERM_COLOR: always
+
+jobs:
+  hygiene:
+    name: Hygiene, Format & Headers
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      source_sha: ${{ steps.source.outputs.source_sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Resolve source revision
+        id: source
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+        run: |
+          set -euo pipefail
+          repository=$(cat .github/repository.txt)
+          [[ "$repository" == "prtmax/colorful-engine" ]]
+          ref=$(cat .github/commit.txt)
+          [[ "$ref" =~ ^[0-9a-f]{7,64}$ ]]
+          revision=$(gh api "repos/$repository/commits/$ref" --jq .sha)
+          [[ "$revision" =~ ^([0-9a-f]{40}|[0-9a-f]{64})$ ]]
+          echo "source_sha=$revision" >> "$GITHUB_OUTPUT"
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ steps.source.outputs.source_sha }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+
+      - &cargo-cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: "rust -> target"
+
+      - name: Check Rust formatting
+        run: cargo fmt --manifest-path rust/Cargo.toml --all -- --check
+
+      - name: Verify generated C/C++ headers
+        run: cargo xtask gen-headers --verify
+
+  rust-core-matrix:
+    name: Rust Core (${{ matrix.os }})
+    permissions:
+      contents: read
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy
+
+      - *cargo-cache
+
+      - name: Run Clippy
+        run: cargo clippy --manifest-path rust/Cargo.toml --workspace --all-targets --all-features -- -D warnings
+
+      - name: Run workspace unit tests (all features)
+        run: cargo test --manifest-path rust/Cargo.toml --workspace --all-features
+
+      - name: Run colorful-core tests (icc-moxcms only)
+        run: cargo test --manifest-path rust/Cargo.toml -p colorful-core --no-default-features --features icc-moxcms
+
+      - name: Run colorful-core tests (icc-lcms2 only)
+        run: cargo test --manifest-path rust/Cargo.toml -p colorful-core --no-default-features --features icc-lcms2
+
+      - name: Check colorful-core examples
+        run: cargo check --manifest-path rust/Cargo.toml -p colorful-core --examples --all-features
+
+  capi-matrix:
+    name: C ABI (${{ matrix.os }})
+    permissions:
+      contents: read
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - *cargo-cache
+
+      - name: Run C ABI tests (moxcms)
+        run: cargo xtask capi-test --variant moxcms
+
+      - name: Run C ABI tests (lcms2)
+        run: cargo xtask capi-test --variant lcms2
+
+      - name: Run C ABI tests (dual)
+        run: cargo xtask capi-test --variant dual
+
+  wasm-check:
+    name: WASM Check
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - *cargo-cache
+
+      - name: Build colorful-wasm (release-ffi)
+        run: cargo build --manifest-path rust/Cargo.toml --target wasm32-unknown-unknown -p colorful-wasm --profile release-ffi
+
+  report-status:
+    name: Report Source Commit Status
+    needs: [hygiene, rust-core-matrix, capi-matrix, wasm-check]
+    if: always() && needs.hygiene.outputs.source_sha != ''
+    runs-on: ubuntu-slim
+    steps:
+      - name: Report source commit status
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+          REVISION: ${{ needs.hygiene.outputs.source_sha }}
+          HYGIENE_RESULT: ${{ needs.hygiene.result }}
+          CORE_RESULT: ${{ needs.rust-core-matrix.result }}
+          CAPI_RESULT: ${{ needs.capi-matrix.result }}
+          WASM_RESULT: ${{ needs.wasm-check.result }}
+        run: |
+          set -euo pipefail
+          state=failure
+          if [[ "$HYGIENE_RESULT" == success && "$CORE_RESULT" == success && "$CAPI_RESULT" == success && "$WASM_RESULT" == success ]]; then
+            state=success
+          fi
+          gh api --method POST "repos/prtmax/colorful-engine/statuses/$REVISION" \
+            -f "state=$state" \
+            -f 'context=dynamic / [colorful-engine] CI' \
+            -f "target_url=$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            -f "description=Colorful Engine CI: $state" --silent
