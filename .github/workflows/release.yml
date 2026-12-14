@@ -11,7 +11,7 @@ concurrency:
 permissions: {}
 
 env:
-  CARGO_BUILD_JOBS: "2"
+  CARGO_BUILD_JOBS: "4"
   CARGO_TERM_COLOR: always
 
 jobs:
@@ -114,8 +114,10 @@ jobs:
           test "$("$install_dir/zig" version)" = "$version"
           echo "$install_dir" >> "$GITHUB_PATH"
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: nightly-2026-10-13
+          components: rust-src
           targets: x86_64-unknown-linux-gnu,aarch64-unknown-linux-gnu,armv7-unknown-linux-gnueabihf
 
       - &cargo-cache
@@ -129,7 +131,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform linux --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+        run: cargo xtask build --platform linux --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --slim-std --out-dir dist-public
 
       - &verify-public-artifacts
         name: Verify obfuscated public artifacts
@@ -169,7 +171,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform linux --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+        run: cargo xtask build --platform linux --variants moxcms,lcms2,dual --version "$VERSION" --slim-std --out-dir dist-internal
 
       - uses: actions/upload-artifact@v7
         with:
@@ -202,8 +204,10 @@ jobs:
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
           ref: ${{ needs.prepare.outputs.source_sha }}
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: nightly-2026-10-13
+          components: rust-src
           targets: x86_64-pc-windows-msvc,i686-pc-windows-msvc,aarch64-pc-windows-msvc
 
       - *cargo-cache
@@ -212,7 +216,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform windows --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+        run: cargo xtask build --platform windows --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --slim-std --out-dir dist-public
 
       - *verify-public-artifacts
 
@@ -220,7 +224,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform windows --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+        run: cargo xtask build --platform windows --variants moxcms,lcms2,dual --version "$VERSION" --slim-std --out-dir dist-internal
 
       - uses: actions/upload-artifact@v7
         with:
@@ -253,8 +257,10 @@ jobs:
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
           ref: ${{ needs.prepare.outputs.source_sha }}
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: nightly-2026-10-13
+          components: rust-src
           targets: aarch64-apple-darwin,x86_64-apple-darwin,aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
 
       - *cargo-cache
@@ -264,7 +270,7 @@ jobs:
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
           MACOSX_DEPLOYMENT_TARGET: "10.15"
-        run: cargo xtask build --platform apple --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+        run: cargo xtask build --platform apple --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --slim-std --out-dir dist-public
 
       - *verify-public-artifacts
 
@@ -273,7 +279,7 @@ jobs:
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
           MACOSX_DEPLOYMENT_TARGET: "10.15"
-        run: cargo xtask build --platform apple --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+        run: cargo xtask build --platform apple --variants moxcms,lcms2,dual --version "$VERSION" --slim-std --out-dir dist-internal
 
       - uses: actions/upload-artifact@v7
         with:
@@ -306,8 +312,10 @@ jobs:
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
           ref: ${{ needs.prepare.outputs.source_sha }}
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: nightly-2026-10-13
+          components: rust-src
           targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android,i686-linux-android
 
       - *cargo-cache
@@ -325,7 +333,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform android --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+        run: cargo xtask build --platform android --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --slim-std --out-dir dist-public
 
       - *verify-public-artifacts
 
@@ -333,7 +341,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform android --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+        run: cargo xtask build --platform android --variants moxcms,lcms2,dual --version "$VERSION" --slim-std --out-dir dist-internal
 
       - uses: actions/upload-artifact@v7
         with:
@@ -433,8 +441,10 @@ jobs:
             echo "CARGO_TARGET_X86_64_UNKNOWN_LINUX_OHOS_LINKER=$wrappers/x86_64-linux-ohos-clang"
           } >> "$GITHUB_ENV"
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: nightly-2026-10-13
+          components: rust-src
           targets: aarch64-unknown-linux-ohos,x86_64-unknown-linux-ohos
 
       - *cargo-cache
@@ -443,7 +453,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform ohos --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --out-dir dist-public
+        run: cargo xtask build --platform ohos --variants moxcms,lcms2,dual --version "$VERSION" --obfuscate --slim-std --out-dir dist-public
 
       - *verify-public-artifacts
 
@@ -451,7 +461,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform ohos --variants moxcms,lcms2,dual --version "$VERSION" --out-dir dist-internal
+        run: cargo xtask build --platform ohos --variants moxcms,lcms2,dual --version "$VERSION" --slim-std --out-dir dist-internal
 
       - uses: actions/upload-artifact@v7
         with:
@@ -489,8 +499,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends binaryen
 
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: nightly-2026-10-13
+          components: rust-src
           targets: wasm32-unknown-unknown
 
       - *cargo-cache
@@ -499,7 +511,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform wasm --variants moxcms --version "$VERSION" --obfuscate --out-dir dist-public
+        run: cargo xtask build --platform wasm --variants moxcms --version "$VERSION" --obfuscate --slim-std --out-dir dist-public
 
       - *verify-public-artifacts
 
@@ -507,7 +519,7 @@ jobs:
         shell: bash
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
-        run: cargo xtask build --platform wasm --variants moxcms --version "$VERSION" --out-dir dist-internal
+        run: cargo xtask build --platform wasm --variants moxcms --version "$VERSION" --slim-std --out-dir dist-internal
 
       - uses: actions/upload-artifact@v7
         with:
@@ -580,4 +592,5 @@ jobs:
           set -euo pipefail
           cargo xtask package-assets --version "$VERSION" --output dist-internal
           cargo xtask manifest --version "$VERSION" --commit "$SOURCE_SHA" --dist dist-internal
+          cargo xtask check-size --dist dist-internal --internal
           cargo xtask publish-release --mode internal-engine --target-repo prtmax/colorful-engine --tag "v$VERSION" --dist dist-internal

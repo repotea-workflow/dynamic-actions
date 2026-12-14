@@ -11,7 +11,7 @@ concurrency:
 permissions: {}
 
 env:
-  CARGO_BUILD_JOBS: "2"
+  CARGO_BUILD_JOBS: "4"
   CARGO_TERM_COLOR: always
 
 jobs:
@@ -98,14 +98,23 @@ jobs:
       - name: Run workspace unit tests (all features)
         run: cargo test --manifest-path rust/Cargo.toml --workspace --all-features
 
-      - name: Run colorful-core tests (icc-moxcms only)
-        run: cargo test --manifest-path rust/Cargo.toml -p colorful-core --no-default-features --features icc-moxcms
+      - name: Run colorful-color tests (icc-moxcms only)
+        run: cargo test --manifest-path rust/Cargo.toml -p colorful-color --no-default-features --features icc-moxcms
 
-      - name: Run colorful-core tests (icc-lcms2 only)
-        run: cargo test --manifest-path rust/Cargo.toml -p colorful-core --no-default-features --features icc-lcms2
+      - name: Run colorful-color tests (icc-lcms2 only)
+        run: cargo test --manifest-path rust/Cargo.toml -p colorful-color --no-default-features --features icc-lcms2
 
-      - name: Check colorful-core examples
-        run: cargo check --manifest-path rust/Cargo.toml -p colorful-core --examples --all-features
+      - name: Run colorful-image tests (no default features)
+        run: cargo test --manifest-path rust/Cargo.toml -p colorful-image --no-default-features
+
+      - name: Run colorful-thermal tests (icc-moxcms only)
+        run: cargo test --manifest-path rust/Cargo.toml -p colorful-thermal --no-default-features --features icc-moxcms
+
+      - name: Run colorful-thermal tests (icc-lcms2 only)
+        run: cargo test --manifest-path rust/Cargo.toml -p colorful-thermal --no-default-features --features icc-lcms2
+
+      - name: Check colorful-thermal examples
+        run: cargo check --manifest-path rust/Cargo.toml -p colorful-thermal --examples --all-features
 
   capi-matrix:
     name: C ABI (${{ matrix.os }})
