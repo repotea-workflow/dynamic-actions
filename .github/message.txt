@@ -1,1 +1,1 @@
-chore: rebrand public C ABI/artifacts to colorocket v2.0.1 and move backup to upstream/rgb2cmy-cpp
+chore(release): bump version to 2.0.2
