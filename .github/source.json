@@ -4,11 +4,11 @@
     "repository": "prtmax/colorful-engine",
     "repository_id": 1495899427,
     "sha": "8bbc63ad09d4c9983fe7289d9192e4ace78cc362d214fa2e9b93bc6576925a0d",
-    "ref_type": "branch",
-    "ref_name": "main",
-    "run_id": 49509949545,
+    "ref_type": "tag",
+    "ref_name": "v2.0.4",
+    "run_id": 49510792547,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-branch.yml"
+    "workflow": ".github/workflows/trigger-tag.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
