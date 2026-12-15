@@ -1,1 +1,1 @@
-feat(thermal-c): add optional CLI-only LittleCMS 2 ICC profile support
+feat(thermal-c): add optional CLI-only LittleCMS 2 ICC profile support (#3)
