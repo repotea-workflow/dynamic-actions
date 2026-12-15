@@ -3,10 +3,10 @@
   "source": {
     "repository": "prtmax/colorful-engine",
     "repository_id": 1495899427,
-    "sha": "8cfff079cb6ad3c10a27f7ee7a026d34bfe6811fbc31b8e9682a12a76a8eba32",
+    "sha": "9a5024b17a637aa248b59906bc1ad3af4c2f20f25a9b8babe4385b2e8dca04ab",
     "ref_type": "branch",
-    "ref_name": "feat/thermal-c-hybrid",
-    "run_id": 49485129393,
+    "ref_name": "main",
+    "run_id": 49485601033,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
