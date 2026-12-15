@@ -82,11 +82,25 @@ jobs:
           repository: prtmax/colorful-engine
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
 
-      - name: Configure, build, and test thermal-c (zero Rust)
+      - name: Configure, build, and test thermal-c (zero-dependency mode)
         run: |
-          cmake -S thermal-c -B /tmp/tc-build
-          cmake --build /tmp/tc-build
-          ctest --test-dir /tmp/tc-build --output-on-failure
+          cmake -S thermal-c -B /tmp/tc-build-nolcms -DRGB2CMY_CLI_LCMS2=OFF
+          cmake --build /tmp/tc-build-nolcms
+          ctest --test-dir /tmp/tc-build-nolcms --output-on-failure
+
+      - name: Build and smoke-test standalone rgb2cmy_cli with system liblcms2
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq liblcms2-dev
+          cmake -S thermal-c -B /tmp/tc-build-lcms -DRGB2CMY_CLI_LCMS2=SYSTEM
+          cmake --build /tmp/tc-build-lcms
+          ctest --test-dir /tmp/tc-build-lcms --output-on-failure
+          python3 -c 'open("/tmp/test_in.ppm","wb").write(b"P6\n8 8\n255\n" + bytes([200,120,60]*64))'
+          /tmp/tc-build-lcms/rgb2cmy_cli /tmp/test_in.ppm /tmp/test_out.raw \
+            --dst-profile assets/default/v1/profiles/cmy_device.icm \
+            --width 16 --height 16 --preview /tmp/test_prev.ppm
+          test -s /tmp/test_out.raw
+          test -s /tmp/test_prev.ppm
 
   rust-core-matrix:
     name: Rust Core (${{ matrix.os }})

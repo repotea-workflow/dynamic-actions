@@ -1,11 +1,1 @@
-feat(thermal-c): hybrid pure-C99 thermal core for native and WASM (#2)
-
-* feat(thermal-c): extract standalone pure-C99 thermal core and wire Rust/WASM bridge
-
-- Add standalone pure-C99 thermal-c/ library (zero external deps, zero stdio/global mutable state) with CMake + CTest + standalone CLI and freestanding wasm32 support.
-- Wire rust/crates/colorful-thermal via build.rs (auto-globbing thermal-c/src/*.c with -std=c99 -fvisibility=hidden and wasm32 freestanding support) and thin safe Rust FFI wrapper injecting colorful-color ICC callbacks.
-- Remove duplicated Rust LUT/thermal pipeline code and delete upstream/rgb2cmy-cpp/ (relocating sample.png test fixture to colorful-image/tests/fixtures/).
-- Keep public 42-symbol colorocket.h C ABI and linker export whitelists 100% unchanged with 0 leaked internal symbols.
-- Add standalone thermal-c CMake+CTest CI job, ensure clang/llvm in WASM CI/release jobs, add thermal-c-test to Justfile, and add .github/CODEOWNERS.
-
-* fix(thermal-c): avoid Windows verbatim path prefix and redundant /W3 in build.rs
+feat(thermal-c): add optional CLI-only LittleCMS 2 ICC profile support
