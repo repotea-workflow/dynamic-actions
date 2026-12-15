@@ -3,12 +3,12 @@
   "source": {
     "repository": "prtmax/colorful-engine",
     "repository_id": 1495899427,
-    "sha": "647bb6c64080fd472e6e1c7452858c3068994eaee4d583375a64c89a7fe4a9ec",
-    "ref_type": "tag",
-    "ref_name": "v2.0.3",
-    "run_id": 49333339606,
+    "sha": "85d470084832e293a19f980cbfb8d820c579acb456905d385ca4ee439219743a",
+    "ref_type": "branch",
+    "ref_name": "feat/thermal-c-hybrid",
+    "run_id": 49484663029,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null

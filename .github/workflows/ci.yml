@@ -65,6 +65,29 @@ jobs:
       - name: Verify generated C/C++ headers
         run: cargo xtask gen-headers --verify
 
+  thermal-c:
+    name: Check thermal-c (CMake + CTest)
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Check out source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: prtmax/colorful-engine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+
+      - name: Configure, build, and test thermal-c (zero Rust)
+        run: |
+          cmake -S thermal-c -B /tmp/tc-build
+          cmake --build /tmp/tc-build
+          ctest --test-dir /tmp/tc-build --output-on-failure
+
   rust-core-matrix:
     name: Rust Core (${{ matrix.os }})
     permissions:
@@ -169,6 +192,11 @@ jobs:
         with:
           repository: prtmax/colorful-engine
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
+
+      - name: Ensure clang & llvm-ar for wasm32 C99 compilation
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends clang llvm
 
       - uses: dtolnay/rust-toolchain@stable
         with:
