@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d32a48186199f93d1afcff3c7d43fb95a23fba43"
+  sha: "c945f75692dfb74e0435d3f8d93d4983a9b62e43"
   ref_type: "branch"
-  ref_name: "ao/id-card-ocr/feat/offline-ocr"
-  run_id: 50117570167
+  ref_name: "main"
+  run_id: 50119334456
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): bound OCR image scaling and prioritize reliable partial results"
+  message: "feat(omsk): add standalone offline ID card OCR service and release image (#370)\n\n* feat(omsk): add standalone offline ID card OCR service and image workflows\n\n* fix(omsk): bound OCR image scaling and prioritize reliable partial results"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:45:31Z"
+  created_at: "2026-12-17T17:54:10Z"
