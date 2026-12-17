@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "bbd10f64859e3a166a13f38c676e82e347518067"
+  sha: "0da3abee1dcd02d9a7f4a5776933cead8e7a4ce7"
   ref_type: "branch"
-  ref_name: "ao/id-card-ocr/feat/offline-ocr"
-  run_id: 50111792881
+  ref_name: "ao/customs-commitment/feat/identity-letter"
+  run_id: 50114064739
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): add standalone offline ID card OCR service and image workflows"
+  message: "fix(omsk): bind Babylon commitment fields and sanitize upload failures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:17:35Z"
+  created_at: "2026-12-17T17:28:30Z"
