@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "938754fbe46acd105afed25722217ee07b6cc43e"
+  sha: "4b4611be9ce8f3fa2dbbbb2ff126d68ade75b064"
   ref_type: "branch"
-  ref_name: "ao/customs-commitment/feat/identity-letter"
-  run_id: 50109188467
+  ref_name: "ao/id-upload-export/partner-ident"
+  run_id: 50109922516
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): collect and export signed customs commitments per order"
+  message: "feat(omsk): support partner ID uploads and scoped order ZIP exports"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:05:41Z"
+  created_at: "2026-12-17T17:08:54Z"
