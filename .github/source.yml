@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "3daeb07f179a65f4235b8072baf698d9a1a59686"
+  sha: "d32a48186199f93d1afcff3c7d43fb95a23fba43"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50116375990
+  ref_name: "ao/id-card-ocr/feat/offline-ocr"
+  run_id: 50117570167
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): support partner ID uploads and scoped order ZIP exports (#369)\n\nAccept partner ID photos by waybill or original order number. Allow MASTER and CHIEF to export photos for specified orders without weighing or declarations."
+  message: "fix(omsk): bound OCR image scaling and prioritize reliable partial results"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-17T17:40:06Z"
+  created_at: "2026-12-17T17:45:31Z"
