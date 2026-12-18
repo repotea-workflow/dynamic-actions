@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d8d369cea0022b16ea2673e66193dbcba8bfb446"
+  sha: "0b9165a04aac76cce85143dfd915f0dbf1d02406"
   ref_type: "branch"
-  ref_name: "ao/signature-fixes/signature-pdf"
-  run_id: 50272183427
+  ref_name: "main"
+  run_id: 50273198670
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(babylon): show only known validation and submission messages"
+  message: "fix(omsk): validate signing, preserve padded ink and upload only the signed PDF (#376)\n\nGuide users to missing fields, leave declaration lines blank and keep signatures through edits. Restrict displayed errors to known messages and store only the signed PDF."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T10:03:52Z"
+  created_at: "2026-12-18T10:10:11Z"
