@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "0836243bdf856a0dd6633bbbff8eda54980c18a6"
+  sha: "88ba38b663a9768b8cb32608443847df31bc7f91"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50203185085
+  ref_name: "ao/idcard-ocr/rapidocr"
+  run_id: 50204585314
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): collect and export signed customs commitments per waybill (#368)\n\nCollect handwritten signatures in Babylon, render signed PDF letters with embedded Chinese text, and include each order\u2019s letter in identity ZIP exports. Add migration 000016 for per-order commitments."
+  message: "feat(omsk): prefill editable commitment fields with optional RapidOCR"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T01:41:29Z"
+  created_at: "2026-12-18T01:51:23Z"
