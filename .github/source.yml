@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "6385e484ad4e818867c0cc4745ab0c5b7a036d91"
+  sha: "b1be4b4d8103fa4e10ccb2defccb7ca85d190ef3"
   ref_type: "branch"
-  ref_name: "ao/landscape-signing/mobile-pad"
-  run_id: 50279737474
+  ref_name: "main"
+  run_id: 50280674841
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): add full-screen landscape signing on mobile"
+  message: "feat(omsk): require strict OCR for identity photo uploads (#377)\n\nRequire strict OCR for both photos and compare the verified ID with the order. Preserve optional letter prefill and legacy ID-less photo submissions."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T10:50:29Z"
+  created_at: "2026-12-18T10:56:28Z"
