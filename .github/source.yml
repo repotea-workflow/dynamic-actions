@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "502243b42fea46f9db2ef07c6b9f92572fca7b6f"
-  ref_type: "tag"
-  ref_name: "v0.0.147"
-  run_id: 50212717130
+  sha: "124ab7bec74c8a263d097d35116fba076bd21def"
+  ref_type: "branch"
+  ref_name: "ao/customs-link/fix-customs-url"
+  run_id: 50235557857
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): include signed commitments in selected order ID exports (#372)"
+  message: "fix(omsk-babylon): update customs clearance instructions link"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T02:52:27Z"
+  created_at: "2026-12-18T05:52:53Z"
