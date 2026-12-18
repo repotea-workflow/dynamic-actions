@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "46233dd37ea1c61929de8799b56fce1e8a0b4ea3"
-  ref_type: "tag"
-  ref_name: "v0.0.146"
-  run_id: 50207921827
+  sha: "21a0a265ac12615745ebeb42dc36bc7d49a2272a"
+  ref_type: "branch"
+  ref_name: "ao/commitment-export/selected-order-pdfs"
+  run_id: 50210462357
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): prefill editable commitment fields with optional RapidOCR (#371)\n\nForward compressed ID photos to an optional RapidOCR endpoint and keep manual commitment entry available during recognition and on failure."
+  message: "fix(omsk): include signed commitments in selected order ID exports"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T02:16:00Z"
+  created_at: "2026-12-18T02:34:54Z"
