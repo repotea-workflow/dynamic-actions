@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "28bf714ca37d3f3f219227b533e46b3c70d112cc"
+  sha: "6385e484ad4e818867c0cc4745ab0c5b7a036d91"
   ref_type: "branch"
-  ref_name: "ao/id-ocr-validation/strict-photos"
-  run_id: 50278956249
+  ref_name: "ao/landscape-signing/mobile-pad"
+  run_id: 50279737474
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): require explicit OCR warnings and valid birth dates for photos"
+  message: "feat(omsk): add full-screen landscape signing on mobile"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T10:45:43Z"
+  created_at: "2026-12-18T10:50:29Z"
