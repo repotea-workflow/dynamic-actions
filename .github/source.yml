@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "b1be4b4d8103fa4e10ccb2defccb7ca85d190ef3"
+  sha: "dd2c17daec37d256c93bfef3dcda4e9d6f90e0b7"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 50280674841
+  run_id: 50280862616
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): require strict OCR for identity photo uploads (#377)\n\nRequire strict OCR for both photos and compare the verified ID with the order. Preserve optional letter prefill and legacy ID-less photo submissions."
+  message: "feat(omsk): add full-screen landscape signing on mobile (#378)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T10:56:28Z"
+  created_at: "2026-12-18T10:57:42Z"
