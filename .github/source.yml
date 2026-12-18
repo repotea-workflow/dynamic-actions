@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "0b9165a04aac76cce85143dfd915f0dbf1d02406"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 50273198670
+  ref_type: "tag"
+  ref_name: "v0.0.151"
+  run_id: 50274050477
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(omsk): validate signing, preserve padded ink and upload only the signed PDF (#376)\n\nGuide users to missing fields, leave declaration lines blank and keep signatures through edits. Restrict displayed errors to known messages and store only the signed PDF."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T10:10:11Z"
+  created_at: "2026-12-18T10:15:14Z"
