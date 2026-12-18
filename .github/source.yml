@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "9b6d09f2a4a617bdecd1baadee5fab4a7e47aecb"
+  sha: "b8c49df0dc80b464baa4d54ae2495b636864ea4b"
   ref_type: "branch"
   ref_name: "ao/repotea-124-feat/babylon-choice"
-  run_id: 50254845764
+  run_id: 50256776639
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): accept either ID photos or a signed customs commitment"
+  message: "fix(omsk): exclude shared ID photos from standalone letter exports"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T08:14:10Z"
+  created_at: "2026-12-18T08:26:36Z"
