@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "c9e7358eaec73d46efc12bd07e3ac513d1e0516b"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 50259072989
+  ref_type: "tag"
+  ref_name: "v0.0.150"
+  run_id: 50260402943
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "feat(omsk): choose between ID photos and a signed customs commitment (#375)\n\nSeparate photo uploads and inline customs commitments, retain combined submissions, and exclude shared photos from standalone letter exports."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T08:41:53Z"
+  created_at: "2026-12-18T08:50:28Z"
