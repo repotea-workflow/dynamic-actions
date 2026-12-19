@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d461952d1077417c47792f063c958ea9e51fb9fd"
+  sha: "7bd8bc5788d7cc6c2e9bcf9eb6700ca4952ca59a"
   ref_type: "branch"
   ref_name: "ao/ocr-compression/browser-ocr"
-  run_id: 50505977745
+  run_id: 50507190586
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-babylon): reduce direct color photo upload size"
+  message: "fix(omsk-babylon): preserve shadowed text in compact 1-bit OCR uploads"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T15:38:27Z"
+  created_at: "2026-12-19T15:50:20Z"
