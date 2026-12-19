@@ -476,7 +476,7 @@ jobs:
           if-no-files-found: error
 
   build-wasm:
-    name: Build WASM (wasm-opt -Oz)
+    name: Build WASM (release-ffi)
     needs: [prepare]
     permissions:
       contents: read
@@ -494,10 +494,10 @@ jobs:
           token: ${{ secrets.GH_TOKEN_0XFE10 }}
           ref: ${{ needs.prepare.outputs.source_sha }}
 
-      - name: Install binaryen & clang
+      - name: Install clang & LLVM
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends binaryen clang llvm
+          sudo apt-get install -y --no-install-recommends clang llvm
 
       - uses: dtolnay/rust-toolchain@master
         with:
@@ -520,6 +520,21 @@ jobs:
         env:
           VERSION: ${{ needs.prepare.outputs.version }}
         run: cargo xtask build --platform wasm --variants moxcms --version "$VERSION" --slim-std --out-dir dist-internal
+
+      - name: Validate packaged WASM before publication
+        shell: bash
+        run: |
+          set -euo pipefail
+          for dist in dist-public dist-internal; do
+            tar -xOf "$dist"/*-wasm-wasm32-moxcms.tar.gz colorocket_wasm.wasm | node -e '
+              const moduleBytes = require("node:fs").readFileSync(0);
+              const wasm = new WebAssembly.Module(moduleBytes);
+              const exports = WebAssembly.Module.exports(wasm);
+              if (!exports.some(e => e.name.startsWith("thermalConvertCalibrated"))) {
+                throw new Error("Missing thermal calibration export");
+              }
+            '
+          done
 
       - uses: actions/upload-artifact@v7
         with:

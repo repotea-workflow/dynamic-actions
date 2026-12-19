@@ -1,5 +1,1 @@
-feat(thermal): support in-memory LUTs and deterministic WASM calibration in 2.1.0 (#6)
-
-* feat(thermal): accept in-memory calibration and preserve WASM channel settings
-
-* fix(thermal): truncate diagnostic labels at UTF-8 boundaries
+fix(release): preserve valid pre-bindgen WASM modules in 2.1.1
