@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "4a58ba61a691c51bca4495a6f3f38762b88de813"
-  ref_type: "tag"
-  ref_name: "v0.0.154"
-  run_id: 50510948996
+  sha: "557d0b7af86ea88cc5f251e045101cc940e17ca9"
+  ref_type: "branch"
+  ref_name: "ao/ocr-rate-limit/root"
+  run_id: 50511594403
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): require waybill tickets and limit public ID card OCR (#382)\n\n* feat(omsk-pompeii): require waybill tickets and bound OCR traffic\n\n* feat(omsk-babylon): authorize photo and letter OCR by waybill\n\n* fix(omsk): trust configured proxy hops and retain verified photos on OCR outages"
+  message: "fix(omsk): avoid shared OCR proxy rate limits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T16:26:34Z"
+  created_at: "2026-12-19T16:32:43Z"
