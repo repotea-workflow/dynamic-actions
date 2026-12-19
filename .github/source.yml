@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "2a0b2a7bb04397a93b8312f44979ccc6110c0463"
-  ref_type: "tag"
-  ref_name: "v0.0.153"
-  run_id: 50502492716
+  sha: "d461952d1077417c47792f063c958ea9e51fb9fd"
+  ref_type: "branch"
+  ref_name: "ao/ocr-compression/browser-ocr"
+  run_id: 50505977745
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(identity): normalize order IDs and show photo verification progress (#380)\n\nFixes #379"
+  message: "feat(omsk-babylon): reduce direct color photo upload size"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T15:04:36Z"
+  created_at: "2026-12-19T15:38:27Z"
