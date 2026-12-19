@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "7bd8bc5788d7cc6c2e9bcf9eb6700ca4952ca59a"
+  sha: "aa766972336380839ad09b4f99a4236f90788801"
   ref_type: "branch"
-  ref_name: "ao/ocr-compression/browser-ocr"
-  run_id: 50507190586
+  ref_name: "main"
+  run_id: 50507935036
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-babylon): preserve shadowed text in compact 1-bit OCR uploads"
+  message: "feat(omsk-babylon): reduce OCR and color ID photo uploads (#381)\n\nUse local contrast and packed 1-bit PNG for OCR, with grayscale JPEG fallback. Keep a separate 1280px color JPEG for preview and direct UPYUN uploads."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T15:50:20Z"
+  created_at: "2026-12-19T15:57:43Z"
