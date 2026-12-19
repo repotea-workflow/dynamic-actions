@@ -3,10 +3,10 @@
   "source": {
     "repository": "prtmax/colorful-engine",
     "repository_id": 1495899427,
-    "sha": "da1fbc95f7c36bd9cfee71d628a58515af79249f0efd367c45b6d933a4de529d",
+    "sha": "d25602ee1b91f46957dac69af540ffaf30c0edc97ec1d806468e11ed09e40aa0",
     "ref_type": "branch",
-    "ref_name": "fix/wasm-release",
-    "run_id": 50483535398,
+    "ref_name": "main",
+    "run_id": 50483875494,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
