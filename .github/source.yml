@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "dd2c17daec37d256c93bfef3dcda4e9d6f90e0b7"
-  ref_type: "tag"
-  ref_name: "v0.0.152"
-  run_id: 50281792038
+  sha: "a9528459264b530e9eb96a6aeeab60eb051211f3"
+  ref_type: "branch"
+  ref_name: "ao/id-verification/fix-ident"
+  run_id: 50500818330
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): add full-screen landscape signing on mobile (#378)"
+  message: "fix(identity): normalize order IDs and preserve verified photos on retry"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-18T11:03:25Z"
+  created_at: "2026-12-19T14:47:20Z"
