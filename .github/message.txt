@@ -1,1 +1,1 @@
-Write something to test(try1)
+feat(thermal): accept in-memory calibration and preserve WASM channel settings

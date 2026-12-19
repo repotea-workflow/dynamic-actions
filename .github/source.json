@@ -3,12 +3,12 @@
   "source": {
     "repository": "prtmax/colorful-engine",
     "repository_id": 1495899427,
-    "sha": "8bbc63ad09d4c9983fe7289d9192e4ace78cc362d214fa2e9b93bc6576925a0d",
-    "ref_type": "tag",
-    "ref_name": "v2.0.6",
-    "run_id": 49692066537,
+    "sha": "336dfc9b4d7491b733f41ed15fbfcf921b2ce0833994b0ac1a70b199cf6f809b",
+    "ref_type": "branch",
+    "ref_name": "feat/thermal-lut-bytes",
+    "run_id": 50481913917,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
