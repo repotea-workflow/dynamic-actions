@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "dbe2f13cb0a954b55966b3287ce17bc76ebb25bd"
+  sha: "2a0b2a7bb04397a93b8312f44979ccc6110c0463"
   ref_type: "branch"
-  ref_name: "ao/id-verification/fix-ident"
-  run_id: 50501845307
+  ref_name: "main"
+  run_id: 50502477173
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(identity): isolate blank keys and reject ambiguous padded waybills"
+  message: "fix(identity): normalize order IDs and show photo verification progress (#380)\n\nFixes #379"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T14:58:07Z"
+  created_at: "2026-12-19T15:04:06Z"
