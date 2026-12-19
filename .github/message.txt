@@ -1,1 +1,1 @@
-feat(thermal): accept in-memory calibration and preserve WASM channel settings
+fix(thermal): truncate diagnostic labels at UTF-8 boundaries
