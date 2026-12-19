@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "557d0b7af86ea88cc5f251e045101cc940e17ca9"
+  sha: "1399b571836b094e64074c2b25c00e00b4695571"
   ref_type: "branch"
   ref_name: "ao/ocr-rate-limit/root"
-  run_id: 50511594403
+  run_id: 50512067425
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): avoid shared OCR proxy rate limits"
+  message: "fix(omsk): handle blank OCR proxy configuration"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T16:32:43Z"
+  created_at: "2026-12-19T16:37:27Z"
