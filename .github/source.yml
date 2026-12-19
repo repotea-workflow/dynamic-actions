@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "aa766972336380839ad09b4f99a4236f90788801"
+  sha: "cecf5a3dd39cff43bb337ffbb0ba1705a4965d9a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 50507935036
+  ref_name: "ao/ocr-protection/tickets"
+  run_id: 50508251159
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-babylon): reduce OCR and color ID photo uploads (#381)\n\nUse local contrast and packed 1-bit PNG for OCR, with grayscale JPEG fallback. Keep a separate 1280px color JPEG for preview and direct UPYUN uploads."
+  message: "feat(omsk-babylon): authorize photo and letter OCR by waybill"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-19T15:57:43Z"
+  created_at: "2026-12-19T16:01:15Z"
