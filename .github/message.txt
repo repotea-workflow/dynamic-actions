@@ -1,1 +1,1 @@
-fix(runtime): close sanitizer verification gaps
+feat(gateway): add controlled page-agent grants

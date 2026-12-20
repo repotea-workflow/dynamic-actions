@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "5d5a9c7ea9f54874e93d5ba3b38ce50af9bfe072",
+    "sha": "caf2ec94cae43ffb8c02e31b818fe7ba82dd69ab",
     "ref_type": "branch",
-    "ref_name": "feat/phase-2-restish-toolchain",
-    "run_id": 50632851835,
+    "ref_name": "feat/vega-phase3-integration",
+    "run_id": 50638458570,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
