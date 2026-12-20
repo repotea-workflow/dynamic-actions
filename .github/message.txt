@@ -1,1 +1,1 @@
-fix(page-agent): invalidate grants at turn termination
+fix(page-agent): revoke grants before cleanup
