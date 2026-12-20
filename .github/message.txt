@@ -1,1 +1,1 @@
-test(page-agent): cover HTTP origin and turn lifecycle
+test(page-agent): cover HTTP turns lifecycle
