@@ -4,11 +4,11 @@
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
     "sha": "b691597cfff44c2631c3ec7b84b921ed0b71628f",
-    "ref_type": "branch",
-    "ref_name": "main",
-    "run_id": 50616547573,
+    "ref_type": "tag",
+    "ref_name": "v0.2.4",
+    "run_id": 50617079479,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-branch.yml"
+    "workflow": ".github/workflows/trigger-tag.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
