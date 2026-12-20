@@ -1,1 +1,1 @@
-test(page-agent): close brokers and serialize redaction checks
+test(page-agent): cover HTTP origin and turn lifecycle
