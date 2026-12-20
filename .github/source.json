@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "d8631d52f46046fa57d265777c9071e266635518",
+    "sha": "717a33c43865bd760aa044848518865eee58b105",
     "ref_type": "branch",
     "ref_name": "feat/phase-2-restish-toolchain",
-    "run_id": 50629483780,
+    "run_id": 50630560509,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
