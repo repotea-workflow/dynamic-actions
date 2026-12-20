@@ -1,1 +1,1 @@
-feat(gateway): trace sandbox and relay phases with canonical request hashes (#17)
+feat(runtime): add verified restish toolchain wrapper

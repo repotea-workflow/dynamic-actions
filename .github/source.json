@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "b691597cfff44c2631c3ec7b84b921ed0b71628f",
-    "ref_type": "tag",
-    "ref_name": "v0.2.4",
-    "run_id": 50617079479,
+    "sha": "030ea3a80f0c6256b167ea7bfc0da2256cc934b4",
+    "ref_type": "branch",
+    "ref_name": "feat/phase-2-restish-toolchain",
+    "run_id": 50626797864,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
