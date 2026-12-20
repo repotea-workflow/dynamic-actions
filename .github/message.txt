@@ -1,1 +1,1 @@
-fix(page-agent): bind grants to live turns
+fix(page-agent): invalidate grants at turn termination
