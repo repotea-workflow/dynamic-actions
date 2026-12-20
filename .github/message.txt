@@ -1,1 +1,1 @@
-feat(runtime): add verified restish toolchain wrapper
+fix(runtime): materialize the authenticated OpenAPI spec
