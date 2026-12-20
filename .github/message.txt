@@ -1,1 +1,1 @@
-test(page-agent): verify settled turn cleanup
+test(page-agent): cover HTTP teardown lifecycle
