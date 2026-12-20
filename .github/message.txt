@@ -1,1 +1,1 @@
-test(page-agent): cover HTTP teardown lifecycle
+test(page-agent): protect gateway cleanup in finally
