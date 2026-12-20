@@ -1,3 +1,1 @@
-feat(page-agent): complete Phase 3 grant lifecycle
-
-Complete the Phase 3 page-agent grant lifecycle, proxy security, teardown handling, and verification coverage.
+test(page-agent): protect gateway cleanup in finally
