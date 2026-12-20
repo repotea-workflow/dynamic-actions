@@ -1,1 +1,1 @@
-fix(runtime): close final sanitizer and deadline gaps
+fix(types): describe sanitized OpenAPI version
