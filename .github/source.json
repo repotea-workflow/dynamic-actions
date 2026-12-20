@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "713dfb67f4ca23a86ee19fee60ae288bd2d22089",
+    "sha": "75156e3ef5fd614e2f410f1aa472f9bf298ca488",
     "ref_type": "branch",
     "ref_name": "feat/vega-phase3-integration",
-    "run_id": 50651645926,
+    "run_id": 50652036527,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
