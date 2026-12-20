@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "c52d8fc1c73b0592cd224206afbc4e6cb77058ff",
-    "ref_type": "tag",
-    "ref_name": "v0.2.5",
-    "run_id": 50641057826,
+    "sha": "4d5596c44e425885003888c281cda75f04f94a87",
+    "ref_type": "branch",
+    "ref_name": "feat/vega-phase3-integration",
+    "run_id": 50641459330,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
