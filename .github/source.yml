@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "768a2b32b9a04571e9c58272923e174023fcfaf6"
+  sha: "1c36437d3ea1139a7f979b5211ff530aa2c2fa58"
   ref_type: "branch"
-  ref_name: "ao/oms-timepicker/root"
-  run_id: 50610955097
+  ref_name: "main"
+  run_id: 50611679842
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk): avoid picker date rollover flake"
+  message: "fix(omsk): support Element UI time pickers under Vue compat\n\nSquash merge PR #384."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-20T10:03:33Z"
+  created_at: "2026-12-20T10:10:41Z"
