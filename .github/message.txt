@@ -1,1 +1,1 @@
-feat(gateway): add controlled page-agent grants
+fix(page-agent): enforce grant lifecycle teardown
