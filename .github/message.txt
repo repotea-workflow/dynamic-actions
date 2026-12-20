@@ -1,1 +1,1 @@
-feat(gateway): add canonical mid-turn steering (#16)
+feat(gateway): trace sandbox and relay phases with canonical request hashes

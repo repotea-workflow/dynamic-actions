@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "7ca60f3004ede9d913b0ae27bca22aa189a73a6a",
-    "ref_type": "tag",
-    "ref_name": "v0.2.3",
-    "run_id": 46425665022,
+    "sha": "b392c5084baf07d2054361648891d06d88aa4936",
+    "ref_type": "branch",
+    "ref_name": "feat/manifest-shadow-991",
+    "run_id": 50615164606,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
