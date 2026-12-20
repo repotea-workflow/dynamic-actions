@@ -1,1 +1,1 @@
-fix(runtime): harden restish dispatch and session specs
+fix(runtime): close restish security review gaps
