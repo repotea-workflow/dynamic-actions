@@ -1,1 +1,17 @@
-fix(gateway): keep grants active through teardown
+feat(runtime): add verified Restish toolchain wrapper (#18)
+
+* feat(runtime): add verified restish toolchain wrapper
+
+* fix(runtime): materialize the authenticated OpenAPI spec
+
+* fix(runtime): harden restish dispatch and session specs
+
+* fix(runtime): close restish security review gaps
+
+* fix(runtime): verify sandbox toolchain and spec boundaries
+
+* fix(runtime): close final sanitizer and deadline gaps
+
+* fix(types): describe sanitized OpenAPI version
+
+* fix(runtime): close sanitizer verification gaps
