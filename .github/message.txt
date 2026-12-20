@@ -1,1 +1,1 @@
-test(gateway): cover timing boundaries and sensitive data exclusion
+feat(gateway): trace sandbox and relay phases with canonical request hashes (#17)

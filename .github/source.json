@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "0d134d71e3ebd387a7fe4ff55b76337d593d3084",
+    "sha": "b691597cfff44c2631c3ec7b84b921ed0b71628f",
     "ref_type": "branch",
-    "ref_name": "feat/manifest-shadow-991",
-    "run_id": 50616050170,
+    "ref_name": "main",
+    "run_id": 50616547573,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
