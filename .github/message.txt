@@ -1,1 +1,1 @@
-fix(runtime): materialize the authenticated OpenAPI spec
+fix(runtime): harden restish dispatch and session specs
