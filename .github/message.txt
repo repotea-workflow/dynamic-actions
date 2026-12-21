@@ -1,5 +1,1 @@
-fix(runtime): route wrapper calls through openapi bridge (#21)
-
-* fix(runtime): route wrapper calls through openapi bridge
-
-* test(runtime): preserve wrapper guard coverage
+fix(runtime): allow listed scoped navigation routes
