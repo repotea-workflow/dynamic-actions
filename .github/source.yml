@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "91378af1b7d3fdacadfcf659f806a0be27a69534"
+  sha: "c0da724ce4f3fde2ab03f069030cf333e8b75b9d"
   ref_type: "branch"
   ref_name: "ao/order-whitespace/root"
-  run_id: 50718056176
+  run_id: 50720007838
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): normalize whitespace in order identifiers"
+  message: "fix(omsk): address order whitespace review findings"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:00:27Z"
+  created_at: "2026-12-21T03:16:44Z"
