@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "b9ff33c0e7a7ec1a5b14d9c8f1d7e472cf9f5bee",
+    "sha": "4a94391d78f2a513218012d97bf6015a6bc0e6ef",
     "ref_type": "branch",
     "ref_name": "fix/restish-wrapper-routing",
-    "run_id": 50839533477,
+    "run_id": 50841019199,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },

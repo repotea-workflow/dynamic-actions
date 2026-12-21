@@ -1,1 +1,1 @@
-fix(runtime): route wrapper calls through openapi bridge
+test(runtime): preserve wrapper guard coverage
