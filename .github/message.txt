@@ -1,1 +1,3 @@
 fix(sharpen): validate kernel sizes before allocation
+
+Merges the reviewed sharpening safety and FFI test fixes for issue #8.
