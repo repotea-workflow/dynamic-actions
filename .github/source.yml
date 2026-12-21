@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "cfc915e64b348b64915e01ba3e988726aa77eef1"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 50723887273
+  ref_type: "tag"
+  ref_name: "v0.0.157"
+  run_id: 50724702437
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(omsk): normalize whitespace in order identifiers (#385)\n\n* fix(omsk): normalize whitespace in order identifiers\n\n* fix(omsk): address order whitespace review findings\n\n* test(omsk): cover padded partner upload lookup\n\n* fix(omsk): normalize partner waybill lookups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:50:32Z"
+  created_at: "2026-12-21T03:58:07Z"
