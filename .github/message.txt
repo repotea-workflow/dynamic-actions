@@ -1,1 +1,1 @@
-fix(release): preserve valid pre-bindgen WASM modules in 2.1.1 (#7)
+feat(sharpen): expose RGBA sharpening APIs
