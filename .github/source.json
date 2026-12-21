@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "4457bbb45f663e1151d7239611b2e617f708fb36",
-    "ref_type": "tag",
-    "ref_name": "v0.2.7",
-    "run_id": 50714015124,
+    "sha": "b9ff33c0e7a7ec1a5b14d9c8f1d7e472cf9f5bee",
+    "ref_type": "branch",
+    "ref_name": "fix/restish-wrapper-routing",
+    "run_id": 50839533477,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
