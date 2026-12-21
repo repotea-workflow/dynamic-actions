@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "c89be5d8ede049b3ece0faacda18a1eeb6361c6b"
+  sha: "fda16ba19c0077b38d5f46206642f2248f727947"
   ref_type: "branch"
-  ref_name: "ao/migration-deadlock/fix/lock-free-migration-wait"
-  run_id: 50733009010
+  ref_name: "main"
+  run_id: 50734261972
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): add lock-free psql status and ready v4 migration checks"
+  message: "fix(omsk): add lock-free psql status and ready v4 migration checks (#386)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T05:09:18Z"
+  created_at: "2026-12-21T05:19:07Z"
