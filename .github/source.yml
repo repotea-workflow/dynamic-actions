@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "cd566fddeeb5b5c3dfe519613dd8075dc4cc1313"
+  sha: "abd525feb57246e6df2b4e85620e6588489ca533"
   ref_type: "branch"
   ref_name: "ao/order-whitespace/root"
-  run_id: 50721392756
+  run_id: 50723010147
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk): cover padded partner upload lookup"
+  message: "fix(omsk): normalize partner waybill lookups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T03:28:44Z"
+  created_at: "2026-12-21T03:42:41Z"
