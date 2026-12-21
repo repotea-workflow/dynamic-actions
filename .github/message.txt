@@ -1,1 +1,1 @@
-fix(runtime): allow listed scoped navigation routes
+fix(runtime): allow listed scoped navigation routes (#22)

@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "f32535b6a9bd519ba1526f8419f741cdc3ef27b4",
+    "sha": "e619adb4220ffbb440ac38e58635a1b0f74de3fe",
     "ref_type": "branch",
-    "ref_name": "fix/navigation-link-scoped-route-values",
-    "run_id": 50921146198,
+    "ref_name": "main",
+    "run_id": 50922693633,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
