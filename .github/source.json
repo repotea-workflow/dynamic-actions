@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "91b5a0281cfd7a875f3588ea80bd9ea52c5bb833",
+    "sha": "4457bbb45f663e1151d7239611b2e617f708fb36",
     "ref_type": "branch",
-    "ref_name": "fix/staging-ai-turn-timeout",
-    "run_id": 50713400784,
+    "ref_name": "main",
+    "run_id": 50713922082,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },

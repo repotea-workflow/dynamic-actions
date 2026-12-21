@@ -1,1 +1,3 @@
-fix(runtime): harden spec bootstrap cancellation
+fix(runtime): prevent staging AI turn timeout on large OpenAPI specs
+
+Merges the reviewed runtime cancellation, bounded spec sanitization, validator handling, and cache regression fixes.
