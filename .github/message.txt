@@ -1,1 +1,1 @@
-test(page-agent): protect gateway cleanup in finally
+fix(runtime): avoid staging spec startup timeout

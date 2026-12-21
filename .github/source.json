@@ -3,12 +3,12 @@
   "source": {
     "repository": "0xfe10/agent-gateway",
     "repository_id": 1474853486,
-    "sha": "424ab2db260b4850206edadc60c5cb7fa3b03d24",
-    "ref_type": "tag",
-    "ref_name": "v0.2.6",
-    "run_id": 50672313015,
+    "sha": "7c03516310aa5dc31d72dbf95829495a3a22f19c",
+    "ref_type": "branch",
+    "ref_name": "fix/staging-ai-turn-timeout",
+    "run_id": 50710693640,
     "run_attempt": 1,
-    "workflow": ".github/workflows/trigger-tag.yml"
+    "workflow": ".github/workflows/trigger-branch.yml"
   },
   "execution_repository": "repotea-workflow/dynamic-actions",
   "policy": null
