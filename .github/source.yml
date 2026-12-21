@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "fda16ba19c0077b38d5f46206642f2248f727947"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 50734261972
+  ref_type: "tag"
+  ref_name: "v0.0.158"
+  run_id: 50734998841
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(omsk): add lock-free psql status and ready v4 migration checks (#386)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T05:19:07Z"
+  created_at: "2026-12-21T05:24:53Z"
