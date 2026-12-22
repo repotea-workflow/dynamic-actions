@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "fda16ba19c0077b38d5f46206642f2248f727947"
-  ref_type: "tag"
-  ref_name: "v0.0.158"
-  run_id: 50734998841
+  sha: "a227fd3ba50109edb8d63e1311db73ada487aa69"
+  ref_type: "branch"
+  ref_name: "ao/remove-ocr-check/photos"
+  run_id: 51025436816
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): add lock-free psql status and ready v4 migration checks (#386)"
+  message: "fix(omsk-babylon): accept ID photos without OCR verification"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-21T05:24:53Z"
+  created_at: "2026-12-22T09:44:41Z"
