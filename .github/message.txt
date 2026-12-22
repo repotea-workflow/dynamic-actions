@@ -1,1 +1,5 @@
 feat(codec): encode RGBA JPEG with optimized Huffman tables for 2.3.0
+
+Expose baseline JPEG encoding through Rust, C and WASM and update the exported API for v2.3.0.
+
+Closes #12
