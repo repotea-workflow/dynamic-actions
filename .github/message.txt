@@ -1,1 +1,1 @@
-fix(release): prepare colorful-engine 2.2.0
+feat(codec): encode RGBA JPEG with optimized Huffman tables for 2.3.0
