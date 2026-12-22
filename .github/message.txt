@@ -1,1 +1,3 @@
 fix(navigation): disambiguate scoped route links
+
+Require tenant/app selection for ambiguous scoped navigation and preserve explicit tenant/app labels.
