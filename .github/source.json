@@ -3,10 +3,10 @@
   "source": {
     "repository": "prtmax/colorful-engine",
     "repository_id": 1495899427,
-    "sha": "2e52a1bae03aa49907ef3ae53f935260da3f663d096e3b2a894a1721aaa43545",
+    "sha": "982abed8d32f2e6609fbe62ca3fdd409b819a04146dfd50ab80a6de889fa18a2",
     "ref_type": "branch",
-    "ref_name": "main",
-    "run_id": 50815941178,
+    "ref_name": "fix/release-2-2-0-engine",
+    "run_id": 50952395689,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
