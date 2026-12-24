@@ -3,9 +3,9 @@ source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
   sha: "79711e1e0108793502b41d537313639df1d7a2e1"
-  ref_type: "branch"
-  ref_name: "agt/custom-mode-95a1"
-  run_id: 51628435692
+  ref_type: "tag"
+  ref_name: "v0.2.3"
+  run_id: 51628449798
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "Add custom training mode with adjustable exercise time, rest, and sets."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T16:50:25Z"
+  created_at: "2026-12-24T16:50:50Z"
