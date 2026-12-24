@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "b25a7a4dae892d99797b5a2878632e3992a00521"
-  ref_type: "tag"
-  ref_name: "v0.2.0"
-  run_id: 51607984178
+  sha: "6669d4cf25ed97e1e38ab3176043208a7e3ae800"
+  ref_type: "branch"
+  ref_name: "agt/emergency-stop-resume-7f30"
+  run_id: 51614740944
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Add We Health v0.2.0 training cues, reminders, history, and stats."
+  message: "Keep emergency-stop progress so continue resumes the countdown."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T14:48:20Z"
+  created_at: "2026-12-24T15:27:49Z"
