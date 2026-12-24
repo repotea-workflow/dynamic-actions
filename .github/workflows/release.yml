@@ -1,0 +1,88 @@
+name: "[spine] Release"
+
+on:
+  push:
+    tags: ['v*-spine']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: spine-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build and publish We Health APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        id: source
+        with:
+          repository: 0xfe10/spine
+          tags: 'v*'
+      - name: Require a source tag
+        env:
+          MATCHES: ${{ steps.source.outputs.matches }}
+        run: test "$MATCHES" = true
+      - name: Check out immutable spine source
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: 0xfe10/spine
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          ref: ${{ steps.source.outputs.sha }}
+      - uses: native-shell/setup-nsh@v1
+        with:
+          version: "0.11.0"
+          components: android
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Install Android SDK packages
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> "$GITHUB_ENV"
+          SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -path '*/bin/sdkmanager' | head -n 1)"
+          test -n "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses >/dev/null || true
+          "$SDKMANAGER" "platforms;android-36" "build-tools;35.0.1" "platform-tools"
+      - name: Typecheck
+        run: nsh check
+      - name: Test
+        run: nsh test
+      - name: Package Android APK
+        run: nsh package --target android --icon assets/icon.png
+      - name: Collect APK
+        run: |
+          mkdir -p dist
+          find .nsh/out -name '*.apk' -print -exec cp {} dist/WeHealth.apk \;
+          test -f dist/WeHealth.apk
+          ls -l dist/WeHealth.apk
+      - name: Publish APK to spine release
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+          SOURCE_TAG: ${{ steps.source.outputs.tag }}
+          SOURCE_SHA: ${{ steps.source.outputs.sha }}
+        run: |
+          repository="0xfe10/spine"
+          if gh release view "$SOURCE_TAG" --repo "$repository" >/dev/null 2>&1; then
+            draft=$(gh release view "$SOURCE_TAG" --repo "$repository" --json isDraft --jq .isDraft)
+            if [[ "$draft" != true ]]; then
+              echo "Refusing to overwrite an already published release ($SOURCE_TAG)." >&2
+              exit 1
+            fi
+          else
+            gh release create "$SOURCE_TAG" --repo "$repository" --draft --verify-tag --target "$SOURCE_SHA" --title "$SOURCE_TAG" --generate-notes
+          fi
+          gh release upload "$SOURCE_TAG" --repo "$repository" dist/WeHealth.apk --clobber
+          gh release edit "$SOURCE_TAG" --repo "$repository" --draft=false
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: WeHealth-apk
+          path: dist/WeHealth.apk
+          if-no-files-found: error
+          retention-days: 14
