@@ -3,9 +3,9 @@ source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
   sha: "b25a7a4dae892d99797b5a2878632e3992a00521"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 51607977179
+  ref_type: "tag"
+  ref_name: "v0.2.0"
+  run_id: 51607984178
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "Add We Health v0.2.0 training cues, reminders, history, and stats."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T14:48:00Z"
+  created_at: "2026-12-24T14:48:20Z"
