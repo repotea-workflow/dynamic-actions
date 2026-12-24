@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "79711e1e0108793502b41d537313639df1d7a2e1"
-  ref_type: "tag"
-  ref_name: "v0.2.3"
-  run_id: 51628449798
+  sha: "3ec8d483b860f09778236d856bd6e5f06252fc7d"
+  ref_type: "branch"
+  ref_name: "agt/custom-cue-sounds-95a1"
+  run_id: 51630888019
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Add custom training mode with adjustable exercise time, rest, and sets."
+  message: "Add selectable custom-mode countdown, start, rest, and end cue sounds."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T16:50:50Z"
+  created_at: "2026-12-24T17:05:45Z"
