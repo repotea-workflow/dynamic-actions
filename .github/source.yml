@@ -3,9 +3,9 @@ source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
   sha: "6669d4cf25ed97e1e38ab3176043208a7e3ae800"
-  ref_type: "tag"
-  ref_name: "v0.2.1"
-  run_id: 51614745564
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 51619335294
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "Keep emergency-stop progress so continue resumes the countdown."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T15:28:12Z"
+  created_at: "2026-12-24T15:55:22Z"
