@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "6669d4cf25ed97e1e38ab3176043208a7e3ae800"
+  sha: "71b53af730d6d6260dc1566515e4804f6f808e3a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51619335294
+  ref_name: "agt/voice-cues-95a1"
+  run_id: 51624716566
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Keep emergency-stop progress so continue resumes the countdown."
+  message: "Start spoken countdown at 5 seconds and announce rest and pose transitions."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T15:55:22Z"
+  created_at: "2026-12-24T16:27:41Z"
