@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "592ea967f546741fc32ee269645cc40f93b1f841"
-  ref_type: "tag"
-  ref_name: "v0.2.5"
-  run_id: 51634315985
+  sha: "b7552fa1eee646d2f0da2547bdf3df05e9b410fa"
+  ref_type: "branch"
+  ref_name: "agt/wehealth-v026-fixes-eefb"
+  run_id: 51828426761
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Add daily exercise goals, check-in marks, and progress rings."
+  message: "Fix We Health cues, clip playback, custom start, and early-stop set credit.\n\nRemove the five-second interval beat, keep prerecorded clips alive through playback, stop the settings effect loop that delayed custom set changes, start custom sessions with a five-second lead-in, skip the end cue between phases, and count completed sets when a session stops early."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-24T17:28:05Z"
+  created_at: "2026-12-25T18:21:46Z"
