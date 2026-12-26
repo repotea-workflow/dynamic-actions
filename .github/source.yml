@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "61744354b30dcf054115a821424e3d4c2278cec5"
+  sha: "89b7c097837733e736315781a2b1980b98b5c428"
   ref_type: "branch"
-  ref_name: "chore/retire-status-receiver"
-  run_id: 51980715611
+  ref_name: "main"
+  run_id: 51983456174
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): retire the source status report receiver"
+  message: "chore(ci): retire the source status report receiver (#523)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T17:12:38Z"
+  created_at: "2026-12-26T17:35:34Z"
