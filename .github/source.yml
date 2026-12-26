@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "36664fea358849e04adaa3aa749434f0ba911f62"
+  sha: "dc8dfad950783902444c6a9ff59d036e81778210"
   ref_type: "branch"
-  ref_name: "agt/spine-wehealth-signing-80d6"
-  run_id: 51974713050
+  ref_name: "agt/github-gh-cli-rule-80d6"
+  run_id: 51979987900
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(android): sign We Health APKs with a pinned release key\n\nnsh package defaults to a debug keystore that each CI runner creates\nfresh, so successive APKs cannot update an installed copy. Decode the\nWe Health keystore from dynamic-actions secrets and pass it to both the\nAPK and release builds."
+  message: "docs: record the gh CLI GitHub operations rule\n\nLater Cursor cloud agents load AGENTS.md from the cloned repository.\nRecord that GitHub operations use gh and git as 0xfe10."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T16:22:53Z"
+  created_at: "2026-12-26T17:06:42Z"
