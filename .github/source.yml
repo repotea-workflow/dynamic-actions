@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "dc8dfad950783902444c6a9ff59d036e81778210"
+  sha: "55b9881abc4553b3a73a82f2699ddecb93779e09"
   ref_type: "branch"
-  ref_name: "agt/github-gh-cli-rule-80d6"
-  run_id: 51979987900
+  ref_name: "main"
+  run_id: 51980296184
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs: record the gh CLI GitHub operations rule\n\nLater Cursor cloud agents load AGENTS.md from the cloned repository.\nRecord that GitHub operations use gh and git as 0xfe10."
+  message: "Merge pull request #3 from 0xfe10/agt/github-gh-cli-rule-80d6\n\ndocs: record the gh CLI GitHub operations rule"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T17:06:42Z"
+  created_at: "2026-12-26T17:09:15Z"
