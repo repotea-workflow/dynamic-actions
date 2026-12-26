@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "2abf40e68056dce21d53c3042484883b4f1bd5ba"
+  sha: "14c45f0168542f63a1a5f608ea86b33c1b742a8b"
   ref_type: "branch"
-  ref_name: "agt/release-publish-idempotent-4d18"
-  run_id: 51973895368
+  ref_name: "main"
+  run_id: 51974379070
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Treat an already published We Health release as a successful publish.\n\nThe tag release job failed on v0.2.6 because the release and WeHealth.apk were already published. Keep the published APK unchanged, and still refuse to modify a published release that is missing the asset."
+  message: "Merge pull request #1 from 0xfe10/agt/release-publish-idempotent-4d18\n\nfix(release): accept an already published We Health APK"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T16:16:14Z"
+  created_at: "2026-12-26T16:20:30Z"
