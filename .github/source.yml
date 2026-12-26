@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "b7552fa1eee646d2f0da2547bdf3df05e9b410fa"
-  ref_type: "tag"
-  ref_name: "v0.2.6"
-  run_id: 51828443639
+  sha: "2abf40e68056dce21d53c3042484883b4f1bd5ba"
+  ref_type: "branch"
+  ref_name: "agt/release-publish-idempotent-4d18"
+  run_id: 51973895368
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Fix We Health cues, clip playback, custom start, and early-stop set credit.\n\nRemove the five-second interval beat, keep prerecorded clips alive through playback, stop the settings effect loop that delayed custom set changes, start custom sessions with a five-second lead-in, skip the end cue between phases, and count completed sets when a session stops early."
+  message: "Treat an already published We Health release as a successful publish.\n\nThe tag release job failed on v0.2.6 because the release and WeHealth.apk were already published. Keep the published APK unchanged, and still refuse to modify a published release that is missing the asset."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-25T18:22:05Z"
+  created_at: "2026-12-26T16:16:14Z"

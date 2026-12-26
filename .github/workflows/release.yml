@@ -69,16 +69,27 @@ jobs:
           SOURCE_SHA: ${{ steps.source.outputs.sha }}
         run: |
           repository="0xfe10/spine"
+          asset="WeHealth.apk"
+          tag_sha=$(gh api "repos/${repository}/commits/${SOURCE_TAG}" --jq .sha)
+          if [[ "$tag_sha" != "$SOURCE_SHA" ]]; then
+            echo "Tag $SOURCE_TAG points at $tag_sha, expected $SOURCE_SHA." >&2
+            exit 1
+          fi
           if gh release view "$SOURCE_TAG" --repo "$repository" >/dev/null 2>&1; then
             draft=$(gh release view "$SOURCE_TAG" --repo "$repository" --json isDraft --jq .isDraft)
             if [[ "$draft" != true ]]; then
-              echo "Refusing to overwrite an already published release ($SOURCE_TAG)." >&2
+              has_asset=$(gh release view "$SOURCE_TAG" --repo "$repository" --json assets --jq '[.assets[].name] | index("WeHealth.apk") != null')
+              if [[ "$has_asset" == true ]]; then
+                echo "Release $SOURCE_TAG is already published with $asset. Leaving the published release unchanged."
+                exit 0
+              fi
+              echo "Published release $SOURCE_TAG is missing $asset. Refusing to modify a published release." >&2
               exit 1
             fi
           else
             gh release create "$SOURCE_TAG" --repo "$repository" --draft --verify-tag --target "$SOURCE_SHA" --title "$SOURCE_TAG" --generate-notes
           fi
-          gh release upload "$SOURCE_TAG" --repo "$repository" dist/WeHealth.apk --clobber
+          gh release upload "$SOURCE_TAG" --repo "$repository" "dist/${asset}" --clobber
           gh release edit "$SOURCE_TAG" --repo "$repository" --draft=false
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
