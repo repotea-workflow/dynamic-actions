@@ -1,1 +1,1 @@
-chore(ci): remove the obsolete status report workflow path
+chore(ci): remove the obsolete status report workflow path (#14)
