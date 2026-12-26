@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "14c45f0168542f63a1a5f608ea86b33c1b742a8b"
+  sha: "36664fea358849e04adaa3aa749434f0ba911f62"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51974379070
+  ref_name: "agt/spine-wehealth-signing-80d6"
+  run_id: 51974713050
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge pull request #1 from 0xfe10/agt/release-publish-idempotent-4d18\n\nfix(release): accept an already published We Health APK"
+  message: "fix(android): sign We Health APKs with a pinned release key\n\nnsh package defaults to a debug keystore that each CI runner creates\nfresh, so successive APKs cannot update an installed copy. Decode the\nWe Health keystore from dynamic-actions secrets and pass it to both the\nAPK and release builds."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T16:20:30Z"
+  created_at: "2026-12-26T16:22:53Z"

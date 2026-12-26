@@ -44,14 +44,21 @@ jobs:
         run: nsh check
       - name: Test
         run: nsh test
+      - name: Prepare We Health signing key
+        env:
+          WEHEALTH_JKS: ${{ secrets.WEHEALTH_JKS }}
+          WEHEALTH_KEY_ALIAS: ${{ secrets.WEHEALTH_KEY_ALIAS }}
+          WEHEALTH_STORE_PASSWORD: ${{ secrets.WEHEALTH_STORE_PASSWORD }}
+        run: bash scripts/prepare-wehealth-sign.sh
       - name: Package Android APK
-        run: nsh package --target android --icon assets/icon.png
+        run: nsh package --target android --icon assets/icon.png --keystore "$WEHEALTH_KEYSTORE" --key-alias "$WEHEALTH_KEY_ALIAS"
       - name: Collect APK
         run: |
           mkdir -p dist
           find .nsh/out -name '*.apk' -print -exec cp {} dist/WeHealth.apk \;
           test -f dist/WeHealth.apk
           ls -l dist/WeHealth.apk
+          bash scripts/apk-cert-sha256.sh dist/WeHealth.apk
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: WeHealth-apk

@@ -54,14 +54,21 @@ jobs:
         run: nsh check
       - name: Test
         run: nsh test
+      - name: Prepare We Health signing key
+        env:
+          WEHEALTH_JKS: ${{ secrets.WEHEALTH_JKS }}
+          WEHEALTH_KEY_ALIAS: ${{ secrets.WEHEALTH_KEY_ALIAS }}
+          WEHEALTH_STORE_PASSWORD: ${{ secrets.WEHEALTH_STORE_PASSWORD }}
+        run: bash scripts/prepare-wehealth-sign.sh
       - name: Package Android APK
-        run: nsh package --target android --icon assets/icon.png
+        run: nsh package --target android --icon assets/icon.png --keystore "$WEHEALTH_KEYSTORE" --key-alias "$WEHEALTH_KEY_ALIAS"
       - name: Collect APK
         run: |
           mkdir -p dist
           find .nsh/out -name '*.apk' -print -exec cp {} dist/WeHealth.apk \;
           test -f dist/WeHealth.apk
           ls -l dist/WeHealth.apk
+          bash scripts/apk-cert-sha256.sh dist/WeHealth.apk
       - name: Publish APK to spine release
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
