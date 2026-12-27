@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/workbot",
     "repository_id": 1422856046,
-    "sha": "3ad83d12cc2d03c84df4e6ff4b46582d69b26916",
+    "sha": "cb5e353021c3337dbd1b7ba3ee39f75bafb5401c",
     "ref_type": "branch",
-    "ref_name": "ao/remove-dispatch-status-3/remove-dynamic-dispatch-status",
-    "run_id": 52074527605,
+    "ref_name": "main",
+    "run_id": 52075191760,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },

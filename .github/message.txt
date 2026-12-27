@@ -1,1 +1,1 @@
-chore(ci): remove dynamic dispatch status workflow
+chore(ci): remove dynamic dispatch status workflow (#27)
