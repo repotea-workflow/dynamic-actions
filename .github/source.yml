@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "0337e4e37582982a79dc8fb7232e1feb17cf1dbd"
+  sha: "be7eb4e21cc93f25de7c52679d1b40e4c756f23a"
   ref_type: "branch"
-  ref_name: "ao/omsj-rust-spec/docs-omsj-rust-spec"
-  run_id: 52132973906
+  ref_name: "ao/omsj-golden-harness/phase-one"
+  run_id: 52133634998
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(omsj): freeze Rust API compatibility and worker contracts"
+  message: "test(omsj): compare Java and Rust against isolated v4 golden fixtures"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T15:50:40Z"
+  created_at: "2026-12-27T15:56:37Z"
