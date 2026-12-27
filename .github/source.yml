@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "07933a73b026bf79dda6dc036e0debc92ae223c9"
+  sha: "3f65e22918f63fe4cc9fc5e9dfc251416bd96eb2"
   ref_type: "branch"
-  ref_name: "ao/omsj-rust-spec/docs-omsj-rust-spec"
-  run_id: 52133995992
+  ref_name: "main"
+  run_id: 52134693115
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(omsj): preserve observed config, not-found and SQL behavior"
+  message: "docs(omsj): freeze Rust API compatibility and worker contracts (#423)\n\nFixes #396. Preserve Java behavior for #403, including the observed configuration, HTTP status and PostgreSQL exceptions."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T15:59:10Z"
+  created_at: "2026-12-27T16:04:31Z"
