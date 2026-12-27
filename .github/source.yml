@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "661861dd7fb710a9a266fc9132d1d69ed785f56a"
+  sha: "3b327ab6201e3a0846090799c439ed466e8bc1f1"
   ref_type: "branch"
-  ref_name: "ao/dispatch-status-removal/remove-dynamic-dispatch-status"
-  run_id: 52074468642
+  ref_name: "main"
+  run_id: 52076776430
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): remove dynamic dispatch status finalizer"
+  message: "chore(ci): remove dynamic dispatch status finalizer (#524)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T07:21:56Z"
+  created_at: "2026-12-27T07:44:24Z"
