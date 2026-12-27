@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "8a09341495742f433a49af01fd2e9415811fdecc"
+  sha: "3d10179020e8a8273264a72757bf5aa78be74e49"
   ref_type: "branch"
-  ref_name: "feat/omsj-rust-foundation"
-  run_id: 52138181675
+  ref_name: "ao/repotea-182-docs-omsk-v4"
+  run_id: 52138259549
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): bind signup writes to the original Snowflake lease session"
+  message: "docs(omsk): specify shared deployment settings and request aliases"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T16:32:35Z"
+  created_at: "2026-12-27T16:33:05Z"
