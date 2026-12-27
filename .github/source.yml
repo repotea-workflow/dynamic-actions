@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pubox"
   repository_id: 1456109276
-  sha: "f180b62b1c99b76b6f8ba213b0842accca2b6e58"
+  sha: "36b19dd7191d5f68470c92faa597e04752ea53cf"
   ref_type: "branch"
-  ref_name: "ao/remove-dispatch-status-2/fix-clippy-listing-job"
-  run_id: 52075495550
+  ref_name: "main"
+  run_id: 52076365773
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(engine): avoid needless borrow when mapping the listing icon"
+  message: "fix(engine): avoid needless borrow when mapping the listing icon (#106)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T07:31:51Z"
+  created_at: "2026-12-27T07:40:28Z"
