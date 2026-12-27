@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "9c19083cacdc685da65139c8efa107cec2a1d8f8"
+  sha: "42dd8318c979b96c2509e487e6bba38d6495b98c"
   ref_type: "branch"
-  ref_name: "ao/omsj-waybills/feat/omsj-phase2d-waybill-3rd"
-  run_id: 52153983990
+  ref_name: "main"
+  run_id: 52154759603
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): reject invalid carrier maps and preserve Java mark splitting"
+  message: "feat(omsj): port waybill operations and synchronous third-party ZTO orders (#460)\n\nCloses #401. Completes Phase 2d of #403, retaining the Java compatibility behavior including #415, #422, #459 and #464."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T18:40:47Z"
+  created_at: "2026-12-27T18:47:21Z"
