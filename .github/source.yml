@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "88e8b9eb81d0f01d9f8340ac8eb6016a3d3c7a7a"
+  sha: "ce2587cac9fc5f3bcb9fc27f0b8d622c735eff39"
   ref_type: "branch"
-  ref_name: "ao/omsj-golden-harness/phase-one"
-  run_id: 52134711756
+  ref_name: "main"
+  run_id: 52135471968
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsj): retain JSON types and assert repeated filters and page offsets"
+  message: "test(omsj): add v4 golden differential harness and Java self-parity baseline (#440)\n\nFixes #397. Phase 1 of #403: 70 fixtures across 38 routes, isolated PostgreSQL v4 snapshots and local ZTO recorders."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T16:04:44Z"
+  created_at: "2026-12-27T16:11:07Z"
