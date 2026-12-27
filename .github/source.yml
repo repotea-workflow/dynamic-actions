@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "2feb2851c7524aed076dbdde9ccd294bd274d4d2"
+  sha: "0337e4e37582982a79dc8fb7232e1feb17cf1dbd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52110135814
+  ref_name: "ao/omsj-rust-spec/docs-omsj-rust-spec"
+  run_id: 52132973906
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): add standalone Java 8 partner SDK (#391)\n\nAdd the JDK-only partner client, ID photo workflow, order and tracking operations, documentation and mock HTTP tests."
+  message: "docs(omsj): freeze Rust API compatibility and worker contracts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T12:42:12Z"
+  created_at: "2026-12-27T15:50:40Z"
