@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pubox"
   repository_id: 1456109276
-  sha: "36b19dd7191d5f68470c92faa597e04752ea53cf"
+  sha: "f658bd1c0ed3cc32c5189ab20901bed50ec6e8de"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52076365773
+  ref_name: "ao/remove-dispatch-status-2/remove-dynamic-dispatch-status"
+  run_id: 52076376364
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(engine): avoid needless borrow when mapping the listing icon (#106)"
+  message: "chore(ci): sync main after the Clippy fix"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T07:40:28Z"
+  created_at: "2026-12-27T07:40:31Z"
