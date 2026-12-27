@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "2de3725572f0a638ec55674da13403c60558f6d9"
+  sha: "c47eae9b6007a19a4850b894b273042f7da75ed1"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2d"
-  run_id: 52169919490
+  run_id: 52172880998
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port Phase 2d warehouse and inventory controllers"
+  message: "fix(omsk): match logistics binding, tax metadata and missing product logs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T20:53:26Z"
+  created_at: "2026-12-27T21:18:03Z"
