@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "42dd8318c979b96c2509e487e6bba38d6495b98c"
+  sha: "c85a79f9567b4ed14bd90de1c3c7136f0905dbd8"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52154759603
+  ref_name: "ao/omsk-rust-port/phase2b-outlets-apps"
+  run_id: 52154995225
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsj): port waybill operations and synchronous third-party ZTO orders (#460)\n\nCloses #401. Completes Phase 2d of #403, retaining the Java compatibility behavior including #415, #422, #459 and #464."
+  message: "feat(omsk): port Phase 2b outlets, addresses, areas, quotes and apps"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T18:47:21Z"
+  created_at: "2026-12-27T18:49:15Z"
