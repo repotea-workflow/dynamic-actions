@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "33dfd240c7ea675e4554731f7cc65b21b00b756b"
+  sha: "63f2b46f559716dc22719db37ef021df2aba4177"
   ref_type: "branch"
-  ref_name: "feat/omsk-v4-rust-scaffold"
-  run_id: 52141132461
+  ref_name: "ao/omsj-endpoints/phase2b"
+  run_id: 52141476702
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): preserve servlet form auth and controller errors across v4 routes"
+  message: "feat(omsj): port management and reporting endpoints with Java parity"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T16:56:30Z"
+  created_at: "2026-12-27T16:59:29Z"
