@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/centralis"
   repository_id: 1306519839
-  sha: "cc0cdd39f2ffabec7aca550ee4f807944891f2fb"
+  sha: "feab76494963f062094decfcbdf0a1e63c57ea27"
   ref_type: "branch"
-  ref_name: "chore/remove-dynamic-dispatch-status"
-  run_id: 52074595165
+  ref_name: "main"
+  run_id: 52075490868
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): remove dynamic dispatch status workflow"
+  message: "chore(ci): remove dynamic dispatch status workflow (#14)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-27T07:23:07Z"
+  created_at: "2026-12-27T07:31:53Z"
