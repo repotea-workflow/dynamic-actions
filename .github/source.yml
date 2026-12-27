@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "844a77f1207eb961687bebaeceaa88332994496e"
+  sha: "449e61cca4b9fadea984a7a70642de290e54fed6"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2f"
-  run_id: 52186270384
+  run_id: 52187009029
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match product tax binding, duplicate rejection and failed edit commits"
+  message: "fix(omsk): format duplicate tax values using Java double notation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T23:12:00Z"
+  created_at: "2026-12-27T23:18:16Z"
