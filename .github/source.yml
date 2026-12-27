@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "71d8a3ba60574ab569b16993b1ad3dcfb73cc166"
+  sha: "2feb2851c7524aed076dbdde9ccd294bd274d4d2"
   ref_type: "branch"
-  ref_name: "feat/omsk-partner-java-sdk"
-  run_id: 52109534960
+  ref_name: "main"
+  run_id: 52110135814
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): redact UPYUN signatures echoed without the authorization prefix"
+  message: "feat(omsk): add standalone Java 8 partner SDK (#391)\n\nAdd the JDK-only partner client, ID photo workflow, order and tracking operations, documentation and mock HTTP tests."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T12:36:55Z"
+  created_at: "2026-12-27T12:42:12Z"
