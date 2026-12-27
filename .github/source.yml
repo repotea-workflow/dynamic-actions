@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "cc23d715b901bf27f99558ad411bb4ca4d15b831"
+  sha: "53aa6a958eb919f1040cfca1dc7a9d9c72e82576"
   ref_type: "branch"
   ref_name: "feat/omsj-rust-foundation"
-  run_id: 52136432462
+  run_id: 52137492258
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsj): add Rust foundation runtime and compatibility routes"
+  message: "refactor(omsj): isolate runtime behind unified CLI and reserve Snowflake nodes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T16:18:20Z"
+  created_at: "2026-12-27T16:27:07Z"
