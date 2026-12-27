@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "c85a79f9567b4ed14bd90de1c3c7136f0905dbd8"
+  sha: "e634d7d397bdd33cb37210231a3812030e0d2663"
   ref_type: "branch"
-  ref_name: "ao/omsk-rust-port/phase2b-outlets-apps"
-  run_id: 52154995225
+  ref_name: "ao/omsj-ci-docker"
+  run_id: 52156706444
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port Phase 2b outlets, addresses, areas, quotes and apps"
+  message: "feat(ztoms): package and check the unified v4 Rust API"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T18:49:15Z"
+  created_at: "2026-12-27T19:03:35Z"
