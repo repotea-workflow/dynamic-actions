@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "63f2b46f559716dc22719db37ef021df2aba4177"
+  sha: "d47cfd9a83ab0a3151f4e801f0777f54a4ea60d4"
   ref_type: "branch"
-  ref_name: "ao/omsj-endpoints/phase2b"
-  run_id: 52141476702
+  ref_name: "main"
+  run_id: 52141864978
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsj): port management and reporting endpoints with Java parity"
+  message: "feat(omsk): scaffold v4 serve mode and refresh differential fixtures (#450)\n\nCloses #431. Part of #439 and #447."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T16:59:29Z"
+  created_at: "2026-12-27T17:02:34Z"
