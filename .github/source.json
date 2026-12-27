@@ -3,10 +3,10 @@
   "source": {
     "repository": "0xfe10/weauto",
     "repository_id": 1432097120,
-    "sha": "3165af43bf57510f0cc03baf181c12def7e5232d",
+    "sha": "80a2c7b2e32181fd519d1a1a37697ba2d1df76c7",
     "ref_type": "branch",
-    "ref_name": "chore/remove-dynamic-dispatch-status",
-    "run_id": 52075569456,
+    "ref_name": "main",
+    "run_id": 52077567874,
     "run_attempt": 1,
     "workflow": ".github/workflows/trigger-branch.yml"
   },
