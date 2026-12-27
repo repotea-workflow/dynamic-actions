@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f93d2b9d7094df9d7a5ca00a9994cc17ad5487e2"
+  sha: "566f0db4cf67b9b0dfc2e93f4797d8bdcd00aa91"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52158780899
+  ref_name: "feat/omsk-phase2c"
+  run_id: 52162009975
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port Phase 2b outlets, addresses, areas, quotes and apps (#467)\n\n* feat(omsk): port Phase 2b outlets, addresses, areas, quotes and apps\n\n* fix(omsk): preserve ordered binding, outlet scope and quote cardinality"
+  message: "feat(omsk): port Phase 2c billing, payment and statistics routes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T19:20:24Z"
+  created_at: "2026-12-27T19:47:11Z"
