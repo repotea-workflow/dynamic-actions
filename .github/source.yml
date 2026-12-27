@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "3d10179020e8a8273264a72757bf5aa78be74e49"
+  sha: "1937e3af2c5a75bf4f559cf0403e9828ffd30114"
   ref_type: "branch"
-  ref_name: "ao/repotea-182-docs-omsk-v4"
-  run_id: 52138259549
+  ref_name: "main"
+  run_id: 52139038844
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(omsk): specify shared deployment settings and request aliases"
+  message: "docs(omsk): freeze Java v4 compatibility and worker contracts (#448)\n\nFixes #430. Document the v4 HTTP, SQL, worker and integration contracts for #439 with the shared runtime packaging in #447."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T16:33:05Z"
+  created_at: "2026-12-27T16:39:20Z"
