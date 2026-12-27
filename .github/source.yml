@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "66bed5d415e439d434e74fe52c048bda962351a3"
-  ref_type: "branch"
-  ref_name: "ao/omsk-rust-port/phase2b-outlets-apps"
-  run_id: 52157954208
+  sha: "9f7f265457c59ceb12bafe777c7db5e4c1a1beec"
+  ref_type: "tag"
+  ref_name: "v0.0.161"
+  run_id: 52158295139
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): preserve ordered binding, outlet scope and quote cardinality"
+  message: "feat(ztoms): package and check the unified v4 Rust API (#468)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T19:13:25Z"
+  created_at: "2026-12-27T19:16:10Z"

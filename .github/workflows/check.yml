@@ -6,6 +6,41 @@ on:
       - "**"
 
 jobs:
+  backend-rust:
+    name: "[ztoms] Check Rust API"
+    runs-on: ubuntu-latest
+    env:
+      CARGO_BUILD_JOBS: 4
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: repotea-workspace/ztoms
+          token: "${{ secrets.GH_TOKEN_0XFE10 }}"
+
+      - name: Check Rust workspace
+        working-directory: backend/rust
+        run: |
+          cargo fmt --check
+          cargo clippy --workspace --all-targets -- -D warnings
+          cargo test --workspace --locked
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build unified API image
+        uses: docker/build-push-action@v6
+        with:
+          push: false
+          context: .
+          file: docker/ztoms-api-v4.Dockerfile
+          platforms: linux/amd64
+          provenance: false
+
   backend-java:
     name: "[omsk] Check Backend"
     runs-on: ubuntu-latest
