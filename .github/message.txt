@@ -1,1 +1,1 @@
-chore(ci): remove the obsolete dynamic dispatch finalizer
+chore(ci): remove the obsolete dynamic dispatch finalizer (#15)
