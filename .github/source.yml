@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "7b2037848910b5a3373bce2b23fcb411a63de0a1"
+  sha: "2a59dea98654196ba0c29138adc6f67b57097a4f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 51982343644
+  ref_name: "ao/repotea-166-remove-dynamic-dispatch-status"
+  run_id: 52074491587
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): retire the source status report receiver (#389)"
+  message: "chore(ci): remove dynamic dispatch status finalizer"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-26T17:26:14Z"
+  created_at: "2026-12-27T07:22:15Z"
