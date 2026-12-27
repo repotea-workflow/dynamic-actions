@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pubox"
   repository_id: 1456109276
-  sha: "f658bd1c0ed3cc32c5189ab20901bed50ec6e8de"
+  sha: "c9f286dbde8ce892b7f05a34b1b5af3a543bde79"
   ref_type: "branch"
-  ref_name: "ao/remove-dispatch-status-2/remove-dynamic-dispatch-status"
-  run_id: 52076376364
+  ref_name: "main"
+  run_id: 52077095076
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): sync main after the Clippy fix"
+  message: "chore(ci): remove dynamic dispatch status workflow (#105)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T07:40:31Z"
+  created_at: "2026-12-27T07:47:23Z"
