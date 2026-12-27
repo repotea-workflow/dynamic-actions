@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "47b55b9c47595a00e9bc55d1e1cc450063101d17"
+  sha: "2de3725572f0a638ec55674da13403c60558f6d9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52166060246
+  ref_name: "ao/omsk-phase2d"
+  run_id: 52169919490
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port Phase 2c finance, billing, payments and statistics (#472)\n\n* feat(omsk): port Phase 2c billing, payment and statistics routes\n\n* fix(omsk): match Spring indexed filters and Java billing number behavior\n\n* fix(omsk): round hexadecimal doubles and preserve indexed billflow lists"
+  message: "feat(omsk): port Phase 2d warehouse and inventory controllers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T20:21:06Z"
+  created_at: "2026-12-27T20:53:26Z"
