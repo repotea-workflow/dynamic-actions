@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "8f1e31489e35be784f4d9037741cebd74d89534c"
+  sha: "4d958555f2492396c7af2c933ae2368bc287eb27"
   ref_type: "branch"
-  ref_name: "feat/omsk-phase2a-auth-rbac"
-  run_id: 52148369123
+  ref_name: "main"
+  run_id: 52148876654
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): reject malformed node trees and preserve WeChat error details"
+  message: "feat(omsj): port order management, batch search and file tasks (#458)\n\nCloses #400. Part of #403. Preserve Java order validation, SQL and worker handoff behavior in the unified OMS-J API."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T17:55:27Z"
+  created_at: "2026-12-27T17:59:43Z"
