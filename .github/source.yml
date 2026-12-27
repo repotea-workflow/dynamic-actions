@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d6e1f4bf4156281b63411355078d323ef969390d"
+  sha: "ad5e61c2c46b705c5eefe0373c5e15a62b20d072"
   ref_type: "branch"
   ref_name: "feat/omsk-phase2c"
-  run_id: 52163916323
+  run_id: 52165293500
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match Spring indexed filters and Java billing number behavior"
+  message: "fix(omsk): round hexadecimal doubles and preserve indexed billflow lists"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T20:03:31Z"
+  created_at: "2026-12-27T20:14:41Z"
