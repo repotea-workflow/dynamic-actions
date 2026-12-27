@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d9f48fbdad1c2793d7972ee8173778e6a40ba13b"
+  sha: "844a77f1207eb961687bebaeceaa88332994496e"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2f"
-  run_id: 52184331065
+  run_id: 52186270384
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port Phase 2f product, trash, category and tax controllers"
+  message: "fix(omsk): match product tax binding, duplicate rejection and failed edit commits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T22:55:26Z"
+  created_at: "2026-12-27T23:12:00Z"
