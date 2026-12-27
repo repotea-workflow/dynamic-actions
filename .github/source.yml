@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pubox"
   repository_id: 1456109276
-  sha: "1ea9310b4afbb84209f54180a27f0565897701a6"
+  sha: "4a7f083e702f0c7270dacdf2a0ffeb5fa433dc2e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 46583763639
+  ref_name: "ao/remove-dispatch-status-2/remove-dynamic-dispatch-status"
+  run_id: 52074493699
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(xiaomi): send the documented keyWords field (#93)"
+  message: "chore(ci): remove dynamic dispatch status workflow"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-01T05:33:13Z"
+  created_at: "2026-12-27T07:22:32Z"
