@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "101973e9ae790f1c8a460d2feb300c17f057477b"
+  sha: "ef13690dc798b4ca3f38c6932bce04c00c984d6e"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2e"
-  run_id: 52178001156
+  run_id: 52180549567
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port Phase 2e order, aviation order and trace controllers"
+  message: "fix(omsk): validate nested order fields and preserve carrier failure diagnostics"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T22:01:35Z"
+  created_at: "2026-12-27T22:22:34Z"
