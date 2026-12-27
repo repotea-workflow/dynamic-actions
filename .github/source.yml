@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "d22367ccf323c275123c34026bf0f46744c1f25e"
+  sha: "e8547d41061693dcc752006784fcfd41a7c21b34"
   ref_type: "branch"
-  ref_name: "chore/remove-dynamic-dispatch-status"
-  run_id: 52075372415
+  ref_name: "main"
+  run_id: 52075822997
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): remove the dynamic dispatch status workflow"
+  message: "chore(ci): remove the dynamic dispatch status workflow (#4)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-27T07:30:46Z"
+  created_at: "2026-12-27T07:35:10Z"
