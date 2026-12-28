@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "408773ed7813db6dffdf22e1ec4f5fdbfbe56558"
+  sha: "481627059d46a2838b978d036f6eb271dc8bf684"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52243635696
+  ref_name: "ao/omsk-parity/fix-498"
+  run_id: 52244913600
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): match Java carrier, binding and error behavior under PG17 (#504)\n\n* fix(omsj): match Java carrier, binding and error behavior under PG17\n\n* fix(omsj): retain oversized carrier IDs and bound Jackson previews"
+  message: "fix(omsk): match Java binding, billing and logistics behavior on PG17"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T06:57:22Z"
+  created_at: "2026-12-28T07:06:31Z"
