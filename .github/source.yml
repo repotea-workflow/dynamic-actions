@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "bd77f61a720252e7b9249d3419477b48efbaabc5"
+  sha: "f2340f719138ec845a039377264f21625899efe3"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52237005113
+  ref_name: "ao/omsj-parity/fix-498"
+  run_id: 52240223137
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): match JJWT 0.9.1 Base64 key decoding (#499)\n\n* fix(omsj): match JJWT 0.9.1 Base64 key decoding\n\n* fix(omsj): reproduce JAXB quartet padding and output limits"
+  message: "fix(omsj): match Java carrier, binding and error behavior under PG17"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T06:08:56Z"
+  created_at: "2026-12-28T06:33:19Z"
