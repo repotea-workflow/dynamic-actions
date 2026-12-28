@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "8c37331fdfc08fa43244374f673a704d3535b8a9"
+  sha: "94cfbf7602dce864d9a059255c1e226db077fd0e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52268014579
+  ref_name: "ao/repotea-240-omsk-round2"
+  run_id: 52268568076
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): match Java carrier flags, transaction isolation and order inputs (#527)\n\n* fix(omsj): match Java carrier flags, transaction isolation and order inputs\n\n* fix(omsj): match Java carrier conversion errors and Jackson whitespace locations\n\n* fix(omsj): preserve carrier integer flags through Java long bounds checks"
+  message: "fix(omsk): align round-two HTTP, persistence and logistics behavior with Java"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T09:39:21Z"
+  created_at: "2026-12-28T09:43:04Z"
