@@ -1,3 +1,1 @@
-fix(xtask): stage the iOS device archive as libcolorocket.a (#17)
-
-Closes #16
+chore(release): bump version to 2.3.1
