@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "77bda9110710694cf5f82f0453e4ac431e3cc1ad"
+  sha: "b50dc21cb0611a1de69cc2028da23dd16bb561ed"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2h"
-  run_id: 52198206855
+  run_id: 52199750051
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port OSS tickets, ID card OCR, signed commitments and presigning"
+  message: "fix(omsk): match Spring text checks and OCR response conversion"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T00:54:00Z"
+  created_at: "2026-12-28T01:06:47Z"
