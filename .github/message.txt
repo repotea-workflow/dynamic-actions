@@ -1,1 +1,1 @@
-chore(ci): remove the obsolete dynamic dispatch finalizer (#15)
+fix(xtask): stage the iOS device archive as libcolorocket.a
