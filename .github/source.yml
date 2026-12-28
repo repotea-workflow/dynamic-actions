@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f2340f719138ec845a039377264f21625899efe3"
+  sha: "efc51811181aad769daab64dd4db413a92a0a3cd"
   ref_type: "branch"
   ref_name: "ao/omsj-parity/fix-498"
-  run_id: 52240223137
+  run_id: 52242772303
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): match Java carrier, binding and error behavior under PG17"
+  message: "fix(omsj): retain oversized carrier IDs and bound Jackson previews"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T06:33:19Z"
+  created_at: "2026-12-28T06:51:06Z"
