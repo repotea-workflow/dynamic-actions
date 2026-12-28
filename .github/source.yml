@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "c0e0cf1da7b72fcd2ab82d5490ead764fa4cae0c"
+  sha: "a8bdc515cbd43146f01f4a63210e8c5f85505884"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2i"
-  run_id: 52203935191
+  run_id: 52206222491
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port partner and legacy order, image and trace endpoints"
+  message: "fix(omsk): align partner binding, carrier conversion and rollback diagnostics"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T01:41:14Z"
+  created_at: "2026-12-28T02:00:57Z"
