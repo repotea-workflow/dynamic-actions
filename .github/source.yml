@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "2048ab3a39d20c9b78e935d8c4902b2d8e9ec43a"
+  sha: "5614c9dd66f9fdff02ee94d243564252d45020ab"
   ref_type: "branch"
-  ref_name: "ao/omsk-phase2i"
-  run_id: 52209552606
+  ref_name: "main"
+  run_id: 52210471786
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): preserve nested Jackson paths and null carrier rollback behavior"
+  message: "feat(omsk): port all seven partner and legacy endpoints (#494)\n\n* feat(omsk): port partner and legacy order, image and trace endpoints\n\n* fix(omsk): align partner binding, carrier conversion and rollback diagnostics\n\n* fix(omsk): match partner null configuration and truncated JSON diagnostics\n\n* fix(omsk): preserve nested Jackson paths and null carrier rollback behavior"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T02:27:29Z"
+  created_at: "2026-12-28T02:34:41Z"
