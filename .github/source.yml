@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "e5baca9d5b3247a6769fcaf599e036f8e2ef512b"
+  sha: "b34eca8f902f0bdc71037234bdbd62218e01d79b"
   ref_type: "branch"
   ref_name: "ao/omsk-phase3-e2e"
-  run_id: 52214569284
+  run_id: 52216757704
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align v4 form binding, pagination and HTTP errors with Java"
+  message: "fix(omsk): preserve mapper and binding exception behavior on reviewed routes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T03:08:29Z"
+  created_at: "2026-12-28T03:25:48Z"
