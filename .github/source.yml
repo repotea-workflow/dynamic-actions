@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d5c8851c486b6bbea434022ebd85b279a3646b4d"
+  sha: "10c3f25c3cb493cfeda5831307f4f7427f56a041"
   ref_type: "branch"
   ref_name: "ao/repotea-240-omsk-round2"
-  run_id: 52272066167
+  run_id: 52273119157
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk): compare keyword sorts and ISO field widths against Java on PG17"
+  message: "fix(omsk): reject space-padded month and day in trash date filters"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T10:04:51Z"
+  created_at: "2026-12-28T10:11:13Z"
