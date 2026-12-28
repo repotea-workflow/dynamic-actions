@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "69b90f0d54e1bce706d44242659e3986edc33a94"
+  sha: "001fb08463a8c05ca8405472901c2870399c2e60"
   ref_type: "branch"
   ref_name: "ao/repotea-239-omsj-parity"
-  run_id: 52265233295
+  run_id: 52266857426
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): match Java carrier conversion errors and Jackson whitespace locations"
+  message: "fix(omsj): preserve carrier integer flags through Java long bounds checks"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T09:22:26Z"
+  created_at: "2026-12-28T09:32:36Z"
