@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "87e6d841ede3d648517cdb123cdcb8b41c9d556a"
+  sha: "461090a5e54692c6fa39a5f57ee10abc4e1284fb"
   ref_type: "branch"
-  ref_name: "ao/omsk-phase3-e2e"
-  run_id: 52219113016
+  ref_name: "main"
+  run_id: 52219825039
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match Java keyword sets and empty trace filters"
+  message: "fix(omsk): align v4 form binding, pagination and HTTP errors with Java (#497)\n\nPart of #438, #439, #447. Preserve Java keyword, sorting, binding and error behavior in the unified OMSK API and cover the reviewed paths with PostgreSQL differential tests."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T03:45:17Z"
+  created_at: "2026-12-28T03:51:12Z"
