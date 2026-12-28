@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "461090a5e54692c6fa39a5f57ee10abc4e1284fb"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 52219825039
+  ref_type: "tag"
+  ref_name: "v0.0.162"
+  run_id: 52220013499
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(omsk): align v4 form binding, pagination and HTTP errors with Java (#497)\n\nPart of #438, #439, #447. Preserve Java keyword, sorting, binding and error behavior in the unified OMSK API and cover the reviewed paths with PostgreSQL differential tests."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T03:51:12Z"
+  created_at: "2026-12-28T03:52:48Z"
