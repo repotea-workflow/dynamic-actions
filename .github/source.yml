@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "90f568ec3a811b1f5f4f45a066b9187e26ffe077"
+  sha: "bd77f61a720252e7b9249d3419477b48efbaabc5"
   ref_type: "branch"
-  ref_name: "ao/omsj-jjwt-base64"
-  run_id: 52236184742
+  ref_name: "main"
+  run_id: 52237005113
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsj): reproduce JAXB quartet padding and output limits"
+  message: "fix(omsj): match JJWT 0.9.1 Base64 key decoding (#499)\n\n* fix(omsj): match JJWT 0.9.1 Base64 key decoding\n\n* fix(omsj): reproduce JAXB quartet padding and output limits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T06:02:40Z"
+  created_at: "2026-12-28T06:08:56Z"
