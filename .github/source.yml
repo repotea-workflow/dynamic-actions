@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "24b392eee9d11fb75c59e7a4a59820df8865f415"
+  sha: "e2a0b8d89821ce1102d4323e5f3ebcfadd33faa9"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52274152220
+  ref_name: "ao/safe-logging/observability"
+  run_id: 52275983339
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align round-two HTTP, persistence and logistics behavior with Java (#528)\n\n* fix(omsk): align round-two HTTP, persistence and logistics behavior with Java\n\n* fix(omsk): isolate keyword joins and preserve ISO widths and OCR tokens\n\n* test(omsk): compare keyword sorts and ISO field widths against Java on PG17\n\n* fix(omsk): reject space-padded month and day in trash date filters"
+  message: "fix(ztoms-api): emit sanitized stdout events without changing HTTP responses"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T10:17:30Z"
+  created_at: "2026-12-28T10:29:28Z"
