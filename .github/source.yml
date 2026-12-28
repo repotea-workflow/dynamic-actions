@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "e2a0b8d89821ce1102d4323e5f3ebcfadd33faa9"
+  sha: "7a6380a21416019ccdb0fb44deada16f4f4703c8"
   ref_type: "branch"
-  ref_name: "ao/safe-logging/observability"
-  run_id: 52275983339
+  ref_name: "main"
+  run_id: 52278993919
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ztoms-api): emit sanitized stdout events without changing HTTP responses"
+  message: "fix(ztoms-api): emit sanitized stdout events without changing HTTP responses (#529)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T10:29:28Z"
+  created_at: "2026-12-28T10:47:56Z"
