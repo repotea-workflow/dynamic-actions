@@ -1,1 +1,3 @@
-fix(xtask): stage the iOS device archive as libcolorocket.a
+fix(xtask): stage the iOS device archive as libcolorocket.a (#17)
+
+Closes #16
