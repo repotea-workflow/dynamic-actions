@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "0a9dad08e92c873c697199319409e7e706741169"
+  sha: "77bda9110710694cf5f82f0453e4ac431e3cc1ad"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52195099756
+  ref_name: "ao/omsk-phase2h"
+  run_id: 52198206855
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port risk, deny, identity, print template and export task APIs (#490)\n\nCloses #433. Part of #439, #447."
+  message: "feat(omsk): port OSS tickets, ID card OCR, signed commitments and presigning"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T00:28:32Z"
+  created_at: "2026-12-28T00:54:00Z"
