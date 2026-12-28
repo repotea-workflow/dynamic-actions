@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "68dbf619de25d069b175b65fe423c4e5db5819e0"
+  sha: "38dd2b53271ec284775733adb779c67773e84569"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2g"
-  run_id: 52191939872
+  run_id: 52193707476
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): port Phase 2g risk, deny, identity, templates and task center"
+  message: "fix(omsk): match Java validation, integer binding, JSON BOM and customs wire numbers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T00:02:21Z"
+  created_at: "2026-12-28T00:17:10Z"
