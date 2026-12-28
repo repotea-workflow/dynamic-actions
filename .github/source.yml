@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f4a0e9ee1955fa6adf3f61aa1a2b6a0218d0ff87"
+  sha: "2048ab3a39d20c9b78e935d8c4902b2d8e9ec43a"
   ref_type: "branch"
   ref_name: "ao/omsk-phase2i"
-  run_id: 52208608650
+  run_id: 52209552606
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match partner null configuration and truncated JSON diagnostics"
+  message: "fix(omsk): preserve nested Jackson paths and null carrier rollback behavior"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T02:19:40Z"
+  created_at: "2026-12-28T02:27:29Z"
