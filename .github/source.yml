@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "461090a5e54692c6fa39a5f57ee10abc4e1284fb"
-  ref_type: "tag"
-  ref_name: "v0.0.162"
-  run_id: 52220013499
+  sha: "13edace7b12a9f2d47f3eaeff41c668455bf015f"
+  ref_type: "branch"
+  ref_name: "ao/omsj-jjwt-base64"
+  run_id: 52235058605
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align v4 form binding, pagination and HTTP errors with Java (#497)\n\nPart of #438, #439, #447. Preserve Java keyword, sorting, binding and error behavior in the unified OMSK API and cover the reviewed paths with PostgreSQL differential tests."
+  message: "fix(omsj): match JJWT 0.9.1 Base64 key decoding"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T03:52:48Z"
+  created_at: "2026-12-28T05:53:56Z"
