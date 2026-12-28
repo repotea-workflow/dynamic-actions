@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "c6eed722df374392ac4c0a12d6e1ca5b150bf78b"
+  sha: "bb3fea47c97dea3a1310a6dce7ca0b91413a1a31"
   ref_type: "branch"
-  ref_name: "ao/omsk-parity/fix-498"
-  run_id: 52248110453
+  ref_name: "main"
+  run_id: 52249088586
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): enforce WeChat cardinality and match joined sorts and JSON binding"
+  message: "fix(omsk): align v4 behavior with Java and extend PG17 differential tests (#505)\n\n* fix(omsk): match Java binding, billing and logistics behavior on PG17\n\n* fix(omsk): enforce WeChat cardinality and match joined sorts and JSON binding"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T07:29:03Z"
+  created_at: "2026-12-28T07:35:37Z"
