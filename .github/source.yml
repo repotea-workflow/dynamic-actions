@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "94cfbf7602dce864d9a059255c1e226db077fd0e"
+  sha: "f89f797fdd55dff0a3f564e40d36310701c33af5"
   ref_type: "branch"
   ref_name: "ao/repotea-240-omsk-round2"
-  run_id: 52268568076
+  run_id: 52270473974
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align round-two HTTP, persistence and logistics behavior with Java"
+  message: "fix(omsk): isolate keyword joins and preserve ISO widths and OCR tokens"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T09:43:04Z"
+  created_at: "2026-12-28T09:55:00Z"
