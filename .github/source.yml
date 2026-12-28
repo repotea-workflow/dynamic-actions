@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "8d2561e60a0a001ddc863b034171fedac5fb078b"
+  sha: "0a9dad08e92c873c697199319409e7e706741169"
   ref_type: "branch"
-  ref_name: "ao/omsk-phase2g"
-  run_id: 52194397123
+  ref_name: "main"
+  run_id: 52195099756
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): accept Java BMP integer digits with ASCII radix prefixes"
+  message: "feat(omsk): port risk, deny, identity, print template and export task APIs (#490)\n\nCloses #433. Part of #439, #447."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T00:22:35Z"
+  created_at: "2026-12-28T00:28:32Z"
