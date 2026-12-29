@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "96811fcc5001815ba2d77365cbfd962c2f76c46b"
+  sha: "feaa2b416fd3bf237e57acd6e1b99d2195f6aba0"
   ref_type: "branch"
   ref_name: "feat/omsk-snowflake-lease"
-  run_id: 52463287550
+  run_id: 52465025118
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): lease Snowflake workers per pod through PostgreSQL"
+  message: "fix(omsk): persist Snowflake timestamp fences and reject unsafe IDs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T06:19:10Z"
+  created_at: "2026-12-29T06:31:45Z"
