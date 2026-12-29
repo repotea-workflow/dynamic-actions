@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d97535e2445dbaf5b0ceb44121e34bfcd1d445c4"
+  sha: "0f7cae2d0461d4b750cc84a5d8804aad391eede0"
   ref_type: "branch"
-  ref_name: "fix/omsk-product-trash-page"
-  run_id: 52503171314
+  ref_name: "main"
+  run_id: 52504309013
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): paginate product trash summaries before JSON projection"
+  message: "fix(omsk): paginate product trash summaries before JSON projection (#557)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T10:41:24Z"
+  created_at: "2026-12-29T10:48:29Z"
