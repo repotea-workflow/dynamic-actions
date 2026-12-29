@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "0b83708a24b509d5aef63a81a3e4a5136faf9f26"
+  sha: "aaa9ccd5fefe46c51e29cbb786eab43032a5223f"
   ref_type: "branch"
-  ref_name: "fix/omsk-572-573-574-perf"
-  run_id: 52579861361
+  ref_name: "main"
+  run_id: 52581196890
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): bound billflow and trace page joins and index batch lookups"
+  message: "fix(omsk): bound billflow and trace page joins and index batch lookups (#577)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T17:55:26Z"
+  created_at: "2026-12-29T18:03:06Z"
