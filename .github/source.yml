@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "865da3599d5b08fafb1bb6c77bccce134c63b129"
+  sha: "63b98ffa50093c53350e7482b6007ab74e806fc7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52487562363
+  ref_name: "fix/omsk-crate-item-batching"
+  run_id: 52496812362
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): keep address paging filters indexable in generic plans (#548)"
+  message: "fix(omsk): batch crate item and declaration page lookups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T09:05:52Z"
+  created_at: "2026-12-29T10:02:45Z"
