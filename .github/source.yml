@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "35f2968333818af47c847f26cb22b5d7d1f8b680"
+  sha: "d6b457f26f2f493a8b8e789e83f49a98635f31ac"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52476552194
+  ref_name: "ao/address-pagination/fix-546"
+  run_id: 52486229801
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): paginate matching rows before JSON projection (#540)"
+  message: "fix(omsk): keep address paging filters indexable in generic plans"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T07:53:17Z"
+  created_at: "2026-12-29T08:57:38Z"
