@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "490a7d824ce2a77818296ef3bd5186ee8a212850"
+  sha: "c78c255b189e38329deceea33b8fc44ee5cabf86"
   ref_type: "branch"
   ref_name: "fix/omsk-money-parity"
-  run_id: 52571734818
+  run_id: 52575438178
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align order and ledger calculations and make recharge atomic"
+  message: "fix(omsk): serialize recharges and verify rollback and parent fare termination"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T17:10:57Z"
+  created_at: "2026-12-29T17:30:57Z"
