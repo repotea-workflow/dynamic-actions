@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "01a11194d28479d123ba86a5b492aa5364d0bcb8"
+  sha: "0b83708a24b509d5aef63a81a3e4a5136faf9f26"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52576576992
+  ref_name: "fix/omsk-572-573-574-perf"
+  run_id: 52579861361
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align order and ledger calculations and make recharge atomic (#576)\n\n* fix(omsk): align order and ledger calculations and make recharge atomic\n\n* fix(omsk): serialize recharges and verify rollback and parent fare termination"
+  message: "fix(omsk): bound billflow and trace page joins and index batch lookups"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T17:37:03Z"
+  created_at: "2026-12-29T17:55:26Z"
