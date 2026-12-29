@@ -1,1 +1,1 @@
-fix(ci): replace Node 20 workflow actions with compatible runtimes
+fix(ci): replace Node 20 workflow actions with compatible runtimes (#18)
