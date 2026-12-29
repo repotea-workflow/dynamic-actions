@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/centralis"
   repository_id: 1306519839
-  sha: "d936441d9f15154f852b07accc190622bc816279"
+  sha: "5134969ac2964b7a562ad79b305025e6706b2960"
   ref_type: "branch"
-  ref_name: "chore/node24-actions"
-  run_id: 52548248594
-  run_attempt: 2
+  ref_name: "main"
+  run_id: 52551281985
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): upgrade Docker and retry actions to Node.js 24"
+  message: "chore(ci): upgrade Docker and retry actions to Node.js 24 (#15)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-29T15:19:04Z"
+  created_at: "2026-12-29T15:21:50Z"
