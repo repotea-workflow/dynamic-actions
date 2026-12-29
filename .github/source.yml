@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "1341a68e54b1fdacc89382c10a50b8f357719617"
+  sha: "eb4e26cb77138c68324dfa7b2112adbf3e6425fc"
   ref_type: "branch"
-  ref_name: "fix/omsk-554-aviaor-inspect"
-  run_id: 52547731911
+  ref_name: "main"
+  run_id: 52549270837
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align air order inspection with Java outlet joins and index origin lookup"
+  message: "fix(omsk): align air order inspection with Java outlet joins and index origin lookup (#570)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T15:02:59Z"
+  created_at: "2026-12-29T15:11:19Z"
