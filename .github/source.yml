@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "49a35da797176dcdda3474fd20dd5d0cdb94379d"
+  sha: "64e890cd77ab1b7e669b03df1b8cbb77f6d40463"
   ref_type: "branch"
   ref_name: "fix/omsk-564-restore-preview-batch"
-  run_id: 52540338036
+  run_id: 52543061437
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): batch product trash restore lookups and index folded codes"
+  message: "fix(omsk): lock restore references in confirmation order"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T14:22:30Z"
+  created_at: "2026-12-29T14:37:35Z"
