@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "7a6380a21416019ccdb0fb44deada16f4f4703c8"
-  ref_type: "tag"
-  ref_name: "v0.0.164"
-  run_id: 52283777046
+  sha: "a83a62e6c316cd8682f30050f87d6debb989378f"
+  ref_type: "branch"
+  ref_name: "ao/repotea-254-omsk-gzip"
+  run_id: 52453662239
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ztoms-api): emit sanitized stdout events without changing HTTP responses (#529)"
+  message: "fix(omsk): match production Tomcat gzip negotiation for JSON responses"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-28T11:18:13Z"
+  created_at: "2026-12-29T05:05:32Z"
