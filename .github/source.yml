@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "1d0f7176ea0782ec48d61582065088e32db84fdb"
+  sha: "f9698d4a4428a929a56142550989e7b9fda7bbf1"
   ref_type: "branch"
-  ref_name: "fix/omsk-external-auth-list"
-  run_id: 52520170585
+  ref_name: "main"
+  run_id: 52521722798
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): scope external auth fields by validated outlet presence"
+  message: "fix(omsk): scope external auth fields by validated outlet presence (#561)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T12:26:08Z"
+  created_at: "2026-12-29T12:35:10Z"
