@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "940659ac366111541646fd28bd487c29ceac6260"
+  sha: "1311d88d5819e0103be7167f4ea35f064b88fdf0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52529101789
+  ref_name: "fix/omsk-556-partner-waybill-index"
+  run_id: 52531590411
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): scope billflow lists in SQL and stream JSON and gzip (#563)"
+  message: "fix(omsk): index partner waybill lookups by trimmed origin and outlet"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-29T13:18:52Z"
+  created_at: "2026-12-29T13:33:17Z"
