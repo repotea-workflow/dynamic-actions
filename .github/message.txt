@@ -1,1 +1,1 @@
-chore(release): bump version to 2.3.1
+fix(ci): replace Node 20 workflow actions with compatible runtimes
