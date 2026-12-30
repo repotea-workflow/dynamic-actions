@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "9f443939f223d5f8067099be67cbe88da1c5529d"
+  sha: "fbdab053ea6b6a8f13a559ef4044060d66dabee7"
   ref_type: "branch"
-  ref_name: "fix/omsk-calc-tax-and-product-page"
-  run_id: 52672732263
+  ref_name: "main"
+  run_id: 52673572655
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk): redact tax and page differential failure diagnostics"
+  message: "fix(omsk): align order tax integer errors and gzip; benchmark product pages (#584)\n\n* fix(omsk): match Jackson integer errors and Tomcat tax gzip output\n\n* test(omsk): redact tax and page differential failure diagnostics"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T03:40:08Z"
+  created_at: "2026-12-30T03:46:05Z"
