@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "40d8bc5ab5885fee2dc7739e1d6ceaf2129aa306"
+  sha: "42cfb566eb810095a78404b64cb55bf33b3fdf3e"
   ref_type: "branch"
-  ref_name: "test/omsk-530-10x-followup"
-  run_id: 52665015171
+  ref_name: "main"
+  run_id: 52665857760
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk): scope generated times and cover zero tax products and denied orders"
+  message: "test(omsk): scope generated times and cover zero tax products and denied orders (#581)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T02:42:52Z"
+  created_at: "2026-12-30T02:49:13Z"
