@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "91ef8d591502f99ac732d86bae94957dfe7bdd73"
-  ref_type: "tag"
-  ref_name: "v0.0.171"
-  run_id: 52677312853
+  sha: "992aefb7a46ad5c4b13a8d7eff6641dc02994884"
+  ref_type: "branch"
+  ref_name: "ao/repotea-297-omsk-lookups"
+  run_id: 52686726258
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): join deduplicated batch order matches and verify scoped exports (#585)"
+  message: "fix(omsk): probe batch identifiers by key and enrich only paged orders"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T04:14:49Z"
+  created_at: "2026-12-30T05:26:48Z"
