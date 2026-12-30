@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f85ad40ddee39698cfe25a8cb967206ec7ef7fcb"
+  sha: "985c251742983c4b93cfba3a93f67f708bd0f87d"
   ref_type: "branch"
   ref_name: "ao/warehouse-debits/warehouse-locks"
-  run_id: 52710626993
+  run_id: 52712248424
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): serialize warehouse charges and inventory changes"
+  message: "fix(omsk): serialize first tax charges for orphan orders"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T08:20:24Z"
+  created_at: "2026-12-30T08:30:44Z"
