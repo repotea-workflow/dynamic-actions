@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "1175ac7ddb63968aecf961ed8c9110f1395a2a6b"
+  sha: "be4b696104529fb04b3f15b9ea6625ffafd734a9"
   ref_type: "branch"
-  ref_name: "ao/repotea-302-rest-writes"
-  run_id: 52699493816
+  ref_name: "main"
+  run_id: 52700545372
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): preserve base product tax doubles and verify 49 cold write routes"
+  message: "fix(omsk): preserve base product tax doubles and verify 49 cold write routes (#591)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T07:02:30Z"
+  created_at: "2026-12-30T07:09:46Z"
