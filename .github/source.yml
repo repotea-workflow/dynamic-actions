@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "873b47b3595473a7e05c17e2733abd0b9729df2c"
-  ref_type: "tag"
-  ref_name: "v0.0.177"
-  run_id: 52709851284
+  sha: "f85ad40ddee39698cfe25a8cb967206ec7ef7fcb"
+  ref_type: "branch"
+  ref_name: "ao/warehouse-debits/warehouse-locks"
+  run_id: 52710626993
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match Jackson order tax binding diagnostics (#594)"
+  message: "fix(omsk): serialize warehouse charges and inventory changes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T08:14:55Z"
+  created_at: "2026-12-30T08:20:24Z"
