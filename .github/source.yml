@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "91ef8d591502f99ac732d86bae94957dfe7bdd73"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 52676452588
+  ref_type: "tag"
+  ref_name: "v0.0.171"
+  run_id: 52677312853
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(omsk): join deduplicated batch order matches and verify scoped exports (#585)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T04:08:17Z"
+  created_at: "2026-12-30T04:14:49Z"
