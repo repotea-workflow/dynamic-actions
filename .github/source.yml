@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "8c8261846e9522090e9c3c0063fd496c9d0ab2c2"
+  sha: "91ef8d591502f99ac732d86bae94957dfe7bdd73"
   ref_type: "branch"
-  ref_name: "fix/omsk-572-inspect-batch-union"
-  run_id: 52675504272
+  ref_name: "main"
+  run_id: 52676452588
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): join deduplicated batch order matches and verify scoped exports"
+  message: "fix(omsk): join deduplicated batch order matches and verify scoped exports (#585)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T04:01:16Z"
+  created_at: "2026-12-30T04:08:17Z"
