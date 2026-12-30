@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "5f3b00af35695f8082fc8c59f2316e5f691379c1"
-  ref_type: "tag"
-  ref_name: "v0.0.180"
-  run_id: 52743249648
+  sha: "2b46b6fe6517a7f5b0f663d97d24269522bd177b"
+  ref_type: "branch"
+  ref_name: "fix/omsk-533-order-create-parity"
+  run_id: 52781965232
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): classify identity upload failures in access logs (#598)\n\n* feat(omsk): classify identity upload failures in access logs\n\n* fix(observability): keep auth fallback confined to denied access events"
+  message: "fix(omsk): serialize order creation retries and match Java failure responses"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T11:46:14Z"
+  created_at: "2026-12-30T15:34:25Z"
