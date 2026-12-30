@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "19caa54587b3b805411e30e44955563c2a7afcfa"
+  sha: "a842dde83585c7b4ff394462f9e6b6649887ae2c"
   ref_type: "branch"
-  ref_name: "ao/billing-concurrency/fix-billing-locks"
-  run_id: 52717156956
+  ref_name: "ao/read-parity/fix-resolve-trace"
+  run_id: 52717936162
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): share financial locks across debits and preserve validation order"
+  message: "fix(omsk): preserve cleanup preview doubles and resolve validation details"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T09:02:50Z"
+  created_at: "2026-12-30T09:07:41Z"
