@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "de50b4a994ed33fd0fae151c64a2fea4ee7a7c9d"
+  sha: "f313b813e8d4fcbe1570a1e45664df6d4e5fc663"
   ref_type: "branch"
-  ref_name: "ao/omsk-write-parity/writes"
-  run_id: 52695338700
+  ref_name: "main"
+  run_id: 52696375749
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): preserve order write decimals and gate 20 routes across cold starts"
+  message: "fix(omsk): preserve order write decimals and gate 20 routes across cold starts (#590)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T06:31:52Z"
+  created_at: "2026-12-30T06:39:45Z"
