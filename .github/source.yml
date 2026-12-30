@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "0f0658947ec08ae81752295435be0da9b34a3561"
+  sha: "de50b4a994ed33fd0fae151c64a2fea4ee7a7c9d"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52691709797
+  ref_name: "ao/omsk-write-parity/writes"
+  run_id: 52695338700
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk): compare repeated air order ties and signed upload transactions (#589)"
+  message: "fix(omsk): preserve order write decimals and gate 20 routes across cold starts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T06:05:20Z"
+  created_at: "2026-12-30T06:31:52Z"
