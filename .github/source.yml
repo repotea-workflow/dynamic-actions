@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "a842dde83585c7b4ff394462f9e6b6649887ae2c"
+  sha: "ba413d0af3554a3473edd7a53b8f4516220b1098"
   ref_type: "branch"
-  ref_name: "ao/read-parity/fix-resolve-trace"
-  run_id: 52717936162
+  ref_name: "main"
+  run_id: 52718183336
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): preserve cleanup preview doubles and resolve validation details"
+  message: "fix(omsk): serialize financial transfers and payment edits (#596)\n\n* fix(omsk): serialize financial transfers and payment edits\n\n* fix(omsk): share financial locks across debits and preserve validation order"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T09:07:41Z"
+  created_at: "2026-12-30T09:09:14Z"
