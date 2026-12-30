@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "27bf80d918e7462059dab822aaf912da74b4c34c"
-  ref_type: "tag"
-  ref_name: "v0.0.179"
-  run_id: 52720035140
+  sha: "8d0701cc89aa388abee9c1975f383ca7ee00b453"
+  ref_type: "branch"
+  ref_name: "ao/upload-error-logging/reasons"
+  run_id: 52739994045
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): preserve cleanup preview doubles and resolve validation details (#597)"
+  message: "feat(omsk): classify identity upload failures in access logs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T09:20:45Z"
+  created_at: "2026-12-30T11:25:23Z"
