@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "69b29214f340bc38a024e8281adfc18dc23d8025"
+  sha: "95b9fb0db14cc80197b5a07fc5e8b9c30a9a15f6"
   ref_type: "branch"
-  ref_name: "ao/repotea-298-read-preflight"
-  run_id: 52687010844
+  ref_name: "main"
+  run_id: 52688360926
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): bound trash and billflow lookups and preserve trace filter errors"
+  message: "fix(omsk): bound trash and billflow lookups and preserve trace filter errors (#588)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T05:28:54Z"
+  created_at: "2026-12-30T05:39:17Z"
