@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "2b0e35e069dbf2512f29b2d128ec2e01be05ede7"
-  ref_type: "branch"
-  ref_name: "ao/billing-concurrency/fix-billing-locks"
-  run_id: 52715046927
+  sha: "475d1bce374638dbd33adedc9a18d4a824cbdaee"
+  ref_type: "tag"
+  ref_name: "v0.0.178"
+  run_id: 52715049139
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): serialize financial transfers and payment edits"
+  message: "fix(omsk): serialize warehouse charges and inventory changes (#595)\n\n* fix(omsk): serialize warehouse charges and inventory changes\n\n* fix(omsk): serialize first tax charges for orphan orders"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T08:48:51Z"
+  created_at: "2026-12-30T08:49:00Z"
