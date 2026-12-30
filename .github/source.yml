@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "95b9fb0db14cc80197b5a07fc5e8b9c30a9a15f6"
-  ref_type: "tag"
-  ref_name: "v0.0.172"
-  run_id: 52689426837
+  sha: "d56567993a44e6d11e9726b7ef5c72f75ad2e370"
+  ref_type: "branch"
+  ref_name: "ao/repotea-297-omsk-lookups"
+  run_id: 52689863748
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): bound trash and billflow lookups and preserve trace filter errors (#588)"
+  message: "fix(omsk): support bare image sorts and capture fresh and analyzed batch plans"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T05:47:31Z"
+  created_at: "2026-12-30T05:51:01Z"
