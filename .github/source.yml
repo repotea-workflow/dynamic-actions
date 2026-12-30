@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "992aefb7a46ad5c4b13a8d7eff6641dc02994884"
+  sha: "69b29214f340bc38a024e8281adfc18dc23d8025"
   ref_type: "branch"
-  ref_name: "ao/repotea-297-omsk-lookups"
-  run_id: 52686726258
+  ref_name: "ao/repotea-298-read-preflight"
+  run_id: 52687010844
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): probe batch identifiers by key and enrich only paged orders"
+  message: "fix(omsk): bound trash and billflow lookups and preserve trace filter errors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T05:26:48Z"
+  created_at: "2026-12-30T05:28:54Z"
