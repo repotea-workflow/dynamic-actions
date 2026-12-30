@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "1bc2092d23ef95c69786fac08c9445dcc713446a"
-  ref_type: "tag"
-  ref_name: "v0.0.169"
-  run_id: 52664761051
+  sha: "40d8bc5ab5885fee2dc7739e1d6ceaf2129aa306"
+  ref_type: "branch"
+  ref_name: "test/omsk-530-10x-followup"
+  run_id: 52665015171
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match Java monetary reads and add ten-pass differential gate (#580)\n\n* fix(omsk): align monetary number tokens and orphan declaration responses\n\n* fix(omsk): retain residual waybills and harden monetary oracle diagnostics"
+  message: "test(omsk): scope generated times and cover zero tax products and denied orders"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T02:41:05Z"
+  created_at: "2026-12-30T02:42:52Z"
