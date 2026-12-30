@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "3fa868faf3c345de8d4dd8406a4e30a449c9d817"
+  sha: "5f3b00af35695f8082fc8c59f2316e5f691379c1"
   ref_type: "branch"
-  ref_name: "ao/upload-error-logging/reasons"
-  run_id: 52741041308
+  ref_name: "main"
+  run_id: 52742436605
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(observability): keep auth fallback confined to denied access events"
+  message: "feat(omsk): classify identity upload failures in access logs (#598)\n\n* feat(omsk): classify identity upload failures in access logs\n\n* fix(observability): keep auth fallback confined to denied access events"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-30T11:32:03Z"
+  created_at: "2026-12-30T11:40:56Z"
