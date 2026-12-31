@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "1e3b0f088f59bf1e055b414fd40f9d2a085ce54c"
+  sha: "431e330cc14789b2065fe1b034819febb2934a34"
   ref_type: "branch"
-  ref_name: "feat/roman-610"
-  run_id: 52946431227
-  run_attempt: 2
+  ref_name: "ao/repotea-319-setting"
+  run_id: 52947140611
+  run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(roman): verify the session immediately before printer dispatch"
+  message: "fix(frontend): confirm before discarding settings rule drafts on cancel"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:20:31Z"
+  created_at: "2026-12-31T10:21:31Z"
