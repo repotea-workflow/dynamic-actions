@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "efb14979eba9a005d471e7222bebe7c05bcd6c04"
+  sha: "aa2941116b2f0f0afe92684dc4fe3e230136f9fc"
   ref_type: "branch"
-  ref_name: "feat/omsk-ocr-533-mixed-parity"
-  run_id: 52886712132
+  ref_name: "main"
+  run_id: 52887794974
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match mixed order conflict responses and verify OCR and account parity"
+  message: "fix(omsk): match mixed order conflict responses and verify OCR and account parity (#600)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T02:30:10Z"
+  created_at: "2026-12-31T02:38:38Z"
