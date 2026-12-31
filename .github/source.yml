@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "1b2a25d7e5786916462019c8e6be603f59007982"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 52972749734
+  ref_type: "tag"
+  ref_name: "v0.0.187"
+  run_id: 52973770658
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(omsk): accept expired Apihome leaf certs with verified chain and hostname (#630)\n\n* fix(omsk): match Java ENOA certificate handling while keeping ZOP strict\n\n* fix(omsk): restore strict carrier TLS and cover masked certificate errors\n\n* fix(omsk): scope expired-cert parity to verified Apihome chain and hostname\n\n* fix(omsk): enforce current intermediate validity on expired leaf parity"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T13:25:52Z"
+  created_at: "2026-12-31T13:32:58Z"
