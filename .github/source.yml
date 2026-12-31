@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f62fd795619edefb460d7b3b5ef3331a2242fa56"
+  sha: "3ce71fcda9ee1a488fd87029c59bb974c5ed2865"
   ref_type: "branch"
-  ref_name: "feat/roman-610"
-  run_id: 52933644435
+  ref_name: "main"
+  run_id: 52934790984
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(frontend): migrate Roman workflows to opt-in React pages"
+  message: "feat(frontend): ship Cusco address and tax catalog React pilots under /next/ (#613)\n\n* feat(frontend): ship Cusco address and tax catalog React pilots under /next/\n\n* fix(frontend): defer hybrid readiness and reconcile partial address saves"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T08:44:32Z"
+  created_at: "2026-12-31T08:53:07Z"
