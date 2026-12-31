@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "a890239ab65c1761d22215f7ed4ef1f98e8d9aaa"
+  sha: "6c2e6849083e131cafa289b8778dead982e410c2"
   ref_type: "branch"
-  ref_name: "feat/roman-610"
-  run_id: 52940620158
+  ref_name: "ao/cusco-react-migration/feat-cusco-607"
+  run_id: 52941489931
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(frontend): verify combined Cusco and Roman rollout after #614"
+  message: "chore(frontend): merge main and integrate financial and stock pages with the Cusco registry"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:34:51Z"
+  created_at: "2026-12-31T09:41:07Z"
