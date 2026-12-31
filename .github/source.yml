@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f9f3a4fb13eea006161abb8a2250a95f137a097b"
+  sha: "e2932e0f9efea40a86ded903c74a9e952d2174b5"
   ref_type: "branch"
-  ref_name: "ao/cusco-migration/feat-cusco-605"
-  run_id: 52932835784
+  ref_name: "ao/cusco-react/feat/cusco-pilots"
+  run_id: 52933343434
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): add opt-in Cusco dashboard, products and outlets"
+  message: "fix(frontend): defer hybrid readiness and reconcile partial address saves"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T08:38:24Z"
+  created_at: "2026-12-31T08:42:14Z"
