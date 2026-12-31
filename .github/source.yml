@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "aa2941116b2f0f0afe92684dc4fe3e230136f9fc"
-  ref_type: "tag"
-  ref_name: "v0.0.182"
-  run_id: 52888557608
+  sha: "4bf04029681743ca6201ad178c72b1e767ada8b5"
+  ref_type: "branch"
+  ref_name: "chore/verify-final-routes"
+  run_id: 52899164911
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match mixed order conflict responses and verify OCR and account parity (#600)"
+  message: "fix(omsk): fill missing identity debit timestamps and verify final route parity"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T02:44:53Z"
+  created_at: "2026-12-31T04:10:12Z"
