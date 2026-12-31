@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "31765d2ba378224a21d096eff087caa2262914d4"
+  sha: "75941764a09a59152e823f7073d842c0bb4b9241"
   ref_type: "branch"
-  ref_name: "ao/cusco-migration/feat-cusco-605"
-  run_id: 52935149391
+  ref_name: "fix/ident-verify"
+  run_id: 52935978290
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): guard Cusco product edits and bind writes to the active session"
+  message: "fix(omsk): diagnose Apihome failures without exposing identity data"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T08:55:45Z"
+  created_at: "2026-12-31T09:01:55Z"
