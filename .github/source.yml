@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f16504776c580f5e7a12980279cbe19bb9e84976"
+  sha: "390088c7bd198767c3f8f096415c71c2da6250c1"
   ref_type: "branch"
-  ref_name: "ao/cusco-orders/order-pages"
-  run_id: 52942977069
+  ref_name: "feat/roman-610"
+  run_id: 52943371687
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): bind order workflows to the Cusco session and handle partial exports"
+  message: "fix(roman): stop batches on session changes and block stale print targets"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:51:55Z"
+  created_at: "2026-12-31T09:55:12Z"
