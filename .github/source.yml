@@ -3,15 +3,15 @@ source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
   sha: "4a4b0ba1f77020541d783138c2e81b62591b6fd7"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 52902196000
+  ref_type: "tag"
+  ref_name: "v0.0.183"
+  run_id: 52903032170
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(omsk): match identity debit timestamps and verify 14 routes (#601)\n\n* fix(omsk): fill missing identity debit timestamps and verify final route parity\n\n* test(omsk): verify crate weighing rollbacks and funded retry in cold pairs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T04:34:21Z"
+  created_at: "2026-12-31T04:41:22Z"
