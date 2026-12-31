@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "c4a44d388c253a98db3cca9934669f91fa27d35911fd1617a1c0825d9e8d2112"
+  sha: "3ee19eb7c88dba2199a434b2af3c29e9fda81b7da313b014520bf5962913217f"
   ref_type: "branch"
-  ref_name: "feat/78-pdf-image"
-  run_id: 53017618683
+  ref_name: "main"
+  run_id: 53022546142
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(engine): add explicit pdf-image print fallback"
+  message: "chore(config): increase default conversion timeout to 600 seconds (#80)\n\nCloses #79"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T18:32:30Z"
+  created_at: "2026-12-31T19:07:47Z"
