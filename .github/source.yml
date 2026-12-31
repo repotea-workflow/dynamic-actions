@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "fdf1849ad3ef7e1ba1840195dfb612dbd891f7f1"
+  sha: "43f21bc69a9f10f54fe33b463ff18acaa18862d3"
   ref_type: "branch"
-  ref_name: "ao/repotea-323-fix-omsk-control-build"
-  run_id: 52942044697
+  ref_name: "ao/cusco-warehouse/feat/cusco-warehouse"
+  run_id: 52942194522
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-control): build workspace packages before compatibility bundles"
+  message: "feat(omsk-web-react): migrate ten Cusco warehouse routes behind opt-in rollout"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:45:11Z"
+  created_at: "2026-12-31T09:46:31Z"
