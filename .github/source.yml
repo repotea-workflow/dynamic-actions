@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f66197ec451aa0501d8616243548f634aa91fce9"
-  ref_type: "tag"
-  ref_name: "v0.0.185"
-  run_id: 52939605861
+  sha: "5f7f4ad9c10d55e294ecf20f8681b5154f326215"
+  ref_type: "branch"
+  ref_name: "ao/repotea-319-setting"
+  run_id: 52940156960
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): migrate five Cusco pages behind opt-in rollout (#614)\n\n* feat(omsk-web-react): add opt-in Cusco dashboard, products and outlets\n\n* fix(omsk-web-react): guard Cusco product edits and bind writes to the active session"
+  message: "chore(frontend): integrate main rollout changes and bind setting requests to the active session"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:27:37Z"
+  created_at: "2026-12-31T09:31:37Z"
