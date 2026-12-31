@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "e5736a7f53d03f1e8558fd828f4d722a8fc922ba"
+  sha: "d51ba0ab275f9a71fa6f861b9e61b3a6c7cc3484"
   ref_type: "branch"
   ref_name: "feat/ztoms-617-apihome-tls"
-  run_id: 52966749234
+  run_id: 52968323129
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): match Java ENOA certificate handling while keeping ZOP strict"
+  message: "fix(omsk): restore strict carrier TLS and cover masked certificate errors"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T12:43:28Z"
+  created_at: "2026-12-31T12:54:52Z"
