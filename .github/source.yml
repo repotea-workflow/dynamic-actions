@@ -3,15 +3,15 @@ source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
   sha: "273339100cb837577b83712fd39991a52d0acd3c5dd9fd6f6629961a7b96421b"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 53034585306
+  ref_type: "tag"
+  ref_name: "v0.0.7"
+  run_id: 53036009240
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "feat(excel): select visible worksheets and return workbook sheet names (#82)\n\nCloses #77"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T20:37:30Z"
+  created_at: "2026-12-31T20:48:45Z"
