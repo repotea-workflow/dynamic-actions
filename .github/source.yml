@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "96f28f0f55c373399a4bd7ae3f293c277bc4f9ec4eae6ac7461d01f5b1318ecf"
+  sha: "17eca090e822b40453c19e6c14fb79d4d0c68a22d32fd4c43baa4f66d1955b8c"
   ref_type: "branch"
-  ref_name: "feat/77-excel-sheets"
-  run_id: 53026553604
+  ref_name: "main"
+  run_id: 53029793442
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(openapi): illustrate worksheet selection and visible names"
+  message: "feat(engine): add explicit pdf-image print fallback (#81)\n\nCloses #78"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T19:36:54Z"
+  created_at: "2026-12-31T20:01:33Z"
