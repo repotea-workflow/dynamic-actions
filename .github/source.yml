@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "5ee7369ab9cc0214b2dbb4a100364970bdd05340"
+  sha: "aadf7676d17308c1583b9c6a2ae0e137a0ea1c53"
   ref_type: "branch"
-  ref_name: "ao/repotea-319-setting"
-  run_id: 52951246766
+  ref_name: "main"
+  run_id: 52952094633
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(frontend): confirm before discarding settings rule drafts on cancel"
+  message: "feat(frontend): migrate all 16 Cusco setting routes to opt-in React (#622)\n\n* feat(frontend): migrate 16 Cusco setting pages to opt-in React routes\n\n* fix(frontend): defer settings readiness, guard edits and render LODOP templates\n\n* fix(frontend): confirm before discarding settings rule drafts on cancel"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:51:17Z"
+  created_at: "2026-12-31T10:57:34Z"
