@@ -1,0 +1,151 @@
+name: "[pagify] Release"
+on:
+  push:
+    tags: ["v*-pagify"]
+
+permissions:
+  contents: read
+
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.tag.outputs.tag }}
+      version: ${{ steps.tag.outputs.version }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: 0xfe10/pagify
+          tags: "v*"
+      - id: tag
+        env:
+          SOURCE_TAG: ${{ steps.source.outputs.ref_name }}
+          MATCHES: ${{ steps.source.outputs.matches }}
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF_NAME%-pagify}"
+          [[ $MATCHES == true && $SOURCE_TAG == "$TAG" ]]
+          VERSION="${TAG#v}"
+          number='(0|[1-9][0-9]*)'
+          identifier="($number|[0-9]*[A-Za-z-][A-Za-z0-9-]*)"
+          pattern="^$number\\.$number\\.$number(-$identifier(\\.$identifier)*)?$"
+          [[ $VERSION =~ $pattern && ${#VERSION} -le 128 ]]
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+  publish-docker:
+    needs: version
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: 0xfe10/pagify
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: "0xfe10"
+          password: ${{ secrets.GH_TOKEN_0XFE10 }}
+      - uses: docker/build-push-action@v7
+        with:
+          context: .
+          push: true
+          labels: org.opencontainers.image.source=https://github.com/0xfe10/pagify
+          tags: |
+            ghcr.io/0xfe10/pagify:${{ needs.version.outputs.version }}
+            ${{ !contains(needs.version.outputs.version, '-') && 'ghcr.io/0xfe10/pagify:latest' || '' }}
+
+  publish-helm:
+    needs: [version, publish-docker]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: 0xfe10/pagify
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+      - uses: azure/setup-helm@v4
+        with:
+          version: v3.17.3
+      - env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+          VERSION: ${{ needs.version.outputs.version }}
+        run: |
+          echo "$GH_TOKEN" | helm registry login ghcr.io -u "0xfe10" --password-stdin
+          helm package charts/pagify --version "$VERSION" --app-version "$VERSION"
+          helm push "pagify-$VERSION.tgz" oci://ghcr.io/0xfe10/charts
+
+  build-binaries:
+    needs: version
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-latest
+            archive: pagify-linux-x86_64.tar.gz
+          - runner: macos-latest
+            archive: pagify-macos-aarch64.tar.gz
+          - runner: macos-15-intel
+            archive: pagify-macos-x86_64.tar.gz
+          - runner: windows-latest
+            archive: pagify-windows-x86_64.zip
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: 0xfe10/pagify
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+      - run: rustup show active-toolchain
+      - if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update && sudo apt-get install -y qtbase5-dev pkg-config
+          make -C workers/pagify-worker-wps kso=
+          mkdir -p dist/.sdk
+          cp workers/pagify-worker-wps/pagify-worker-wps dist/
+          cp -r workers/pagify-worker-wps/.sdk/lib dist/.sdk/
+      - if: runner.os != 'Windows'
+        run: |
+          cargo build --locked --release -p pagify-server
+          mkdir -p dist
+          cp target/release/pagify-server dist/
+          tar -czf "${{ matrix.archive }}" -C dist .
+      - if: runner.os == 'Windows'
+        run: |
+          cargo build --locked --release -p pagify-server -p pagify-worker-msoffice
+          Compress-Archive -Path target/release/pagify-server.exe,target/release/pagify-worker-msoffice.exe -DestinationPath '${{ matrix.archive }}'
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.archive }}
+          path: ${{ matrix.archive }}
+          if-no-files-found: error
+
+  github-release:
+    needs: [version, publish-docker, publish-helm, build-binaries]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: pagify-*
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0XFE10 }}
+          TAG: ${{ needs.version.outputs.tag }}
+          VERSION: ${{ needs.version.outputs.version }}
+        shell: bash
+        run: |
+          archives=(pagify-{linux-x86_64,macos-aarch64,macos-x86_64}.tar.gz pagify-windows-x86_64.zip)
+          sha256sum "${archives[@]}" > SHA256SUMS.txt
+          flags=()
+          if [[ $VERSION == *-* ]]; then flags+=(--prerelease --latest=false); fi
+          gh release create "$TAG" --repo 0xfe10/pagify --verify-tag \
+            --generate-notes "${flags[@]}" --notes "~~~sh
+          docker pull ghcr.io/0xfe10/pagify:$VERSION
+          helm install pagify oci://ghcr.io/0xfe10/charts/pagify --version $VERSION
+          ~~~" "${archives[@]}" SHA256SUMS.txt

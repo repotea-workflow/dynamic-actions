@@ -1,0 +1,17 @@
+schema_version: 2
+source:
+  repository: "0xfe10/pagify"
+  repository_id: 1518291054
+  sha: "de8f5f2f6eeeb0c7d108a2eca83ab144acc472eb04d13adac3f7ea52d117f541"
+  ref_type: "branch"
+  ref_name: "chore/pagify-dyn-ci-75"
+  run_id: 53007610194
+  run_attempt: 2
+  workflow: ".github/workflows/trigger-branch.yml"
+execution_repository: "repotea-workflow/dynamic-actions"
+policy: null
+commit:
+  message: "chore(ci): forward Pagify checks and releases through Kangumi dyn-ci"
+  authors: ["0xfe10"]
+dispatch:
+  created_at: "2026-12-31T17:31:03Z"

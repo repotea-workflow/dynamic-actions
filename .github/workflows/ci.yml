@@ -1,0 +1,144 @@
+name: '[pagify] CI'
+'on':
+  push:
+    branches:
+    - '**'
+permissions:
+  contents: read
+env:
+  CARGO_PROFILE_DEV_DEBUG: '0'
+  CARGO_INCREMENTAL: '0'
+jobs:
+  dyn-select-macos-runner:
+    name: Select macOS Runner
+    runs-on: ubuntu-slim
+    timeout-minutes: 2
+    outputs:
+      use-self-hosted: ${{ steps.select.outputs.use-self-hosted }}
+      self-hosted-runs-on: ${{ steps.select.outputs.self-hosted-runs-on }}
+      selected: ${{ steps.select.outputs.selected }}
+    steps:
+    - id: select
+      uses: repotea-workspace/kangumi/github-actions/select-runner@main
+      with:
+        org: ${{ github.repository_owner }}
+        token: ${{ secrets.RUNNER_PROBE_TOKEN }}
+        prefer: '["self-hosted","macOS","ARM64","fern"]'
+        fallback: macos-latest
+        mode: online
+  gate:
+    name: Check Source Branch
+    runs-on: ubuntu-slim
+    outputs:
+      should_run: ${{ steps.source.outputs.matches }}
+    steps:
+    - uses: actions/checkout@v6
+    - id: source
+      uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+      with:
+        repository: 0xfe10/pagify
+        branches: '**'
+  rust-linux:
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v6
+    - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+      with:
+        repository: 0xfe10/pagify
+        token: ${{ secrets.GH_TOKEN_0XFE10 }}
+        source_context: 'true'
+    - run: sudo apt-get update && sudo apt-get install -y poppler-utils xvfb xauth fonts-noto-cjk
+    - run: rustup show active-toolchain
+    - run: cargo fmt --all -- --check
+    - run: cargo clippy --locked --workspace --all-targets -- -D warnings
+    - run: cargo test --locked --workspace
+    - name: Verify encrypted DOCX uploads against the bundled Gotenberg version
+      env:
+        PAGIFY_GOTENBERG_URL: http://127.0.0.1:3000
+      run: 'python3 -m venv "$RUNNER_TEMP/docx"
+
+        source "$RUNNER_TEMP/docx/bin/activate"
+
+        pip install python-docx==1.2.0 msoffcrypto-tool==6.1.2
+
+        image=$(docker compose --profile gotenberg config --images gotenberg)
+
+        docker run --rm -d --name gotenberg -p 127.0.0.1:3000:3000 "$image"
+
+        trap ''docker stop gotenberg'' EXIT
+
+        curl -fsS --retry 10 --retry-delay 1 --retry-all-errors "$PAGIFY_GOTENBERG_URL/health"
+
+        cargo test --locked -p pagify-server --test http gotenberg_encrypted_docx_upload -- --ignored --exact
+
+        '
+  rust-macos:
+    needs:
+    - gate
+    - dyn-select-macos-runner
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ${{ needs.dyn-select-macos-runner.outputs.use-self-hosted == 'true' && fromJson(needs.dyn-select-macos-runner.outputs.self-hosted-runs-on) || 'macos-latest' }}
+    steps:
+    - uses: actions/checkout@v6
+    - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+      with:
+        repository: 0xfe10/pagify
+        token: ${{ secrets.GH_TOKEN_0XFE10 }}
+        source_context: 'true'
+    - run: brew install poppler
+    - run: rustup show active-toolchain
+    - run: cargo check --locked -p pagify-server
+    - run: cargo test --locked -p pagify-core -p pagify-store -p pagify-server -p pagify-engine-artcraft
+  rust-windows:
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v6
+    - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+      with:
+        repository: 0xfe10/pagify
+        token: ${{ secrets.GH_TOKEN_0XFE10 }}
+        source_context: 'true'
+    - run: rustup show active-toolchain
+    - run: cargo check --locked -p pagify-server
+    - run: cargo check --locked --manifest-path workers/pagify-worker-msoffice/Cargo.toml
+    - run: cargo test --locked -p pagify-core -p pagify-store -p pagify-engine-msoffice -p pagify-engine-artcraft
+  helm-lint:
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v6
+    - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+      with:
+        repository: 0xfe10/pagify
+        token: ${{ secrets.GH_TOKEN_0XFE10 }}
+        source_context: 'true'
+    - uses: azure/setup-helm@v4
+      with:
+        version: v3.17.3
+    - name: Lint and render default and full-engine presets
+      run: "helm lint --strict charts/pagify\nhelm template pagify charts/pagify > default.yaml\nhelm template pagify charts/pagify \\\n  --set engines.wps.enabled=true,engines.gotenberg.enabled=true,engines.artcraft.enabled=true \\\n  --set engines.artcraft.binaries.photocraft=/opt/photo,engines.artcraft.binaries.indd=/opt/indd \\\n  --set engines.onlyoffice.enabled=true,engines.onlyoffice.jwtSecret=render-only \\\n  --set engines.msoffice.enabled=true,engines.msoffice.url=http://worker:8090 > full.yaml\ngrep -F 'PAGIFY_ARTCRAFT_ENABLED: \"false\"' default.yaml\ngrep -F 'PAGIFY_ARTCRAFT_ENABLED: \"true\"' full.yaml\ngrep -F 'PAGIFY_PHOTOCRAFT_BIN: \"/opt/photo\"' full.yaml\ngrep -F 'PAGIFY_INDD_BIN: \"/opt/indd\"' full.yaml\ngrep -F 'PAGIFY_WPS_ENABLED: \"true\"' full.yaml\ngrep -F 'PAGIFY_GOTENBERG_URL: \"http://pagify-gotenberg:3000\"' full.yaml\nimage=$(docker compose --profile gotenberg config --images gotenberg)\ngrep -F \"image: \\\"$image\\\"\" full.yaml\ngrep -F 'PAGIFY_ONLYOFFICE_URL: \"http://pagify-onlyoffice\"' full.yaml\ngrep -F 'PAGIFY_MSOFFICE_URL: \"http://worker:8090\"' full.yaml\n"
+  docker-build-check:
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v6
+    - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+      with:
+        repository: 0xfe10/pagify
+        token: ${{ secrets.GH_TOKEN_0XFE10 }}
+        source_context: 'true'
+    - uses: docker/setup-buildx-action@v4
+    - uses: docker/build-push-action@v7
+      with:
+        context: .
+        push: false
+        load: true
+        tags: pagify:check
+    - name: Convert real ArtCraft documents through the upload API
+      run: "docker run --rm --entrypoint sh -e PAGIFY_ARTCRAFT_ENABLED=true pagify:check -ec '\n  cd /tmp\n  echo Pagify > sample.txt\n  wordcraft-cli convert sample.txt sample.docx\n  cat > workbook.jsonl <<EOF\n  range.setValues={\"range\":\"A17\",\"values\":[[\"ALPHA\",17,23,\"=B17*C17\"]]}\n  home.insertSheet={\"name\":\"Summary\"}\n  range.setValues={\"range\":\"A1\",\"values\":[[\"BRAVO\",\"=SUM(Budget!B17:C17)\",45691.607638889]]}\n  home.columnWidth={\"cols\":\"A:C\",\"chars\":30}\n  home.numberFormat={\"range\":\"C1\",\"code\":\"yyyy-mm-dd hh:mm\"}\n  range.setValues={\"range\":\"A2\",\"values\":[[\"简体中文 繁體中文 日本語한국어 Latin\"]]}\n  home.mergeCells={\"range\":\"A2:D2\"}\n  sheet.activate={\"sheet\":\"Budget\"}\nEOF\n  gridcraft-cli run --sample budget --script workbook.jsonl --out sample.xlsx\n  deckcraft-cli run --sample --save sample.pptx\n  echo \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" width=\\\"100\\\" height=\\\"100\\\"><rect width=\\\"90\\\" height=\\\"90\\\" fill=\\\"red\\\"/></svg>\" > sample.svg\n  for ext in ai eps png; do vectorcraft-cli convert sample.svg sample.$ext; done\n  photocraft-cli convert sample.png sample.psd\n  for ext in dwg dxf; do cadcraft-cli sample bracket sample.$ext; done\n  designcraft-cli run --sample --export sample.idml\n  figcraft-cli convert sample.svg sample.fig\n  pagify-server &\n  curl -fsS --retry 5 --retry-connrefused http://localhost:8080/healthz\n  curl -fsS http://localhost:8080/api/v1/engines > engines.json\n  for ext in indd dng cr2 cr3 nef arw raf orf rw2; do grep -q \"\\\"$ext\\\"\" engines.json; done\n  for ext in docx xlsx pptx psd svg ai eps dwg dxf idml fig; do\n    curl -fsS http://localhost:8080/api/v1/convert/upload -F file=@sample.$ext \\\n      -F engine=artcraft -F target_format=pdf -o $ext.pdf\n    pdfinfo $ext.pdf\n    pdftotext $ext.pdf -\n  done\n  pdftotext xlsx.pdf workbook.txt\n  grep -Fx 391 workbook.txt\n  grep -Fx 40 workbook.txt\n  for value in 简体中文 繁體中文 日本語 한국어 Latin; do\n    grep -F \"$value\" workbook.txt\n  done\n  for value in ALPHA BRAVO 2025-02-03 14:35; do\n    grep -Fw \"$value\" workbook.txt\n  done\n  for ext in png jpg webp; do\n    curl -fsS http://localhost:8080/api/v1/convert/upload -F file=@sample.psd \\\n      -F engine=artcraft -F target_format=$ext -o rendered.$ext\n    test -s rendered.$ext\n  done\n'\n"

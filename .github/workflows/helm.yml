@@ -1,0 +1,110 @@
+name: "[pagify] Helm chart"
+on:
+  push:
+    branches: ["**"]
+permissions:
+  contents: read
+jobs:
+  gate:
+    name: Check Source Branch
+    runs-on: ubuntu-slim
+    outputs:
+      should_run: ${{ steps.source.outputs.matches }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: 0xfe10/pagify
+          branches: "**"
+
+  render:
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: 0xfe10/pagify
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+      - uses: azure/setup-helm@v4
+        with:
+          version: v3.17.3
+      - name: Lint and render chart variants
+        run: |
+          helm lint --strict charts/pagify
+          helm template pagify charts/pagify > default.yaml
+          helm template pagify charts/pagify \
+            --set engines.gotenberg.enabled=true,engines.onlyoffice.enabled=true \
+            --set engines.onlyoffice.jwtSecret=render-only,persistence.enabled=true \
+            --set ingress.enabled=true,'ingress.hosts[0].host=pagify.local' \
+            --set 'ingress.hosts[0].paths[0].path=/,ingress.hosts[0].paths[0].pathType=Prefix' > engines.yaml
+          grep -F 'PAGIFY_GOTENBERG_URL: "http://pagify-gotenberg:3000"' engines.yaml
+          grep -F 'PAGIFY_ONLYOFFICE_URL: "http://pagify-onlyoffice"' engines.yaml
+          grep -F 'PAGIFY_INTERNAL_BASE_URL: "http://pagify:8080"' engines.yaml
+          helm template pagify charts/pagify \
+            --set config.artifactStore=s3,config.s3.bucket=test-bucket,config.s3.endpoint=http://rustfs:9000 \
+            --set engines.msoffice.enabled=true,engines.msoffice.url=http://10.0.0.10:8090 > s3.yaml
+          helm template pagify charts/pagify \
+            --set gateway.enabled=true,'gateway.parentRefs[0].name=test' \
+            --set engines.onlyoffice.externalUrl=http://office,engines.onlyoffice.existingSecret=jwt \
+            --set engines.gotenberg.externalUrl=http://external:3000 > external.yaml
+          grep -F 'kind: HTTPRoute' external.yaml
+          test "$(grep -c '^kind: Deployment' external.yaml)" = 1
+          grep -F 'PAGIFY_TEXT_ENABLED: "true"' default.yaml
+          test "$(grep -c '^          args:' engines.yaml)" = 0
+          test "$(grep -c 'custom-fonts\|local-production-linux.json\|^kind: HorizontalPodAutoscaler' engines.yaml)" = 0
+      - name: Verify engine tuning, autoscaling and shared fonts
+        run: |
+          helm template pagify charts/pagify -f - > tuned.yaml <<'VALUES'
+          config: {workerThreads: 4}
+          autoscaling: &scale {enabled: true, targetMemoryUtilizationPercentage: 70}
+          extraEnv: &env [{name: EXAMPLE, value: "yes"}]
+          extraVolumes: &volumes [{name: scratch, emptyDir: {}}]
+          extraVolumeMounts: &mounts [{name: scratch, mountPath: /scratch}]
+          fonts: {enabled: true, existingClaim: shared-fonts, subPath: library}
+          engines:
+            text: {enabled: false}
+            gotenberg:
+              enabled: true
+              apiTimeout: 120s
+              apiStartTimeout: 30s
+              libreoffice: {autoStart: false, maxQueueSize: 0, restartAfter: 80, startTimeout: 20s}
+              chromium: {autoStart: true, maxQueueSize: 5, restartAfter: 50, startTimeout: 10s}
+              extraArgs: [--log-level=debug]
+              autoscaling: *scale
+              extraEnv: *env
+              extraVolumes: *volumes
+              extraVolumeMounts: *mounts
+            onlyoffice:
+              enabled: true
+              existingSecret: jwt
+              converter: {maxProcessCount: 4, timeout: 1000, maxDownloadBytes: 52428800}
+              localConfig: {FileConverter: {converter: {timeout: 2000}}}
+              autoscaling: *scale
+              extraEnv: *env
+              extraVolumes: *volumes
+              extraVolumeMounts: *mounts
+          VALUES
+          for pattern in 'kind: HorizontalPodAutoscaler' 'averageUtilization: 70' 'name: EXAMPLE' \
+            'mountPath: /scratch' 'claimName: "shared-fonts"' 'subPath: "library"'; do
+            test "$(grep -Fc "$pattern" tuned.yaml)" = 3
+          done
+          test "$(grep -c '^  replicas:' tuned.yaml)" = 0
+          test "$(grep -A1 '^          args:' tuned.yaml | tail -1)" = '            - gotenberg'
+          for pattern in 'PAGIFY_TEXT_ENABLED: "false"' 'TOKIO_WORKER_THREADS: "4"' \
+            --api-timeout=120s --api-start-timeout=30s --libreoffice-auto-start=false \
+            --libreoffice-max-queue-size=0 --libreoffice-restart-after=80 --libreoffice-start-timeout=20s \
+            --chromium-auto-start=true --chromium-max-queue-size=5 --chromium-restart-after=50 \
+            --chromium-start-timeout=10s --log-level=debug '"maxprocesscount": 4' '"timeout": 2000' \
+            '"maxDownloadBytes": 52428800' checksum/onlyoffice-config GENERATE_FONTS; do
+            grep -F -- "$pattern" tuned.yaml
+          done
+          helm template pagify charts/pagify --set fonts.enabled=true,fonts.initContainer.image=example \
+            --set engines.gotenberg.enabled=true,engines.gotenberg.externalUrl=http://external:3000 \
+            --set engines.gotenberg.autoscaling.enabled=true > init.yaml
+          grep -F 'mountPath: /fonts' init.yaml
+          test "$(grep -c '^kind: HorizontalPodAutoscaler' init.yaml)" = 0
+          helm template pagify charts/pagify --set fonts.enabled=true,fonts.volume.hostPath.path=/fonts | grep -F 'hostPath:'
