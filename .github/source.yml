@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "b1375f02d779a038bedc4366503ee790207a43dd"
+  sha: "c47efc40bf67bc3382825bc5f08273655065d5f5"
   ref_type: "branch"
-  ref_name: "ao/cusco-react-migration/feat-cusco-607"
-  run_id: 52937808043
+  ref_name: "main"
+  run_id: 52937878120
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(frontend): migrate Cusco financial, quote and stock routes to opt-in React"
+  message: "fix(omsk): diagnose Apihome failures without exposing identity data (#618)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:14:52Z"
+  created_at: "2026-12-31T09:15:25Z"
