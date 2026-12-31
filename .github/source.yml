@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "431e330cc14789b2065fe1b034819febb2934a34"
+  sha: "38dd6d79a9244d578f677b38f8ab30cb62ff6f5a"
   ref_type: "branch"
-  ref_name: "ao/repotea-319-setting"
-  run_id: 52947140611
+  ref_name: "ao/cusco-orders/order-pages"
+  run_id: 52947482975
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(frontend): confirm before discarding settings rule drafts on cancel"
+  message: "fix(omsk-web-react): guard Cusco sessions, print selections and order drafts"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:21:31Z"
+  created_at: "2026-12-31T10:24:32Z"
