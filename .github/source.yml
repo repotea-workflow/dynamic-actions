@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "78190eb71d07592d06a4221520ff08d13d31ff45cfdd5b07034031b7652977fe"
+  sha: "96f28f0f55c373399a4bd7ae3f293c277bc4f9ec4eae6ac7461d01f5b1318ecf"
   ref_type: "branch"
   ref_name: "feat/77-excel-sheets"
-  run_id: 53024430876
+  run_id: 53026553604
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(excel): decode XLS worksheet names with fixed-size byte pairs"
+  message: "docs(openapi): illustrate worksheet selection and visible names"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T19:21:16Z"
+  created_at: "2026-12-31T19:36:54Z"
