@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "01b0d7abf7b38560df3fb805085c532479778409"
+  sha: "d44704e4870a269a70280d8e442ee5b5e89b477e"
   ref_type: "branch"
   ref_name: "feat/ztoms-617-apihome-tls"
-  run_id: 52970090873
+  run_id: 52971611275
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): scope expired-cert parity to verified Apihome chain and hostname"
+  message: "fix(omsk): enforce current intermediate validity on expired leaf parity"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T13:07:40Z"
+  created_at: "2026-12-31T13:17:54Z"
