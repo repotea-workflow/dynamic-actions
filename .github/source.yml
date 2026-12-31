@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "96473c418b842dd93f3a3ccd5856399ba1316df6"
+  sha: "b6913fe6beba3029710c3934e1f12e47bb6b1b64"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52928791573
+  ref_name: "ao/cusco-react/feat/cusco-pilots"
+  run_id: 52931302263
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(frontend): scaffold OMS-K React dashboard and hybrid Vue host (#612)\n\n* feat(frontend): add OMS-K React shell and same-origin hybrid page host\n\n* fix(omsk-control): preserve pending Vue forms and guard dirty hybrid exits"
+  message: "feat(frontend): ship Cusco address and tax catalog React pilots under /next/"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T08:08:47Z"
+  created_at: "2026-12-31T08:27:15Z"
