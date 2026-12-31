@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "61a2cb6df3f3ea883f491f385b9072201d37fdb3"
+  sha: "1bb4b130c5bdfe7feef80e9b62b09ec455ff3d1e"
   ref_type: "branch"
-  ref_name: "ao/cusco-warehouse/feat/cusco-warehouse"
-  run_id: 52949528646
+  ref_name: "ao/cusco-orders/order-pages"
+  run_id: 52949931614
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(warehouse): verify both app dispatch paths after Roman migration"
+  message: "fix(omsk-web-react): validate selected orders without crossing item boundaries"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:38:43Z"
+  created_at: "2026-12-31T10:41:43Z"
