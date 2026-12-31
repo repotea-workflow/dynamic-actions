@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "6ba7fd50f76feade25907e9ecf1fbff45ff8a627"
+  sha: "5ee7369ab9cc0214b2dbb4a100364970bdd05340"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52950497674
+  ref_name: "ao/repotea-319-setting"
+  run_id: 52951246766
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): migrate ten Cusco warehouse pages behind opt-in rollout (#627)\n\n* feat(omsk-web-react): migrate ten Cusco warehouse routes behind opt-in rollout\n\n* fix(warehouse): bind to Vue session and preserve trace work across tabs\n\n* test(warehouse): verify both app dispatch paths after Roman migration"
+  message: "fix(frontend): confirm before discarding settings rule drafts on cancel"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:45:44Z"
+  created_at: "2026-12-31T10:51:17Z"
