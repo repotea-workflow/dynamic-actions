@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "80e2e0c0d1fa952876c6ec921f940f22b3d8615f"
+  sha: "4a4b0ba1f77020541d783138c2e81b62591b6fd7"
   ref_type: "branch"
-  ref_name: "chore/verify-final-routes"
-  run_id: 52900870747
+  ref_name: "main"
+  run_id: 52902196000
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk): verify crate weighing rollbacks and funded retry in cold pairs"
+  message: "fix(omsk): match identity debit timestamps and verify 14 routes (#601)\n\n* fix(omsk): fill missing identity debit timestamps and verify final route parity\n\n* test(omsk): verify crate weighing rollbacks and funded retry in cold pairs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T04:23:37Z"
+  created_at: "2026-12-31T04:34:21Z"
