@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "201b8304dfb16da37bc2d177d938c2b4fedfbd7a"
+  sha: "c0430f4a52268ca67fc52528e520aeda27db69cd"
   ref_type: "branch"
-  ref_name: "ao/cusco-orders/order-pages"
-  run_id: 52953246246
+  ref_name: "main"
+  run_id: 52954219831
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): reject ambiguous persisted order numbers before writes"
+  message: "feat(omsk-web-react): migrate six Cusco order workflows behind opt-in rollout (#628)\n\n* feat(omsk-web-react): add six opt-in Cusco order workflows\n\n* fix(omsk-web-react): bind order workflows to the Cusco session and handle partial exports\n\n* fix(omsk-web-react): guard Cusco sessions, print selections and order drafts\n\n* fix(omsk-web-react): validate selected orders without crossing item boundaries\n\n* fix(omsk-web-react): reject ambiguous persisted order numbers before writes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T11:06:02Z"
+  created_at: "2026-12-31T11:12:35Z"
