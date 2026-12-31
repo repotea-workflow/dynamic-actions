@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "e4756cc121ce835f4bd2cf16a4feb5e5c8f004b4"
+  sha: "814cd10ad83bb51ef57237c883ba9c16cb378c2d"
   ref_type: "branch"
-  ref_name: "ao/repotea-319-setting"
-  run_id: 52944738157
+  ref_name: "main"
+  run_id: 52945339212
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(frontend): confirm before discarding settings rule drafts on cancel"
+  message: "feat(frontend): migrate eight Cusco financial, quote and stock routes to opt-in React (#621)\n\n* feat(frontend): migrate Cusco financial, quote and stock routes to opt-in React\n\n* fix(frontend): guard financial batches, reconcile quotes and pause busy scanners"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:04:32Z"
+  created_at: "2026-12-31T10:08:47Z"
