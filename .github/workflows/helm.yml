@@ -54,8 +54,11 @@ jobs:
           grep -F 'kind: HTTPRoute' external.yaml
           test "$(grep -c '^kind: Deployment' external.yaml)" = 1
           grep -F 'PAGIFY_TEXT_ENABLED: "true"' default.yaml
-          test "$(grep -c '^          args:' engines.yaml)" = 0
-          test "$(grep -c 'custom-fonts\|local-production-linux.json\|^kind: HorizontalPodAutoscaler' engines.yaml)" = 0
+          grep -F 'PAGIFY_CONVERT_TIMEOUT_SECS: "600"' default.yaml
+          grep -F -- '--api-timeout=600s' engines.yaml
+          grep -F '"timeout": 600000' engines.yaml
+          grep -F 'mountPath: /etc/onlyoffice/documentserver/local-production-linux.json' engines.yaml
+          test "$(grep -c 'custom-fonts\|^kind: HorizontalPodAutoscaler' engines.yaml)" = 0
       - name: Verify engine tuning, autoscaling and shared fonts
         run: |
           helm template pagify charts/pagify -f - > tuned.yaml <<'VALUES'

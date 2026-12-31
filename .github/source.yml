@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "efa5e07c1a1086ace78ad032de787fb0d4a8f482759220ed5413433c41aaa23c"
+  sha: "1471c988d774a7ff1d23a108c9b59dcf56cc5669a7245ebd8e9846c22359fc4b"
   ref_type: "branch"
   ref_name: "chore/79-timeout"
-  run_id: 53016544091
+  run_id: 53016831237
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(config): increase default conversion timeout to 600 seconds"
+  message: "test(helm): verify default backend conversion deadlines"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T18:24:43Z"
+  created_at: "2026-12-31T18:27:09Z"
