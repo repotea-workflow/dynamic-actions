@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "38dd6d79a9244d578f677b38f8ab30cb62ff6f5a"
+  sha: "4ebc706b5a5aafb8b372c9a7676247be131184d0"
   ref_type: "branch"
-  ref_name: "ao/cusco-orders/order-pages"
-  run_id: 52947482975
+  ref_name: "main"
+  run_id: 52948097770
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): guard Cusco sessions, print selections and order drafts"
+  message: "feat(frontend): migrate 11 Roman routes to opt-in React pages (#615)\n\n* feat(frontend): migrate Roman workflows to opt-in React pages\n\n* fix(roman): preserve print selections and tab drafts across updates\n\n* test(frontend): verify combined Cusco and Roman rollout after #614\n\n* fix(roman): stop batches on session changes and block stale print targets\n\n* fix(roman): verify the session immediately before printer dispatch"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:24:32Z"
+  created_at: "2026-12-31T10:28:24Z"
