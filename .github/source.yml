@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "814cd10ad83bb51ef57237c883ba9c16cb378c2d"
+  sha: "4f270e4c951b819d2fdc56d5d64d5e38b6246b5e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 52945339212
+  ref_name: "ao/cusco-warehouse/feat/cusco-warehouse"
+  run_id: 52946783146
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(frontend): migrate eight Cusco financial, quote and stock routes to opt-in React (#621)\n\n* feat(frontend): migrate Cusco financial, quote and stock routes to opt-in React\n\n* fix(frontend): guard financial batches, reconcile quotes and pause busy scanners"
+  message: "fix(warehouse): bind to Vue session and preserve trace work across tabs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T10:08:47Z"
+  created_at: "2026-12-31T10:19:18Z"
