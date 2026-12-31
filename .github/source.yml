@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "36739a17f85384dd40283ae14d5b03368ec9b8b8"
+  sha: "f16504776c580f5e7a12980279cbe19bb9e84976"
   ref_type: "branch"
-  ref_name: "ao/repotea-319-setting"
-  run_id: 52942555506
+  ref_name: "ao/cusco-orders/order-pages"
+  run_id: 52942977069
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(frontend): defer settings readiness, guard edits and render LODOP templates"
+  message: "fix(omsk-web-react): bind order workflows to the Cusco session and handle partial exports"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:49:02Z"
+  created_at: "2026-12-31T09:51:55Z"
