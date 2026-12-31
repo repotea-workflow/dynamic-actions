@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "b6913fe6beba3029710c3934e1f12e47bb6b1b64"
+  sha: "f9f3a4fb13eea006161abb8a2250a95f137a097b"
   ref_type: "branch"
-  ref_name: "ao/cusco-react/feat/cusco-pilots"
-  run_id: 52931302263
+  ref_name: "ao/cusco-migration/feat-cusco-605"
+  run_id: 52932835784
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(frontend): ship Cusco address and tax catalog React pilots under /next/"
+  message: "feat(omsk-web-react): add opt-in Cusco dashboard, products and outlets"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T08:27:15Z"
+  created_at: "2026-12-31T08:38:24Z"
