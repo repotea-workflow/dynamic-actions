@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "d7e2085598b237f3422cf42fcca6fc3cd18174f93f292d411e76ec970c25d18e"
+  sha: "efa5e07c1a1086ace78ad032de787fb0d4a8f482759220ed5413433c41aaa23c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53015123696
+  ref_name: "chore/79-timeout"
+  run_id: 53016544091
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): migrate Pagify to Kangumi dyn-ci (#76)\n\nCloses #75"
+  message: "chore(config): increase default conversion timeout to 600 seconds"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T18:14:56Z"
+  created_at: "2026-12-31T18:24:43Z"
