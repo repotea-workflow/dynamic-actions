@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "ebc9c65c844bdb22c2c1fe35dcc0d36fc7a72ae9"
+  sha: "b1375f02d779a038bedc4366503ee790207a43dd"
   ref_type: "branch"
-  ref_name: "feat/roman-610"
-  run_id: 52937059809
+  ref_name: "ao/cusco-react-migration/feat-cusco-607"
+  run_id: 52937808043
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(roman): preserve print selections and tab drafts across updates"
+  message: "feat(frontend): migrate Cusco financial, quote and stock routes to opt-in React"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:09:34Z"
+  created_at: "2026-12-31T09:14:52Z"
