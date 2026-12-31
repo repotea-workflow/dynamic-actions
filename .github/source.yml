@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "80903ed32c6c9266934d4115b7b774b4e7790cf6"
+  sha: "e4756cc121ce835f4bd2cf16a4feb5e5c8f004b4"
   ref_type: "branch"
-  ref_name: "ao/cusco-react-migration/feat-cusco-607"
-  run_id: 52943772042
+  ref_name: "ao/repotea-319-setting"
+  run_id: 52944738157
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(frontend): guard financial batches, reconcile quotes and pause busy scanners"
+  message: "fix(frontend): confirm before discarding settings rule drafts on cancel"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T09:57:44Z"
+  created_at: "2026-12-31T10:04:32Z"
