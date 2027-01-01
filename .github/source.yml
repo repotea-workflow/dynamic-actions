@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "990643b292f06c423ecf66013bf278e3bd948a0f"
+  sha: "f46f9a86bca0280e2eb7351012535145971d6111"
   ref_type: "branch"
-  ref_name: "ao/repotea-355-roman-3c"
-  run_id: 53198641301
+  ref_name: "main"
+  run_id: 53199331969
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): redesign Roman air order creation and crate workflows"
+  message: "feat(omsk): redesign Cusco warehouse and stock workflows (#678)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T20:58:13Z"
+  created_at: "2027-01-01T21:03:45Z"
