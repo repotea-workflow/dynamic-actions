@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "5b866dcbdfb307c09efc8f1f3cfd45fcc08a4147"
+  sha: "e76ba1c18aa368fecc52ed3aedd8582bec7b23a8"
   ref_type: "branch"
-  ref_name: "fix/gprinter-529-530-531-learning-print-bluetooth"
-  run_id: 53183244009
+  ref_name: "main"
+  run_id: 53185550784
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(learning): await Android display metrics and use a valid Quick Text ID"
+  message: "fix(print): stabilize learning previews and stream A4 Bluetooth jobs (#551)\n\nCapture measured learning columns after layout, serialize bounded native writes, and verify GP-M821 ESC zlib raster parity on full A4 sheets. Fixes #530. Refs #529 and #531; physical printer acceptance remains pending."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:50:07Z"
+  created_at: "2027-01-01T19:08:54Z"
