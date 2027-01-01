@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "2f58bd9067573f6edf0ffe078aedcb83bd1715f2"
+  sha: "25edcc1e18c13608279d4e35cf6d864d0de399cb"
   ref_type: "branch"
-  ref_name: "ao/roman-redesign-2/roman-3b"
-  run_id: 53204792607
+  ref_name: "main"
+  run_id: 53204838490
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): send Roman crate filters and refine dialog focus and mobile lookup"
+  message: "feat(omsk-web-react): redesign Roman dashboard, categories and warehouse workflows (#681)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T21:49:27Z"
+  created_at: "2027-01-01T21:49:48Z"
