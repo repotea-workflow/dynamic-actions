@@ -59,6 +59,19 @@ jobs:
           grep -F '"timeout": 600000' engines.yaml
           grep -F 'mountPath: /etc/onlyoffice/documentserver/local-production-linux.json' engines.yaml
           test "$(grep -c 'custom-fonts\|^kind: HorizontalPodAutoscaler' engines.yaml)" = 0
+      - name: Verify server rollout strategy
+        run: |
+          for storage in persistence.enabled=false 'persistence.enabled=true,persistence.accessModes[0]=ReadWriteMany'; do
+            helm template pagify charts/pagify -s templates/deployment.yaml --set "$storage" |
+              yq -e '.spec.strategy | (.type == "RollingUpdate" and .rollingUpdate.maxUnavailable == 0 and .rollingUpdate.maxSurge == 1)'
+          done
+          for mode in ReadWriteOnce ReadWriteOncePod; do
+            helm template pagify charts/pagify -s templates/deployment.yaml --set "persistence.enabled=true,persistence.accessModes[0]=$mode" |
+              yq -e '.spec.strategy | (.type == "Recreate" and (has("rollingUpdate") | not))'
+          done
+          helm template pagify charts/pagify -s templates/deployment.yaml --set strategy.rollingUpdate.maxUnavailable=1,strategy.rollingUpdate.maxSurge=0 |
+            yq -e '.spec.strategy.rollingUpdate | (.maxUnavailable == 1 and .maxSurge == 0)'
+          if helm template pagify charts/pagify --set strategy.rollingUpdate.maxSurge=0; then exit 1; fi
       - name: Verify engine tuning, autoscaling and shared fonts
         run: |
           helm template pagify charts/pagify -f - > tuned.yaml <<'VALUES'
