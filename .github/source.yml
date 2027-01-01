@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "0e22993a029f51a3f2e04fd72d015046284a83b0"
+  sha: "73061e05ce14e73e33903308984806e95c05940c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53104772839
+  ref_name: "ci/wps-converter-ferry-sz"
+  run_id: 53105344062
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wps-converter): push to Hong Kong ACR first then mirror to Shenzhen ACR (#19)"
+  message: "ci(wps-converter): sync Hong Kong ACR image to Shenzhen ACR via Ferry"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T07:07:46Z"
+  created_at: "2027-01-01T07:13:12Z"

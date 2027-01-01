@@ -102,21 +102,18 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-      - name: Copy published image to Aliyun ACR Shenzhen
-        env:
-          SRC_CREDS: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}:${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
-          DST_CREDS: ${{ secrets.CR_ALI_USERNAME_JOECHOW }}:${{ secrets.CR_ALI_PASSWORD_JOECHOW }}
-          SHA: ${{ steps.checkout.outputs.sha }}
-          VERSION: ${{ steps.meta.outputs.wps_version }}
-        run: |
-          set -euo pipefail
-          for tag in "sha-$SHA" "wps-$VERSION"; do
-            skopeo copy --override-os linux --override-arch amd64 \
-              --src-creds "$SRC_CREDS" \
-              --dest-creds "$DST_CREDS" \
-              "docker://${IMAGE_HK}:${tag}" \
-              "docker://${IMAGE_SZ}:${tag}"
-          done
+      - name: Sync to Aliyun ACR Shenzhen via Ferry
+        uses: repotea-workspace/kangumi/github-actions/ferry@main
+        with:
+          version: ferry-v0.2.0
+          source: ${{ env.IMAGE_HK }}@${{ steps.build.outputs.digest }}
+          source-username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
+          source-password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+          target-repo: coohub/repotea-workflow_opscraft_wps-converter
+          target-tags: sha-${{ steps.checkout.outputs.sha }},wps-${{ steps.meta.outputs.wps_version }}
+          platform: linux/amd64
+          relay-url: https://ferry.iprtapp.com
+          relay-token: ${{ secrets.FERRY_TOKEN }}
 
       - name: Summarize published image
         env:
