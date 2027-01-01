@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "c45b53d7522b948865f6c5890b9821df0a20b4f0"
+  sha: "d4f5484d1757ceb1645dca74fc911bb8ee9a6342"
   ref_type: "branch"
   ref_name: "fix/ztoms-635-datatable-ui-polish"
-  run_id: 53182105297
+  run_id: 53189238811
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): unify shadcn navigation and editable data tables (#635)"
+  message: "fix(omsk-web-react): address sidebar, action and pagination review for #635"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:40:34Z"
+  created_at: "2027-01-01T19:39:34Z"
