@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "972696afd7d07fc49b221250985b515ae6891bdfde0a64b0235940a63467d73e"
+  sha: "d02144185863d8294aa8d4b812f04cfbf39a102b90dd60f49faaf7c602dc8654"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53180821287
+  ref_name: "fix/130-openapi-public"
+  run_id: 53180857254
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(pdf-flatten): embed missing fonts and select a verified flattening path (#128)\n\nCloses #127"
+  message: "fix(auth): keep OpenAPI public by default when authentication is enabled"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:30:08Z"
+  created_at: "2027-01-01T18:30:22Z"
