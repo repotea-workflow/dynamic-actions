@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "15b706735024a03e3405c50f9b70991ff737b342fb76484696f5a074b256444a"
+  sha: "13934d0ed783e226ae777b750732fc904f1ebe4cf23edcfe6f40f15909161d65"
   ref_type: "branch"
   ref_name: "fix/94-office-audit"
-  run_id: 53134412366
+  run_id: 53135134814
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): compare decoded relationship names as strings"
+  message: "fix(office): preserve fast XML inspection and exercise legacy uploads through mock"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:50:52Z"
+  created_at: "2027-01-01T11:57:59Z"
