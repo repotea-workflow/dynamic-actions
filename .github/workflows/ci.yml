@@ -57,6 +57,7 @@ jobs:
         ports:
         - 127.0.0.1:13306:3306
     env:
+      PAGIFY_BUILD_VERSION: 1.2.3-ci
       PAGIFY_TEST_POSTGRES_URL: postgres://postgres@127.0.0.1:15432/postgres
       PAGIFY_TEST_MYSQL_URL: mysql://root@127.0.0.1:13306/pagify
     steps:
