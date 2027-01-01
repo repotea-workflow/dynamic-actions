@@ -115,11 +115,12 @@ jobs:
           cargo build --locked --release -p pagify-server
           mkdir -p dist
           cp target/release/pagify-server dist/
+          cp target/release/pagify dist/
           tar -czf "${{ matrix.archive }}" -C dist .
       - if: runner.os == 'Windows'
         run: |
           cargo build --locked --release -p pagify-server -p pagify-worker-msoffice
-          Compress-Archive -Path target/release/pagify-server.exe,target/release/pagify-worker-msoffice.exe -DestinationPath '${{ matrix.archive }}'
+          Compress-Archive -Path target/release/pagify.exe,target/release/pagify-server.exe,target/release/pagify-worker-msoffice.exe -DestinationPath '${{ matrix.archive }}'
       - uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.archive }}

@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "7933d6cee3fb6caaa4a4e3e40591d98e8714d3690ec431f04c1ed5a622e5bb40"
-  ref_type: "tag"
-  ref_name: "v0.0.14"
-  run_id: 53150308233
+  sha: "eb7005eacc070afc5212d0699c5dda5e3677190034b9605c5db26a94ad202c56"
+  ref_type: "branch"
+  ref_name: "main"
+  run_id: 53150431617
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): accept renamed legacy documents and optimize pdf-image JPEGs (#111)"
+  message: "feat(auth): support ML-DSA-65 and Ed25519 JWTs, static keys and managed API keys (#106)\n\n* feat(auth): protect Pagify APIs with signed JWTs and static or database keys\n\n* chore(office): apply rustfmt to the legacy format match from #105\n\n* fix(helm): restrict authentication secret references to supported keys\n\n* feat(auth): route pfy_s_, pfy_k_ and compact JWT credentials without fallback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:15:24Z"
+  created_at: "2027-01-01T14:16:22Z"
