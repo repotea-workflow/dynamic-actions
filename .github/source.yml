@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "050325e3213d030d8fabaf1513beaae01d5b5551"
+  sha: "dead033c1fb09fbe708d1356985bede29a1dfaa2"
   ref_type: "branch"
-  ref_name: "ci/incremental-ferry-mirror"
-  run_id: 53134865424
+  ref_name: "ci/mirror-parallel-6"
+  run_id: 53135195529
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "ci(mirror): mirror only changed entries in parallel with direct Ferry fast-path"
+  message: "ci(mirror): increase max-parallel from 4 to 6"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:55:33Z"
+  created_at: "2027-01-01T11:58:34Z"

@@ -138,7 +138,7 @@ jobs:
     if: needs.parse-config.outputs.has_images == 'true'
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 6
       matrix: ${{ fromJson(needs.parse-config.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v6
