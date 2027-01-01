@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "48d7c11141372474144bbb1209821b6af36540971b1536d041bfa07f7d09f1f1"
+  sha: "241cae84d349aba18e38cbb63db87e15b9c940e25a6926ed38ec7dcae31a7e66"
   ref_type: "branch"
   ref_name: "feat/112-outline"
-  run_id: 53157871183
+  run_id: 53158746363
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(pdf-flatten): outline PDF text with Ghostscript while defaulting to raster"
+  message: "docs(openapi): provide a flatten mode example for both endpoints"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T15:20:43Z"
+  created_at: "2027-01-01T15:27:59Z"
