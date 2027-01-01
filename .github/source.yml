@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "53b1eb85368ca31b6230c86beeefdcefe8927e600fcc2d077a2a2ca403cf3983"
+  sha: "e44c2d2a5f5453d506d1ddeb23ab53dfb2192d59821729299fa7ec5af423572e"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53130590741
+  ref_name: "fix/91-cfb-clsid"
+  run_id: 53130729578
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(wps): recycle idle workers without losing readiness (#90)"
+  message: "fix(office): accept WPS compound files with non-zero HeaderCLSID"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:15:07Z"
+  created_at: "2027-01-01T11:16:20Z"
