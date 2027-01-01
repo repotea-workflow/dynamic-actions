@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "acc419d8cd3e2f0b29098370f1b1f52bd423e1e019aacde6bb9fa0b2f63e932c"
+  sha: "eb635c56014d1e2b91cd0976bcc2e50da3985dc7c7e66a34e83f1ba10e4a06a8"
   ref_type: "branch"
   ref_name: "feat/103-auth"
-  run_id: 53145178471
+  run_id: 53145667490
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(auth): protect Pagify APIs with signed JWTs and static or database keys"
+  message: "fix(helm): restrict authentication secret references to supported keys"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T13:29:32Z"
+  created_at: "2027-01-01T13:33:38Z"
