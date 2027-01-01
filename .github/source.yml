@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "43d3e32ff35427c78dad0df6028ca2718ea629d7"
+  sha: "1f54e604f51bcc1b6aaa70af20c7c528512af0be"
   ref_type: "branch"
-  ref_name: "chore/wps-converter-image-env-names"
-  run_id: 53097594639
+  ref_name: "main"
+  run_id: 53097606334
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(wps-converter): use symmetric IMAGE_SZ and IMAGE_HK env names"
+  message: "chore(wps-converter): use symmetric IMAGE_SZ and IMAGE_HK env names (#16)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T05:59:06Z"
+  created_at: "2027-01-01T05:59:11Z"
