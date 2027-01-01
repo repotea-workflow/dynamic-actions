@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "dcf9905046561f3a782450de1d110dab89a09dbb"
+  sha: "6853b3cf3adcef854bcfacfcc1c8b3d0168260d7"
   ref_type: "branch"
-  ref_name: "fix/gprinter-ocr-and-wrong-question"
-  run_id: 53175238460
+  ref_name: "fix/gprinter-529-530-531-learning-print-bluetooth"
+  run_id: 53175372045
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wrong-question): select practice by catalog grade and subject"
+  message: "fix(print): capture stable learning columns and stream large Bluetooth jobs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:44:24Z"
+  created_at: "2027-01-01T17:45:31Z"
