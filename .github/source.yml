@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "20b8b97b122a39bab3e0f40a5dd53dd981a8d8d3b4bcd08d0aef7946abc5ab59"
-  ref_type: "tag"
-  ref_name: "v0.0.10"
-  run_id: 53132017033
+  sha: "31753fa35f752e2591510d40c82409906879f57d10655ac04b62d5b14017aa27"
+  ref_type: "branch"
+  ref_name: "feat/93-source-cache"
+  run_id: 53133754711
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): accept WPS compound files with non-zero HeaderCLSID (#92)"
+  message: "feat(cache): reuse bounded, header-scoped URL sources across conversions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:28:45Z"
+  created_at: "2027-01-01T11:44:39Z"
