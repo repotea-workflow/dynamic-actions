@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "eb635c56014d1e2b91cd0976bcc2e50da3985dc7c7e66a34e83f1ba10e4a06a8"
+  sha: "3fce7a1de1b35ce61b5afc714a86bcb4b35c0884344fcc7cf8c1e5ff56220bc1"
   ref_type: "branch"
   ref_name: "feat/103-auth"
-  run_id: 53145667490
+  run_id: 53148460949
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(helm): restrict authentication secret references to supported keys"
+  message: "feat(auth): route pfy_s_, pfy_k_ and compact JWT credentials without fallback"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T13:33:38Z"
+  created_at: "2027-01-01T13:59:18Z"
