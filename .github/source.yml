@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "f3b6a4ce6be6d3420e477b10a4347728ccd26b77"
+  sha: "4d85e57426a85a4366b738484a758fd283c3e715"
   ref_type: "branch"
-  ref_name: "fix/wps-converter-skopeo-hk"
-  run_id: 53101728425
+  ref_name: "main"
+  run_id: 53101738439
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wps-converter): mirror Shenzhen ACR image to Hong Kong ACR via skopeo"
+  message: "fix(wps-converter): mirror Shenzhen ACR image to Hong Kong ACR via skopeo (#17)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T06:38:30Z"
+  created_at: "2027-01-01T06:38:37Z"
