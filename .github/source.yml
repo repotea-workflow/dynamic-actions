@@ -3,15 +3,15 @@ source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
   sha: "406515f4a211e0daef26f845f1184b871741c5d50e10534c5c97188974dcc390"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 53168888310
+  ref_type: "tag"
+  ref_name: "v0.0.16"
+  run_id: 53168904457
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "fix(office): accept MHTML legacy exports starting with any RFC 2822 header (#121)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T16:52:22Z"
+  created_at: "2027-01-01T16:52:45Z"
