@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "3d3d6cf87cbbc00031387a34a25306c3819783622f4679361235e69e583119e1"
+  sha: "ef5a12e1da9e50024dbeab7a9a03ec03dd568d6b0cfaa5297d9328a33ccc832a"
   ref_type: "branch"
-  ref_name: "fix/perf-108-pptx-inspect"
-  run_id: 53151095311
+  ref_name: "feat/110-pdf-flatten"
+  run_id: 53151297175
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(routing): prefer office engines for media-heavy presentations"
+  message: "refactor(engine): rename pdf-image to pdf-flatten with a request-only alias"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:21:53Z"
+  created_at: "2027-01-01T14:23:47Z"
