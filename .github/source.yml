@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "9736c5f866da084fd74ceacd0d58a495962a1edb"
+  sha: "0bb0ce5972dfc8fd758d58ac76e795ad0c0a2d34"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53190775900
+  ref_name: "feat/ztoms-cusco-2a-dashboard-outlets"
+  run_id: 53192690566
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): unify shadcn shells, table editing and pagination (#674)\n\n* fix(omsk): unify shadcn navigation and editable data tables (#635)\n\n* fix(omsk-web-react): address sidebar, action and pagination review for #635"
+  message: "feat(omsk): redesign Cusco dashboard and outlet management"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T19:52:29Z"
+  created_at: "2027-01-01T20:08:29Z"
