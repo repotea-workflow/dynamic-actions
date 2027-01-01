@@ -3,15 +3,15 @@ source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
   sha: "e43a359f00f8a7a19eeef13c8c38cd005100b1d9a36312645f7f6a6ffdc5747f"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 53088873373
+  ref_type: "tag"
+  ref_name: "v0.0.8"
+  run_id: 53089281614
   run_attempt: 1
-  workflow: ".github/workflows/trigger-branch.yml"
+  workflow: ".github/workflows/trigger-tag.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
   message: "feat(scaling): share staging and artifacts across Pagify replicas (#86)\n\nCloses #84"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T04:32:07Z"
+  created_at: "2027-01-01T04:36:06Z"
