@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "afdc7733955d717d8435385a46ac6ab1b1d0d206136ab59d9add574e41d3f5a0"
+  sha: "7930e0dc02a81599430ab5311fe400357488f06484a1448ed191e10449379b8e"
   ref_type: "branch"
-  ref_name: "fix/118-ole2-embedded-zip"
-  run_id: 53162027090
+  ref_name: "feat/auto-routing-pptx-xlsx"
+  run_id: 53164010026
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): check OLE2 CFB magic before ZipArchive EOF scan"
+  message: "fix(routing): prefer wps/gotenberg over artcraft for simple pptx and xlsx"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T15:55:43Z"
+  created_at: "2027-01-01T16:12:15Z"
