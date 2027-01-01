@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "2f004722ea64b5e7326cdefb05bb8d4a35453f8b"
+  sha: "050325e3213d030d8fabaf1513beaae01d5b5551"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53134879804
+  ref_name: "ci/incremental-ferry-mirror"
+  run_id: 53134865424
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "ci(mirror): mirror only changed entries in parallel with direct Ferry fast-path (#22)"
+  message: "ci(mirror): mirror only changed entries in parallel with direct Ferry fast-path"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:55:25Z"
+  created_at: "2027-01-01T11:55:33Z"
