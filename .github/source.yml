@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "31753fa35f752e2591510d40c82409906879f57d10655ac04b62d5b14017aa27"
+  sha: "b54fb045525fac9dde0b80be389ba1cb0a27707824212168f7a9c6ff956eb10b"
   ref_type: "branch"
-  ref_name: "feat/93-source-cache"
-  run_id: 53133754711
+  ref_name: "fix/94-office-audit"
+  run_id: 53134097237
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(cache): reuse bounded, header-scoped URL sources across conversions"
+  message: "fix(office): recognize legacy exports and resolve Office package parts consistently"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:44:39Z"
+  created_at: "2027-01-01T11:47:51Z"
