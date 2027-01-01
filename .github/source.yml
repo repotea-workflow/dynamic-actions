@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "d02144185863d8294aa8d4b812f04cfbf39a102b90dd60f49faaf7c602dc8654"
+  sha: "802aa127385d81bdee5ffb0d2de5fa713093c81f3a083a9af3b2c4fde5407c5e"
   ref_type: "branch"
-  ref_name: "fix/130-openapi-public"
-  run_id: 53180857254
+  ref_name: "main"
+  run_id: 53182537672
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(auth): keep OpenAPI public by default when authentication is enabled"
+  message: "fix(auth): keep OpenAPI public by default when authentication is enabled (#132)\n\nCloses #130"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:30:22Z"
+  created_at: "2027-01-01T18:44:06Z"
