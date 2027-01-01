@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "26634e3097c5911fb3ec740c01c4a1099ebf8476"
+  sha: "13d9d00a9d5f7dba3efb315106a4aadec5946fee"
   ref_type: "branch"
   ref_name: "fix/gprinter-editor-border-image-emoji"
-  run_id: 53176658113
+  run_id: 53179037385
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): render image fits and smooth borders and keep editor icons available"
+  message: "test(mobile): load bundled editor icons from both Flutter test roots"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:56:17Z"
+  created_at: "2027-01-01T18:15:50Z"
