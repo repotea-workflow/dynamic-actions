@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "36701e56dd0860c5bbe5fb3449c72d1ef92557f3a135b242c5a9a3d3b2897135"
+  sha: "53b1eb85368ca31b6230c86beeefdcefe8927e600fcc2d077a2a2ca403cf3983"
   ref_type: "branch"
-  ref_name: "feat/89-wps-idle-recycle"
-  run_id: 53128080385
+  ref_name: "main"
+  run_id: 53130590741
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(wps): recycle idle workers without losing readiness"
+  message: "feat(wps): recycle idle workers without losing readiness (#90)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T10:51:46Z"
+  created_at: "2027-01-01T11:15:07Z"
