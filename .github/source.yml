@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "26b793acde5298d5a91ea2754da03928371ab28d"
+  sha: "f574195c39b09542ba7e3227eaf0f069276135bd"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53180141619
+  ref_name: "fix/gprinter-536-537-545-546"
+  run_id: 53183246714
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): honor inch dimensions and refresh the profile card after edits (#548)\n\n* fix(mobile): apply profile units and refresh avatar and nickname after edits\n\n* fix(profile): avoid circular invalidation and scope avatar downloads to sessions\n\n* fix(profile): keep avatar downloads stable within the restored session"
+  message: "fix(mobile): enable catalog font selection only after preparation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:24:33Z"
+  created_at: "2027-01-01T18:49:54Z"
