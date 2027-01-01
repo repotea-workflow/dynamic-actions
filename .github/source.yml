@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d760e81301ca005b32f20f632691a2a8f4610897"
-  ref_type: "tag"
-  ref_name: "v0.0.189"
-  run_id: 53134159385
+  sha: "c45b53d7522b948865f6c5890b9821df0a20b4f0"
+  ref_type: "branch"
+  ref_name: "fix/ztoms-635-datatable-ui-polish"
+  run_id: 53182105297
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): prevent cross-field account collisions and order ambiguous lookups (#625) (#634)\n\n* fix(omsk): serialize account identifier reservations across fields (#625)\n\n* fix(omsk): bind sessions by profile ID and reserve empty emails (#625)"
+  message: "fix(omsk): unify shadcn navigation and editable data tables (#635)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:48:30Z"
+  created_at: "2027-01-01T18:40:34Z"
