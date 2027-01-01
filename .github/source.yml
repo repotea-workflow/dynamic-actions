@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "08cc071a97c64ef7403d3221d9d51734e19f269d"
+  sha: "28678389391cb980ef46e5c8351f5ff3a58884e1"
   ref_type: "branch"
-  ref_name: "feat/shared-fonts-image"
-  run_id: 53102623738
+  ref_name: "main"
+  run_id: 53102635526
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(images): add shared-fonts multi-language and Office font bundle image"
+  message: "feat(images): add shared-fonts multi-language and Office font bundle image (#18)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T06:46:59Z"
+  created_at: "2027-01-01T06:47:06Z"
