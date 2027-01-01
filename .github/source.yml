@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "815318d18f2107261f042a1144282716e3f7534ba1efff689d04c0fd80462056"
+  sha: "704c316c9eec35030f8b37eade610124c8f9711387a0e828f1adf816e42c2590"
   ref_type: "branch"
-  ref_name: "fix/94-office-audit"
-  run_id: 53135983061
+  ref_name: "fix/97-difat-endofchain"
+  run_id: 53136029926
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): buffer compound inspection and exercise WPS with encryption streams"
+  message: "fix(compound): tolerate ENDOFCHAIN in CFB DIFAT entries produced by WPS Office"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T12:05:46Z"
+  created_at: "2027-01-01T12:06:18Z"
