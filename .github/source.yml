@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "7360456bee3e90fd8d45aa4988dc5cd657256bf660ec076061f25a5f351d0ca7"
-  ref_type: "tag"
-  ref_name: "v0.0.12"
-  run_id: 53141489845
+  sha: "13051a76ea6abb024a34883d0dbf590e2f471cffaced38cc54ecd48d36ef317f"
+  ref_type: "branch"
+  ref_name: "fix/104-legacy-office-fail-open"
+  run_id: 53145069053
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(text): decode UTF-16 and legacy text encodings before PDF rendering (#102)\n\nCloses #100."
+  message: "fix(office): delegate legacy Office CFB/HTML quirks to engines instead of hard-rejecting"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T12:56:13Z"
+  created_at: "2027-01-01T13:28:18Z"
