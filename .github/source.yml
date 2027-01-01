@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "5ebcccc175348f08e87741ddc1366a2abb786053"
+  sha: "a8e5cd05119a6e6f99158847abcf581abe3eea33"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53203108970
+  run_id: 53204007040
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): redesign Roman air order creation and crate workflows (#683)"
+  message: "feat(omsk-web-react): redesign Cusco task center and settings (#680)\n\n* feat(omsk-web-react): redesign Cusco settings and task workflows\n\n* fix(omsk-web-react): keep task progress and timestamps readable at compact widths\n\n* fix(omsk-web-react): keep existing apps configuration-only and size printer radios"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T21:35:12Z"
+  created_at: "2027-01-01T21:42:39Z"
