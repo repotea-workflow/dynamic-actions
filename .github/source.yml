@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "f24fcf27ddfa874cb1a9c4d60ba263b416281f52"
+  sha: "7f556ecb7276d228f39d0f1e91b8bcdaf841b3f1"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53192270485
+  run_id: 53192302794
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): preserve offline OCR layout and print subject-specific practice sheets (#549)\n\n* fix(mobile): preserve local OCR layout and print subject practice without duplicate content\n\n* fix(ocr): keep local image recognition offline regardless of developer settings\n\n* fix(wrong-question): show catalog practice counts and verify photo-only pagination\n\n* fix(wrong-question): select practice by catalog grade and subject\n\n* fix(wrong-question): vary every catalog practice set by grade"
+  message: "fix(mobile): clean black table notes and play offline and published tutorials (#552)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T20:04:59Z"
+  created_at: "2027-01-01T20:05:15Z"
