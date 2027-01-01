@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "700f41f4850de89ecbe6d3500e5af50cb3de0aa82ef92191cd33363220f5aec7"
+  sha: "978ea9b434c44a97e069a406fa40acccf73da5c600d174a808ccd51855419084"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53172216899
+  run_id: 53175528343
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(store): record the server release on conversion jobs (#124)\n\nCloses #123."
+  message: "fix(ci): eliminate inspector and WPS pool test races (#126)\n\nCloses #125"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:19:43Z"
+  created_at: "2027-01-01T17:46:45Z"
