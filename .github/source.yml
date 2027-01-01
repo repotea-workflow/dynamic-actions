@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "8732d0999e5d0a3586264f8005c2497fba9eee9b"
+  sha: "43d3e32ff35427c78dad0df6028ca2718ea629d7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53096186729
+  ref_name: "chore/wps-converter-image-env-names"
+  run_id: 53097594639
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "ci(wps-converter): also push image to Aliyun ACR Hong Kong (#15)"
+  message: "chore(wps-converter): use symmetric IMAGE_SZ and IMAGE_HK env names"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T05:44:52Z"
+  created_at: "2027-01-01T05:59:06Z"

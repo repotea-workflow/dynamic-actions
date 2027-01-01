@@ -52,7 +52,7 @@ jobs:
     if: needs.gate.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     env:
-      IMAGE: crpi-uhy920dintikwpn3.cn-shenzhen.personal.cr.aliyuncs.com/coohub/repotea-workflow_opscraft_wps-converter
+      IMAGE_SZ: crpi-uhy920dintikwpn3.cn-shenzhen.personal.cr.aliyuncs.com/coohub/repotea-workflow_opscraft_wps-converter
       IMAGE_HK: registry.cn-hongkong.aliyuncs.com/xoohub/repotea-workflow_opscraft_wps-converter
     steps:
       - uses: actions/checkout@v6
@@ -102,8 +102,8 @@ jobs:
             "WPS_DEB_URL=${{ secrets.WPS_OFFICE_DEB_URL }}"
             "EXTRA_FONTS_URL=${{ secrets.EXTRA_FONTS_URL }}"
           tags: |
-            ${{ env.IMAGE }}:sha-${{ steps.checkout.outputs.sha }}
-            ${{ env.IMAGE }}:wps-${{ steps.meta.outputs.wps_version }}
+            ${{ env.IMAGE_SZ }}:sha-${{ steps.checkout.outputs.sha }}
+            ${{ env.IMAGE_SZ }}:wps-${{ steps.meta.outputs.wps_version }}
             ${{ env.IMAGE_HK }}:sha-${{ steps.checkout.outputs.sha }}
             ${{ env.IMAGE_HK }}:wps-${{ steps.meta.outputs.wps_version }}
           labels: ${{ steps.checkout.outputs.oci_labels }}
@@ -119,8 +119,8 @@ jobs:
           {
             echo '### Aliyun ACR Shenzhen & Hong Kong'
             echo "- Digest: $DIGEST"
-            echo "- $IMAGE:sha-$SHA"
-            echo "- $IMAGE:wps-$VERSION"
+            echo "- $IMAGE_SZ:sha-$SHA"
+            echo "- $IMAGE_SZ:wps-$VERSION"
             echo "- $IMAGE_HK:sha-$SHA"
             echo "- $IMAGE_HK:wps-$VERSION"
           } >> "$GITHUB_STEP_SUMMARY"
