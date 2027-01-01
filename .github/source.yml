@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6853b3cf3adcef854bcfacfcc1c8b3d0168260d7"
+  sha: "46b76cfa7828aebb1c1d1b98fbb4c540b8b5efee"
   ref_type: "branch"
-  ref_name: "fix/gprinter-529-530-531-learning-print-bluetooth"
-  run_id: 53175372045
+  ref_name: "fix/gprinter-525-533-handwriting-tutorials"
+  run_id: 53175715988
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): capture stable learning columns and stream large Bluetooth jobs"
+  message: "fix(mobile): clean black table notes and play offline and published tutorials"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:45:31Z"
+  created_at: "2027-01-01T17:48:26Z"
