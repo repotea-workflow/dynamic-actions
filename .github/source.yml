@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "bbec63b7de4bedcbe13edac62d33e8456ff6f647"
+  sha: "8732d0999e5d0a3586264f8005c2497fba9eee9b"
   ref_type: "branch"
-  ref_name: "ci/wps-converter-acr-hk"
-  run_id: 53096146710
+  ref_name: "main"
+  run_id: 53096186729
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "ci(wps-converter): also push image to Aliyun ACR Hong Kong"
+  message: "ci(wps-converter): also push image to Aliyun ACR Hong Kong (#15)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T05:44:09Z"
+  created_at: "2027-01-01T05:44:52Z"
