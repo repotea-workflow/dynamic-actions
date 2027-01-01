@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "13971c51a7c2866dfebc79cc61f60ae78bb93068"
+  sha: "d30a1bfc50f18a2169db07a2d45ebef4ca68a08e"
   ref_type: "branch"
   ref_name: "fix/ztoms-625-account-collision"
-  run_id: 53131275208
+  run_id: 53133168042
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): serialize account identifier reservations across fields (#625)"
+  message: "fix(omsk): bind sessions by profile ID and reserve empty emails (#625)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:21:27Z"
+  created_at: "2027-01-01T11:39:04Z"
