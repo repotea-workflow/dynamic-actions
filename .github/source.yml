@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
-  sha: "99950285d9cab60f927110fad17654be3013548b"
+  sha: "854e48c36a5df9b7dc1296c3f82150ef095a2962"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53174227292
+  ref_name: "agt/once-a-day-schedule-d4bd"
+  run_id: 53174706733
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Merge pull request #5 from 0xfe10/agt/start-prep-countdown-3458\n\nfeat(timer): add a three-second prep countdown at session start"
+  message: "feat(schedule): default rehab to one daily session\n\nAdd a schedule setting that defaults to one session per day with the full\nstage count, a user-settable daily count, and a single reminder time.\nKeep morning and evening sessions behind the split option, and load old\nmorning and evening records without dropping their day credit."
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:35:54Z"
+  created_at: "2027-01-01T17:40:01Z"
