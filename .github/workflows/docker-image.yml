@@ -1,0 +1,175 @@
+name: "[opscraft] Build Docker Images"
+
+on:
+  push:
+    branches:
+      - "**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: opscraft-docker-image-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-slim
+    outputs:
+      should_run: ${{ steps.changes.outputs.should_run }}
+      matrix: ${{ steps.changes.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Resolve source branch
+        id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: repotea-workflow/opscraft
+          branches: main
+
+      - name: Check out opscraft
+        if: steps.source.outputs.matches == 'true'
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: repotea-workflow/opscraft
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+
+      - name: Select changed images
+        id: changes
+        if: steps.source.outputs.matches == 'true'
+        run: |
+          set -euo pipefail
+          changed_files=$(git diff-tree --root --first-parent -m --no-renames --no-commit-id --name-only -r HEAD)
+          export CHANGED_FILES="$changed_files"
+          python3 - <<'PY'
+          import json
+          import os
+
+          ALL_IMAGES = [
+              {
+                  "name": "shared-fonts",
+                  "version_var": "FONTS_VERSION",
+                  "tag_prefix": "",
+              },
+              {
+                  "name": "wps-converter",
+                  "version_var": "WPS_VERSION",
+                  "tag_prefix": "wps-",
+              },
+          ]
+
+          changed = [
+              line.strip()
+              for line in os.environ.get("CHANGED_FILES", "").splitlines()
+              if line.strip()
+          ]
+          workflow_changed = ".github/dyn-workflows/docker-image.yml" in changed
+          selected = [
+              img
+              for img in ALL_IMAGES
+              if workflow_changed
+              or any(f.startswith(f"images/{img['name']}/") for f in changed)
+          ]
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"should_run={'true' if selected else 'false'}\n")
+              out.write(f"matrix={json.dumps(selected, separators=(',', ':'))}\n")
+          PY
+
+  image:
+    name: ${{ matrix.image.name }}
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        image: ${{ fromJson(needs.gate.outputs.matrix) }}
+    env:
+      IMAGE_HK: registry.cn-hongkong.aliyuncs.com/xoohub/repotea-workflow_opscraft_${{ matrix.image.name }}
+      IMAGE_SZ: crpi-uhy920dintikwpn3.cn-shenzhen.personal.cr.aliyuncs.com/coohub/repotea-workflow_opscraft_${{ matrix.image.name }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check out opscraft
+        id: checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: repotea-workflow/opscraft
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+
+      - name: Read image inputs
+        id: meta
+        env:
+          IMAGE_NAME: ${{ matrix.image.name }}
+          VERSION_VAR: ${{ matrix.image.version_var }}
+          TAG_PREFIX: ${{ matrix.image.tag_prefix }}
+        run: |
+          set -euo pipefail
+          source "images/${IMAGE_NAME}/version.env"
+          version_val="${!VERSION_VAR:?missing ${VERSION_VAR} in images/${IMAGE_NAME}/version.env}"
+          echo "version_tag=${TAG_PREFIX}${version_val}" >> "$GITHUB_OUTPUT"
+          if [[ -n "${BASE_IMAGE:-}" ]]; then
+            echo "build_args=BASE_IMAGE=${BASE_IMAGE}" >> "$GITHUB_OUTPUT"
+          else
+            echo "build_args=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: docker/setup-buildx-action@v4
+
+      - uses: docker/login-action@v4
+        with:
+          registry: registry.cn-hongkong.aliyuncs.com
+          username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
+          password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+
+      - name: Build and push to Aliyun ACR Hong Kong
+        id: build
+        uses: docker/build-push-action@v7
+        with:
+          context: images/${{ matrix.image.name }}
+          platforms: linux/amd64
+          push: true
+          provenance: false
+          sbom: false
+          build-args: ${{ steps.meta.outputs.build_args }}
+          secrets: |
+            ${{ matrix.image.name == 'wps-converter' && format('"WPS_DEB_URL={0}"', secrets.WPS_OFFICE_DEB_URL) || '' }}
+            ${{ matrix.image.name == 'wps-converter' && format('"EXTRA_FONTS_URL={0}"', secrets.EXTRA_FONTS_URL) || '' }}
+          tags: |
+            ${{ env.IMAGE_HK }}:sha-${{ steps.checkout.outputs.sha }}
+            ${{ env.IMAGE_HK }}:${{ steps.meta.outputs.version_tag }}
+          labels: ${{ steps.checkout.outputs.oci_labels }}
+          cache-from: type=gha,scope=${{ matrix.image.name }}
+          cache-to: type=gha,scope=${{ matrix.image.name }},mode=max
+
+      - name: Sync to Aliyun ACR Shenzhen via Ferry
+        uses: repotea-workspace/kangumi/github-actions/ferry@main
+        with:
+          version: ferry-v0.2.0
+          source: ${{ env.IMAGE_HK }}@${{ steps.build.outputs.digest }}
+          source-username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
+          source-password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+          target-repo: coohub/repotea-workflow_opscraft_${{ matrix.image.name }}
+          target-tags: sha-${{ steps.checkout.outputs.sha }},${{ steps.meta.outputs.version_tag }}
+          platform: linux/amd64
+          relay-url: https://ferry.iprtapp.com
+          relay-token: ${{ secrets.FERRY_TOKEN }}
+
+      - name: Summarize published image
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+          SHA: ${{ steps.checkout.outputs.sha }}
+          VERSION_TAG: ${{ steps.meta.outputs.version_tag }}
+        run: |
+          {
+            echo "### Aliyun ACR Hong Kong & Shenzhen (${{ matrix.image.name }})"
+            echo "- Digest: $DIGEST"
+            echo "- $IMAGE_HK:sha-$SHA"
+            echo "- $IMAGE_HK:$VERSION_TAG"
+            echo "- $IMAGE_SZ:sha-$SHA"
+            echo "- $IMAGE_SZ:$VERSION_TAG"
+          } >> "$GITHUB_STEP_SUMMARY"

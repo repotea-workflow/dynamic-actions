@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "70dad99aa78821c44d6bcb7065ddf844062e6b0e"
+  sha: "0d069fa5e3e3a883db9eb0704e2be18830187122"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53105356847
+  ref_name: "ci/consolidate-docker-images"
+  run_id: 53113755455
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "ci(wps-converter): sync Hong Kong ACR image to Shenzhen ACR via Ferry (#20)"
+  message: "ci(images): consolidate image workflows into a single matrix workflow"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T07:13:19Z"
+  created_at: "2027-01-01T08:34:10Z"
