@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "25edcc1e18c13608279d4e35cf6d864d0de399cb"
+  sha: "88768506fb443a57977825f96d5d1e2b4042ee6f"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53204838490
+  run_id: 53205297201
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): redesign Roman dashboard, categories and warehouse workflows (#681)"
+  message: "feat(omsk): redesign Cusco sender addresses and product workflows (C08\u2013C12) (#677)\n\n* feat(omsk): redesign Cusco sender addresses and product workflows\n\n* fix(omsk): clean up catalog empty state, product filters and trash dates"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T21:49:48Z"
+  created_at: "2027-01-01T21:53:55Z"
