@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "7f556ecb7276d228f39d0f1e91b8bcdaf841b3f1"
+  sha: "2557ddcb228841572ce07dd17f54cb730b7b2945"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53192302794
+  run_id: 53195941555
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): clean black table notes and play offline and published tutorials (#552)"
+  message: "fix(mobile): keep text selectable and inline, prepare fonts and reuse code graphics (#554)\n\n* fix(mobile): reflow wrapped text, prepare fonts and reuse editor graphics\n\n* fix(mobile): enable catalog font selection only after preparation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T20:05:15Z"
+  created_at: "2027-01-01T20:35:10Z"
