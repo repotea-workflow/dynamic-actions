@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "f2d9897b7d65b49653e732a21873d9c1d36658c42ebf91406b8208a946d217ed"
+  sha: "9fc27dadce51e7dbaace15c7fc26b92787a311258dc76a1db33c3015ad96a34a"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53164479193
+  ref_name: "fix/mhtml-headers"
+  run_id: 53165936871
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): check OLE2 CFB magic before ZipArchive EOF scan (#119)"
+  message: "fix(office): accept MHTML legacy exports starting with any RFC 2822 header"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T16:15:56Z"
+  created_at: "2027-01-01T16:28:00Z"
