@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "f574195c39b09542ba7e3227eaf0f069276135bd"
+  sha: "5b866dcbdfb307c09efc8f1f3cfd45fcc08a4147"
   ref_type: "branch"
-  ref_name: "fix/gprinter-536-537-545-546"
-  run_id: 53183246714
+  ref_name: "fix/gprinter-529-530-531-learning-print-bluetooth"
+  run_id: 53183244009
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): enable catalog font selection only after preparation"
+  message: "test(learning): await Android display metrics and use a valid Quick Text ID"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:49:54Z"
+  created_at: "2027-01-01T18:50:07Z"
