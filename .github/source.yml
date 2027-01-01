@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "2557ddcb228841572ce07dd17f54cb730b7b2945"
+  sha: "15c506a8da18e39c4a4a1917cc95dfaf29e4200c"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53195941555
+  ref_name: "fix/gprinter-editor-border-image-emoji"
+  run_id: 53197610780
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): keep text selectable and inline, prepare fonts and reuse code graphics (#554)\n\n* fix(mobile): reflow wrapped text, prepare fonts and reuse editor graphics\n\n* fix(mobile): enable catalog font selection only after preparation"
+  message: "fix(mobile): pass the live icon catalog into account template edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T20:35:10Z"
+  created_at: "2027-01-01T20:49:15Z"
