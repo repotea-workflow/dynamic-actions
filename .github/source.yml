@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "8d235d486ceeabfe44b3eadf9fc40aaf31dbfb034bc75ff3efdbd680101cffa4"
+  sha: "35588299fdc186519b87516fbc6c879f40a4958863a49bb41ebaf24e41994606"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53156135997
+  run_id: 53156319993
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "perf(text): reuse font discovery and lay out plain text as native paragraphs (#114)\n\n* fix(text): reuse font discovery and lay out plain text as native paragraphs\n\n* fix(text): retain lazily loaded font faces across paragraphs and conversions\n\n* test(text): verify literal syntax apart from long-run wrapping"
+  message: "refactor(engine): rename pdf-image to pdf-flatten (#116)\n\nPreserve pdf-image only as a conversion request alias. Use pdf-flatten for engine reporting and switch server and Helm settings to the canonical name.\n\nCloses #110"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T15:05:55Z"
+  created_at: "2027-01-01T15:07:35Z"
