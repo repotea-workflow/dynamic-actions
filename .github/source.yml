@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "3399592caa9079b3975e522981089be6327231fdda6793927248b86f303ba24b"
+  sha: "c7261fba3a73143d57f6f75321c90bc3061e58ac08be85a2f4508909f03f3b27"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53153871710
+  ref_name: "feat/110-pdf-flatten"
+  run_id: 53154775225
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(routing): prefer office engines for media-heavy presentations (#115)"
+  message: "chore(engine): merge main and preserve the updated JPEG quality default"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:46:06Z"
+  created_at: "2027-01-01T14:54:17Z"
