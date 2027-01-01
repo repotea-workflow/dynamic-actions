@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "847c3f4be62632cfdf6afbeb19cadb1858689a3992ba946d30023282766b1676"
+  sha: "6d0cf9523885d50f0b9521718591e19fabb67d0a1e4e3a337d81a5b38e7eb550"
   ref_type: "branch"
   ref_name: "fix/perf-107-text"
-  run_id: 53152191400
+  run_id: 53153020543
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(text): retain lazily loaded font faces across paragraphs and conversions"
+  message: "test(text): verify literal syntax apart from long-run wrapping"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:31:21Z"
+  created_at: "2027-01-01T14:38:38Z"
