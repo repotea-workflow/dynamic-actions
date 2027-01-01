@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "273339100cb837577b83712fd39991a52d0acd3c5dd9fd6f6629961a7b96421b"
-  ref_type: "tag"
-  ref_name: "v0.0.7"
-  run_id: 53036009240
+  sha: "0627d45afefd2d52a112d9c5f5f1c32ac2d9eeefd3ae33076c9f3b2765ea6d11"
+  ref_type: "branch"
+  ref_name: "feat/83-multi-db"
+  run_id: 53081558025
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(excel): select visible worksheets and return workbook sheet names (#82)\n\nCloses #77"
+  message: "feat(store): support stateless and shared Toasty database backends"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2026-12-31T20:48:45Z"
+  created_at: "2027-01-01T03:21:51Z"
