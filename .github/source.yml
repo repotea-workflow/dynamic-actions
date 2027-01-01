@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "e43a359f00f8a7a19eeef13c8c38cd005100b1d9a36312645f7f6a6ffdc5747f"
-  ref_type: "tag"
-  ref_name: "v0.0.8"
-  run_id: 53089281614
+  sha: "9c510d61370a3097967cf2d99353ac62c5ec9bd7063894b45febd5758105711d"
+  ref_type: "branch"
+  ref_name: "feat/87-wps-warmup"
+  run_id: 53113942181
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(scaling): share staging and artifacts across Pagify replicas (#86)\n\nCloses #84"
+  message: "feat(wps): warm up Writer in the background on startup"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T04:36:06Z"
+  created_at: "2027-01-01T08:35:48Z"
