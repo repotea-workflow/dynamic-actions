@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "09a8a85bb1c3839f8c60397ff3f4abd8326cfdee60aa772caad4dbddcf665759"
-  ref_type: "tag"
-  ref_name: "v0.0.9"
-  run_id: 53116225316
+  sha: "36701e56dd0860c5bbe5fb3449c72d1ef92557f3a135b242c5a9a3d3b2897135"
+  ref_type: "branch"
+  ref_name: "feat/89-wps-idle-recycle"
+  run_id: 53128080385
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(wps): warm up Writer in the background on startup (#88)"
+  message: "feat(wps): recycle idle workers without losing readiness"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T08:58:43Z"
+  created_at: "2027-01-01T10:51:46Z"
