@@ -81,13 +81,7 @@ jobs:
           username: ${{ secrets.CR_ALI_USERNAME_JOECHOW }}
           password: ${{ secrets.CR_ALI_PASSWORD_JOECHOW }}
 
-      - uses: docker/login-action@v4
-        with:
-          registry: registry.cn-hongkong.aliyuncs.com
-          username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
-          password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
-
-      - name: Build and push to Aliyun ACR Shenzhen and Hong Kong
+      - name: Build and push to Aliyun ACR Shenzhen
         id: build
         uses: docker/build-push-action@v7
         with:
@@ -104,11 +98,21 @@ jobs:
           tags: |
             ${{ env.IMAGE_SZ }}:sha-${{ steps.checkout.outputs.sha }}
             ${{ env.IMAGE_SZ }}:wps-${{ steps.meta.outputs.wps_version }}
-            ${{ env.IMAGE_HK }}:sha-${{ steps.checkout.outputs.sha }}
-            ${{ env.IMAGE_HK }}:wps-${{ steps.meta.outputs.wps_version }}
           labels: ${{ steps.checkout.outputs.oci_labels }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
+
+      - name: Copy published image to Aliyun ACR Hong Kong
+        env:
+          SRC_CREDS: ${{ secrets.CR_ALI_USERNAME_JOECHOW }}:${{ secrets.CR_ALI_PASSWORD_JOECHOW }}
+          DST_CREDS: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}:${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+          SHA: ${{ steps.checkout.outputs.sha }}
+          VERSION: ${{ steps.meta.outputs.wps_version }}
+        run: |
+          set -euo pipefail
+          for tag in "sha-$SHA" "wps-$VERSION"; do
+            skopeo copy --override-os linux --override-arch amd64               --src-creds "$SRC_CREDS"               --dest-creds "$DST_CREDS"               "docker://${IMAGE_SZ}:${tag}"               "docker://${IMAGE_HK}:${tag}"
+          done
 
       - name: Summarize published image
         env:
