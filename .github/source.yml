@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "28678389391cb980ef46e5c8351f5ff3a58884e1"
+  sha: "0d83d6410242e99f01494646ad71348d1a8bebab"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53102635526
+  ref_name: "fix/wps-converter-hk-first"
+  run_id: 53104760526
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(images): add shared-fonts multi-language and Office font bundle image (#18)"
+  message: "fix(wps-converter): push to Hong Kong ACR first then mirror to Shenzhen ACR"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T06:47:06Z"
+  created_at: "2027-01-01T07:07:39Z"
