@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "b7b2c0dc2b8d6908e208a8350e308f3bdc7f0e501cfef946a60606a704b1e3e6"
+  sha: "bafe239e06860bd91bc4ff2b6ce4de0ea240e3b88eea269ec4fab2eedcdf51cf"
   ref_type: "branch"
   ref_name: "feat/127-pdf-flatten-embed-auto"
-  run_id: 53177045281
+  run_id: 53177568136
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(pdf-flatten): subset missing fonts and default to verified automatic fallback"
+  message: "test(pdf-flatten): isolate deterministic Ghostscript failures in a child test"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:59:44Z"
+  created_at: "2027-01-01T18:04:15Z"
