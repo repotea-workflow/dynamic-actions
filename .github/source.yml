@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "ed104b2c0a3bb97faa717938db5681ef6b72a1dd9f7b672be5242c73bdb972a1"
+  sha: "3399592caa9079b3975e522981089be6327231fdda6793927248b86f303ba24b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53153789526
+  run_id: 53153871710
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): diagnose rejected uploads, accept encrypted legacy names and retain JPEG quality 85 (#113)"
+  message: "fix(routing): prefer office engines for media-heavy presentations (#115)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:45:26Z"
+  created_at: "2027-01-01T14:46:06Z"
