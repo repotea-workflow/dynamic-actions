@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "241cae84d349aba18e38cbb63db87e15b9c940e25a6926ed38ec7dcae31a7e66"
+  sha: "a43c30edf29a72be3c78df42889346e1a264b334d325935a41fd79df6399e711"
   ref_type: "branch"
-  ref_name: "feat/112-outline"
-  run_id: 53158746363
+  ref_name: "main"
+  run_id: 53160277878
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "docs(openapi): provide a flatten mode example for both endpoints"
+  message: "feat(pdf-flatten): add vector outline mode with Ghostscript (#117)\n\nCloses #112"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T15:27:59Z"
+  created_at: "2027-01-01T15:40:56Z"
