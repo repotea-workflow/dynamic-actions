@@ -3,9 +3,9 @@ source:
   repository: "0xfe10/spine"
   repository_id: 1510182646
   sha: "6334de10f2c953763be0a6908e40353101381aa0"
-  ref_type: "branch"
-  ref_name: "main"
-  run_id: 53174980392
+  ref_type: "tag"
+  ref_name: "v0.2.7"
+  run_id: 53174995717
   run_attempt: 1
   workflow: ".github/workflows/trigger-ci.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "Merge pull request #6 from 0xfe10/agt/once-a-day-schedule-d4bd\n\nfeat(schedule): default rehab to one daily session"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:42:13Z"
+  created_at: "2027-01-01T17:42:31Z"
