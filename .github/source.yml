@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "bafe239e06860bd91bc4ff2b6ce4de0ea240e3b88eea269ec4fab2eedcdf51cf"
+  sha: "dc45c79171efac1c36ffd25da4e4746ba69c51b80c08ed97c398f6716a0bec32"
   ref_type: "branch"
-  ref_name: "feat/127-pdf-flatten-embed-auto"
-  run_id: 53177568136
+  ref_name: "feat/129-helm-rolling"
+  run_id: 53180619415
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(pdf-flatten): isolate deterministic Ghostscript failures in a child test"
+  message: "feat(helm): roll server updates without downtime for stateless and RWX pods"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:04:15Z"
+  created_at: "2027-01-01T18:28:24Z"
