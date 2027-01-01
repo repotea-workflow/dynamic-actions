@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "08fdac56d70db7b70627317fa181c25fa556841f"
+  sha: "80349a6cf55ee54aec5a71bf5675796d0da35410"
   ref_type: "branch"
-  ref_name: "feat/gprinter-profile-unit-avatar-nickname"
-  run_id: 53176344673
+  ref_name: "fix/gprinter-quicktext-sudoku-web-records"
+  run_id: 53176527528
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(profile): keep avatar downloads stable within the restored session"
+  message: "fix(sudoku): fit four landscape boards on narrow paper"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:53:46Z"
+  created_at: "2027-01-01T17:55:19Z"
