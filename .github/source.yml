@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "35588299fdc186519b87516fbc6c879f40a4958863a49bb41ebaf24e41994606"
-  ref_type: "tag"
-  ref_name: "v0.0.15"
-  run_id: 53156485312
+  sha: "48d7c11141372474144bbb1209821b6af36540971b1536d041bfa07f7d09f1f1"
+  ref_type: "branch"
+  ref_name: "feat/112-outline"
+  run_id: 53157871183
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(engine): rename pdf-image to pdf-flatten (#116)\n\nPreserve pdf-image only as a conversion request alias. Use pdf-flatten for engine reporting and switch server and Helm settings to the canonical name.\n\nCloses #110"
+  message: "feat(pdf-flatten): outline PDF text with Ghostscript while defaulting to raster"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T15:08:57Z"
+  created_at: "2027-01-01T15:20:43Z"
