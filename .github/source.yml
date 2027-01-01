@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "339227a5ef76f8afe94ff60cf36c565495a4d8de42ced3564f102e0cc42dfbeb"
+  sha: "3d3d6cf87cbbc00031387a34a25306c3819783622f4679361235e69e583119e1"
   ref_type: "branch"
-  ref_name: "fix/perf-107-text"
-  run_id: 53150932648
+  ref_name: "fix/perf-108-pptx-inspect"
+  run_id: 53151095311
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(text): reuse font discovery and lay out plain text as native paragraphs"
+  message: "fix(routing): prefer office engines for media-heavy presentations"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:20:26Z"
+  created_at: "2027-01-01T14:21:53Z"
