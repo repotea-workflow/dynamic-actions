@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "91686a46f45bdd8325983fda092a5a15ff7f9d7d"
+  sha: "09bfbc270d2d6d58d6952049faf84dbe0b75bcb4"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53197251480
+  ref_name: "ao/roman-redesign/phase-3a"
+  run_id: 53197342730
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): redesign Cusco dashboard and outlet management (#675)"
+  message: "feat(omsk-web-react): redesign Roman dashboard, categories and warehouse workflows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T20:46:11Z"
+  created_at: "2027-01-01T20:46:59Z"
