@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "6ee4d72fd4087dc8eb50612478c4f8c4f1410cdeb65fead1d13435763c8d2d0a"
+  sha: "a6a153d1810ab8f329f2fc3bcc7a8912029550b929492275e2b6c58ecfa38b61"
   ref_type: "branch"
-  ref_name: "fix/100-text-encoding"
-  run_id: 53139381158
+  ref_name: "main"
+  run_id: 53140268011
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(text): detect legacy encodings and reject binary input"
+  message: "feat(cache): share disk-backed source entries across replicas (#101)\n\nCloses #99"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T12:36:50Z"
+  created_at: "2027-01-01T12:44:51Z"
