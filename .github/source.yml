@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "2c97e32140bcd71125654a92220b0a44d05c99fc4f6b538a5234a1490925b8db"
+  sha: "7933d6cee3fb6caaa4a4e3e40591d98e8714d3690ec431f04c1ed5a622e5bb40"
   ref_type: "branch"
-  ref_name: "fix/109-ole2-pdf-optimize"
-  run_id: 53148837186
+  ref_name: "main"
+  run_id: 53150293941
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): accept renamed legacy documents and optimize pdf-image JPEGs"
+  message: "fix(office): accept renamed legacy documents and optimize pdf-image JPEGs (#111)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:02:21Z"
+  created_at: "2027-01-01T14:15:02Z"
