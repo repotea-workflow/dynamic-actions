@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "6d0cf9523885d50f0b9521718591e19fabb67d0a1e4e3a337d81a5b38e7eb550"
+  sha: "ed104b2c0a3bb97faa717938db5681ef6b72a1dd9f7b672be5242c73bdb972a1"
   ref_type: "branch"
-  ref_name: "fix/perf-107-text"
-  run_id: 53153020543
+  ref_name: "main"
+  run_id: 53153789526
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(text): verify literal syntax apart from long-run wrapping"
+  message: "fix(office): diagnose rejected uploads, accept encrypted legacy names and retain JPEG quality 85 (#113)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:38:38Z"
+  created_at: "2027-01-01T14:45:26Z"
