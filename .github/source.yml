@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "704c316c9eec35030f8b37eade610124c8f9711387a0e828f1adf816e42c2590"
+  sha: "af667ddaf892cba309fb6ef2c61159e144a9607e8fc0893ce2548edeed52ed6a"
   ref_type: "branch"
-  ref_name: "fix/97-difat-endofchain"
-  run_id: 53136029926
+  ref_name: "main"
+  run_id: 53137647654
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(compound): tolerate ENDOFCHAIN in CFB DIFAT entries produced by WPS Office"
+  message: "fix(office): accept legacy exports and resolve Office package parts consistently (#96)\n\n* fix(office): recognize legacy exports and resolve Office package parts consistently\n\n* fix(office): compare decoded relationship names as strings\n\n* fix(office): preserve fast XML inspection and exercise legacy uploads through mock\n\n* fix(office): buffer compound inspection and exercise WPS with encryption streams"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T12:06:18Z"
+  created_at: "2027-01-01T12:21:03Z"
