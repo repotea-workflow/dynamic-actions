@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "46b76cfa7828aebb1c1d1b98fbb4c540b8b5efee"
+  sha: "7a2bc47366076859e81a016c171d5bed8cbb8ba7"
   ref_type: "branch"
-  ref_name: "fix/gprinter-525-533-handwriting-tutorials"
-  run_id: 53175715988
+  ref_name: "fix/gprinter-ocr-and-wrong-question"
+  run_id: 53176340749
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): clean black table notes and play offline and published tutorials"
+  message: "fix(wrong-question): vary every catalog practice set by grade"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:48:26Z"
+  created_at: "2027-01-01T17:53:41Z"
