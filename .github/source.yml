@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "e76ba1c18aa368fecc52ed3aedd8582bec7b23a8"
+  sha: "f24fcf27ddfa874cb1a9c4d60ba263b416281f52"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53185550784
+  run_id: 53192270485
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(print): stabilize learning previews and stream A4 Bluetooth jobs (#551)\n\nCapture measured learning columns after layout, serialize bounded native writes, and verify GP-M821 ESC zlib raster parity on full A4 sheets. Fixes #530. Refs #529 and #531; physical printer acceptance remains pending."
+  message: "fix(mobile): preserve offline OCR layout and print subject-specific practice sheets (#549)\n\n* fix(mobile): preserve local OCR layout and print subject practice without duplicate content\n\n* fix(ocr): keep local image recognition offline regardless of developer settings\n\n* fix(wrong-question): show catalog practice counts and verify photo-only pagination\n\n* fix(wrong-question): select practice by catalog grade and subject\n\n* fix(wrong-question): vary every catalog practice set by grade"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T19:08:54Z"
+  created_at: "2027-01-01T20:04:59Z"
