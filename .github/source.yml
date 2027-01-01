@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "a6c00056eabea28a18b2a0c74aded816b2a8f0f5cb99e1ce425345f738d067d3"
+  sha: "4159c5d8668f53380dc158365058c0771a4b2568f009d40ce72e768c34f1759b"
   ref_type: "branch"
-  ref_name: "fix/109-ole2-pdf-optimize"
-  run_id: 53150553986
+  ref_name: "fix/109-office-diagnostics"
+  run_id: 53150635915
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "fix(office): diagnose rejected uploads, accept encrypted legacy names and retain JPEG quality 85"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:17:19Z"
+  created_at: "2027-01-01T14:17:51Z"
