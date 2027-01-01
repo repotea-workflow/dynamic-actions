@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "4159c5d8668f53380dc158365058c0771a4b2568f009d40ce72e768c34f1759b"
+  sha: "339227a5ef76f8afe94ff60cf36c565495a4d8de42ced3564f102e0cc42dfbeb"
   ref_type: "branch"
-  ref_name: "fix/109-office-diagnostics"
-  run_id: 53150635915
+  ref_name: "fix/perf-107-text"
+  run_id: 53150932648
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): diagnose rejected uploads, accept encrypted legacy names and retain JPEG quality 85"
+  message: "fix(text): reuse font discovery and lay out plain text as native paragraphs"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:17:51Z"
+  created_at: "2027-01-01T14:20:26Z"
