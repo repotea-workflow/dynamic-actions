@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "9c510d61370a3097967cf2d99353ac62c5ec9bd7063894b45febd5758105711d"
+  sha: "09a8a85bb1c3839f8c60397ff3f4abd8326cfdee60aa772caad4dbddcf665759"
   ref_type: "branch"
-  ref_name: "feat/87-wps-warmup"
-  run_id: 53113942181
+  ref_name: "main"
+  run_id: 53116194394
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(wps): warm up Writer in the background on startup"
+  message: "feat(wps): warm up Writer in the background on startup (#88)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T08:35:48Z"
+  created_at: "2027-01-01T08:58:26Z"
