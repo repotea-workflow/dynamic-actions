@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "ef5a12e1da9e50024dbeab7a9a03ec03dd568d6b0cfaa5297d9328a33ccc832a"
+  sha: "847c3f4be62632cfdf6afbeb19cadb1858689a3992ba946d30023282766b1676"
   ref_type: "branch"
-  ref_name: "feat/110-pdf-flatten"
-  run_id: 53151297175
+  ref_name: "fix/perf-107-text"
+  run_id: 53152191400
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "refactor(engine): rename pdf-image to pdf-flatten with a request-only alias"
+  message: "fix(text): retain lazily loaded font faces across paragraphs and conversions"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:23:47Z"
+  created_at: "2027-01-01T14:31:21Z"
