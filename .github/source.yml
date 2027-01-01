@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "276b8554e429586c59fdb5a831b2a670d28ea43e"
+  sha: "c771a1dbb29b462e65b07d3310e1a8196a4c53fd"
   ref_type: "branch"
-  ref_name: "feat/ztoms-cusco-2d-warehouse"
-  run_id: 53194274136
+  ref_name: "feat/ztoms-cusco-2c-orders"
+  run_id: 53195319501
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): redesign Cusco warehouse and stock workflows"
+  message: "feat(omsk): redesign Cusco order entry, printing, search and identity workflows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T20:21:19Z"
+  created_at: "2027-01-01T20:30:12Z"
