@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "143788c5252b75a274b701a5f62ed42f3fa3965932dcd44ee32a0955edcc774d"
+  sha: "2b22333c28d024a8dfaefc3ace746a821587d6652d589684135ea42decf3d816"
   ref_type: "branch"
-  ref_name: "feat/123-server-version"
-  run_id: 53170503372
+  ref_name: "fix/125-flaky-tests"
+  run_id: 53172123668
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(store): record the server release on conversion jobs"
+  message: "fix(ci): make inspector and WPS pool tests deterministic"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:05:52Z"
+  created_at: "2027-01-01T17:18:54Z"
