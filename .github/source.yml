@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "a43c30edf29a72be3c78df42889346e1a264b334d325935a41fd79df6399e711"
+  sha: "afdc7733955d717d8435385a46ac6ab1b1d0d206136ab59d9add574e41d3f5a0"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53160277878
+  ref_name: "fix/118-ole2-embedded-zip"
+  run_id: 53162027090
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(pdf-flatten): add vector outline mode with Ghostscript (#117)\n\nCloses #112"
+  message: "fix(office): check OLE2 CFB magic before ZipArchive EOF scan"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T15:40:56Z"
+  created_at: "2027-01-01T15:55:43Z"
