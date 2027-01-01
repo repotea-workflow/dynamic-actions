@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "c7261fba3a73143d57f6f75321c90bc3061e58ac08be85a2f4508909f03f3b27"
+  sha: "8d235d486ceeabfe44b3eadf9fc40aaf31dbfb034bc75ff3efdbd680101cffa4"
   ref_type: "branch"
-  ref_name: "feat/110-pdf-flatten"
-  run_id: 53154775225
+  ref_name: "main"
+  run_id: 53156135997
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(engine): merge main and preserve the updated JPEG quality default"
+  message: "perf(text): reuse font discovery and lay out plain text as native paragraphs (#114)\n\n* fix(text): reuse font discovery and lay out plain text as native paragraphs\n\n* fix(text): retain lazily loaded font faces across paragraphs and conversions\n\n* test(text): verify literal syntax apart from long-run wrapping"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T14:54:17Z"
+  created_at: "2027-01-01T15:05:55Z"
