@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f46f9a86bca0280e2eb7351012535145971d6111"
+  sha: "46d5ea03716d71ffcb90981e59d13986d29c46ba"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53199331969
+  ref_name: "feat/ztoms-cusco-2c-orders"
+  run_id: 53200593905
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk): redesign Cusco warehouse and stock workflows (#678)"
+  message: "fix(omsk): distinguish order results from editable sheets and update toolkit disclosure"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T21:03:45Z"
+  created_at: "2027-01-01T21:14:10Z"
