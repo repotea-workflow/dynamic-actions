@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "e44c2d2a5f5453d506d1ddeb23ab53dfb2192d59821729299fa7ec5af423572e"
+  sha: "20b8b97b122a39bab3e0f40a5dd53dd981a8d8d3b4bcd08d0aef7946abc5ab59"
   ref_type: "branch"
-  ref_name: "fix/91-cfb-clsid"
-  run_id: 53130729578
+  ref_name: "main"
+  run_id: 53132007471
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): accept WPS compound files with non-zero HeaderCLSID"
+  message: "fix(office): accept WPS compound files with non-zero HeaderCLSID (#92)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:16:20Z"
+  created_at: "2027-01-01T11:28:26Z"
