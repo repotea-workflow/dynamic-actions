@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "418b09cf2b6c470b37a49de8bbf153ef6fc009e4"
+  sha: "699b5d4a5c744af1efcac76adcc589d8d47dfb90"
   ref_type: "branch"
-  ref_name: "feat/ztoms-cusco-2f-settings"
-  run_id: 53202107439
+  ref_name: "main"
+  run_id: 53202205417
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): keep existing apps configuration-only and size printer radios"
+  message: "feat(omsk): redesign Cusco order workflows (C03\u2013C07) (#679)\n\n* feat(omsk): redesign Cusco order entry, printing, search and identity workflows\n\n* fix(omsk): distinguish order results from editable sheets and update toolkit disclosure"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T21:26:36Z"
+  created_at: "2027-01-01T21:27:25Z"
