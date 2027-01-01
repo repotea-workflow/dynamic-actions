@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "69347975fc5a13c5026054b925607d1c7afe5558"
+  sha: "dcf9905046561f3a782450de1d110dab89a09dbb"
   ref_type: "branch"
-  ref_name: "fix/gprinter-quicktext-sudoku-web-records"
-  run_id: 53175166376
+  ref_name: "fix/gprinter-ocr-and-wrong-question"
+  run_id: 53175238460
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): preserve text styles, render landscape Sudoku and reopen image drafts without scan defaults"
+  message: "fix(wrong-question): select practice by catalog grade and subject"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:43:44Z"
+  created_at: "2027-01-01T17:44:24Z"
