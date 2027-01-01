@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "13051a76ea6abb024a34883d0dbf590e2f471cffaced38cc54ecd48d36ef317f"
+  sha: "c3a93e4ac1c3d82bd23c56a58fd7d626dc337ab77a905e730f71356096842fab"
   ref_type: "branch"
-  ref_name: "fix/104-legacy-office-fail-open"
-  run_id: 53145069053
+  ref_name: "main"
+  run_id: 53145080870
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): delegate legacy Office CFB/HTML quirks to engines instead of hard-rejecting"
+  message: "fix(office): delegate legacy Office CFB/HTML quirks to engines instead of hard-rejecting (#105)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T13:28:18Z"
+  created_at: "2027-01-01T13:28:29Z"
