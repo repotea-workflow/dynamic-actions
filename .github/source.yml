@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "3b17f6a3a673e1953d625ffb5fd74bc7846cd987624093606f120d348c63a348"
-  ref_type: "tag"
-  ref_name: "v0.0.11"
-  run_id: 53137806337
+  sha: "ff0552504227105ad5a6dd27c45bc2c2a9524ffb2124d522cb4b5f2f8c361236"
+  ref_type: "branch"
+  ref_name: "feat/99-shared-cache"
+  run_id: 53138351092
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(compound): tolerate ENDOFCHAIN in CFB DIFAT entries produced by WPS Office (#98)"
+  message: "feat(cache): share disk-backed source entries across replicas"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T12:22:42Z"
+  created_at: "2027-01-01T12:27:39Z"
