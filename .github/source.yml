@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "28c2e58f483795d08a5c5d66eff332e17845f770"
+  sha: "cc0c800cfde1afd60a0f91a057fcbdfb71196855"
   ref_type: "branch"
   ref_name: "feat/ztoms-632-remove-handsontable"
-  run_id: 53094703962
+  run_id: 53096140604
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): replace commercial grids with editable TanStack tables (#632)"
+  message: "fix(omsk-web-react): protect grouped paste and filtered exports (#632)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T05:30:01Z"
+  created_at: "2027-01-01T05:44:08Z"
