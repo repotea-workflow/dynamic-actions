@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "13934d0ed783e226ae777b750732fc904f1ebe4cf23edcfe6f40f15909161d65"
+  sha: "6b42d14b95fde2d42390eab8f0eaadf791f65ff490e65799a0807d43e9ad75f4"
   ref_type: "branch"
-  ref_name: "fix/94-office-audit"
-  run_id: 53135134814
+  ref_name: "main"
+  run_id: 53135190660
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(office): preserve fast XML inspection and exercise legacy uploads through mock"
+  message: "feat(cache): reuse bounded local URL sources across conversions (#95)\n\nCloses #93"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T11:57:59Z"
+  created_at: "2027-01-01T11:58:33Z"
