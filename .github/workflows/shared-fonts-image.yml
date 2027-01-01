@@ -1,0 +1,122 @@
+name: "[opscraft] Build Shared Fonts Image"
+
+on:
+  push:
+    branches:
+      - "**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: opscraft-shared-fonts-image-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-slim
+    outputs:
+      should_run: ${{ steps.changes.outputs.should_run }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Resolve source branch
+        id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: repotea-workflow/opscraft
+          branches: main
+
+      - name: Check out opscraft
+        if: steps.source.outputs.matches == 'true'
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: repotea-workflow/opscraft
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+
+      - name: Detect shared-fonts changes
+        id: changes
+        if: steps.source.outputs.matches == 'true'
+        run: |
+          set -euo pipefail
+          changed_files=$(git diff-tree --root --first-parent -m --no-renames --no-commit-id --name-only -r HEAD)
+          if grep -Eq '^(images/shared-fonts/|\.github/dyn-workflows/shared-fonts-image\.yml$)' <<< "$changed_files"; then
+            echo 'should_run=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'should_run=false' >> "$GITHUB_OUTPUT"
+          fi
+
+  image:
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    env:
+      IMAGE_HK: registry.cn-hongkong.aliyuncs.com/xoohub/repotea-workflow_opscraft_shared-fonts
+      IMAGE_SZ: crpi-uhy920dintikwpn3.cn-shenzhen.personal.cr.aliyuncs.com/coohub/repotea-workflow_opscraft_shared-fonts
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Check out opscraft
+        id: checkout
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: repotea-workflow/opscraft
+          token: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source_context: "true"
+
+      - name: Read image inputs
+        id: meta
+        run: |
+          set -euo pipefail
+          source images/shared-fonts/version.env
+          echo "fonts_version=${FONTS_VERSION:?}" >> "$GITHUB_OUTPUT"
+
+      - uses: docker/setup-buildx-action@v4
+
+      - uses: docker/login-action@v4
+        with:
+          registry: registry.cn-hongkong.aliyuncs.com
+          username: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}
+          password: ${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+
+      - name: Build and push to Aliyun ACR Hong Kong
+        id: build
+        uses: docker/build-push-action@v7
+        with:
+          context: images/shared-fonts
+          platforms: linux/amd64
+          push: true
+          provenance: false
+          sbom: false
+          tags: |
+            ${{ env.IMAGE_HK }}:sha-${{ steps.checkout.outputs.sha }}
+            ${{ env.IMAGE_HK }}:${{ steps.meta.outputs.fonts_version }}
+          labels: ${{ steps.checkout.outputs.oci_labels }}
+
+      - name: Copy published image to Aliyun ACR Shenzhen
+        env:
+          SRC_CREDS: ${{ secrets.CR_ALI_USERNAME_PUNCHX }}:${{ secrets.CR_ALI_PASSWORD_PUNCHX }}
+          DST_CREDS: ${{ secrets.CR_ALI_USERNAME_JOECHOW }}:${{ secrets.CR_ALI_PASSWORD_JOECHOW }}
+          SHA: ${{ steps.checkout.outputs.sha }}
+          VERSION: ${{ steps.meta.outputs.fonts_version }}
+        run: |
+          set -euo pipefail
+          for tag in "sha-$SHA" "$VERSION"; do
+            skopeo copy --retry-times 3 --override-os linux --override-arch amd64               --src-creds "$SRC_CREDS"               --dest-creds "$DST_CREDS"               "docker://${IMAGE_HK}:${tag}"               "docker://${IMAGE_SZ}:${tag}"
+          done
+
+      - name: Summarize published image
+        env:
+          DIGEST: ${{ steps.build.outputs.digest }}
+          SHA: ${{ steps.checkout.outputs.sha }}
+          VERSION: ${{ steps.meta.outputs.fonts_version }}
+        run: |
+          {
+            echo '### Aliyun ACR Hong Kong & Shenzhen'
+            echo "- Digest: $DIGEST"
+            echo "- $IMAGE_HK:sha-$SHA"
+            echo "- $IMAGE_HK:$VERSION"
+            echo "- $IMAGE_SZ:sha-$SHA"
+            echo "- $IMAGE_SZ:$VERSION"
+          } >> "$GITHUB_STEP_SUMMARY"
