@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "80349a6cf55ee54aec5a71bf5675796d0da35410"
+  sha: "26634e3097c5911fb3ec740c01c4a1099ebf8476"
   ref_type: "branch"
-  ref_name: "fix/gprinter-quicktext-sudoku-web-records"
-  run_id: 53176527528
+  ref_name: "fix/gprinter-editor-border-image-emoji"
+  run_id: 53176658113
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(sudoku): fit four landscape boards on narrow paper"
+  message: "fix(mobile): render image fits and smooth borders and keep editor icons available"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T17:55:19Z"
+  created_at: "2027-01-01T17:56:17Z"
