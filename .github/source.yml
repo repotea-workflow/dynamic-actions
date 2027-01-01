@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "7ab3b1c9e0df2312a2dd5170c9318da71785e6f6"
+  sha: "e44d0d915c7a8bdb9992e6ded0a11d962626ba46"
   ref_type: "branch"
-  ref_name: "ao/roman-redesign-2/roman-3b"
-  run_id: 53197741196
+  ref_name: "main"
+  run_id: 53198328041
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): redesign Roman print and order and crate searches"
+  message: "feat(omsk): rebuild Cusco financial accounts, quotes and quotas (#676)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T20:50:25Z"
+  created_at: "2027-01-01T20:55:25Z"
