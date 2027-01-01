@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "13d9d00a9d5f7dba3efb315106a4aadec5946fee"
+  sha: "2067ea545290b9e38067ab4e860a13705ead86f7"
   ref_type: "branch"
-  ref_name: "fix/gprinter-editor-border-image-emoji"
-  run_id: 53179037385
+  ref_name: "fix/gprinter-536-537-545-546"
+  run_id: 53179072380
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(mobile): load bundled editor icons from both Flutter test roots"
+  message: "fix(mobile): reflow wrapped text, prepare fonts and reuse editor graphics"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:15:50Z"
+  created_at: "2027-01-01T18:16:04Z"
