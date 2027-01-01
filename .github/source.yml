@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "da4a4df80fbd115bd4c2712629aa8f35a6a3419be115503c08f8016543dfd4b1"
+  sha: "18cbd7146102b483c847849f07903870094c380496353b4c2db12c986c4a4172"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53184193276
+  run_id: 53184490184
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(helm): roll server updates without downtime for stateless and RWX pods (#131)\n\nCloses #129"
+  message: "chore(release): bump version to 0.0.17"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T18:57:58Z"
+  created_at: "2027-01-01T19:00:26Z"
