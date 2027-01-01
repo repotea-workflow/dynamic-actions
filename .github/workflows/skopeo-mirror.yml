@@ -57,7 +57,7 @@ jobs:
             changed_files=$(git show --pretty="" --name-only HEAD)
           fi
 
-          if grep -Fqx -e 'mirror-acr/skopeo-config.yaml' -e '.github/dyn-workflows/skopeo-mirror.yml' <<< "$changed_files"; then
+          if grep -Fqx 'mirror-acr/skopeo-config.yaml' <<< "$changed_files"; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"
           else
             echo "should_run=false" >> "$GITHUB_OUTPUT"
@@ -84,69 +84,68 @@ jobs:
       - name: Install yq
         uses: dcarbone/install-yq-action@v1
 
-      - name: Parse mirror config
+      - name: Parse changed mirror entries
         id: parse
         run: |
+          set -euo pipefail
           CONFIG_FILE="mirror-acr/skopeo-config.yaml"
 
-          # Build matrix JSON from config file
-          # Supports both 'dst-image' (single) and 'dst-images' (array)
-          # If both are provided, they are merged
-          matrix_json=$(yq -o=json '.mirror' "$CONFIG_FILE" | jq -c '[
-            .[] |
-            # Collect all dst images: merge dst-image and dst-images
-            (([.["dst-image"] // empty] + (.["dst-images"] // [])) | unique) as $all_dst |
-            # Expand each dst image into a separate entry
-            .["src-image"] as $src |
-            .["src-creds"] as $src_creds |
-            .["dst-creds"] as $dst_creds |
-            $all_dst[] |
-            {
-              "src-image": $src,
-              "dst-image": .,
-              "src-creds": $src_creds,
-              "dst-creds": $dst_creds
-            }
-          ]')
+          expand_entries() {
+            yq -o=json '.mirror // []' | jq -c '[
+              .[] |
+              (([.["dst-image"] // empty] + (.["dst-images"] // [])) | unique) as $all_dst |
+              .["src-image"] as $src |
+              .["src-creds"] as $src_creds |
+              .["dst-creds"] as $dst_creds |
+              $all_dst[] |
+              {
+                "src-image": $src,
+                "dst-image": .,
+                "src-creds": $src_creds,
+                "dst-creds": $dst_creds
+              }
+            ]'
+          }
 
-          echo "Matrix JSON: $matrix_json"
+          curr_json="$(expand_entries < "$CONFIG_FILE")"
+          if git rev-parse --verify HEAD^1 >/dev/null 2>&1 && git cat-file -e "HEAD^1:${CONFIG_FILE}" 2>/dev/null; then
+            prev_json="$(git show "HEAD^1:${CONFIG_FILE}" | expand_entries)"
+            matrix_json="$(jq -cn --argjson curr "$curr_json" --argjson prev "$prev_json" '[
+              $curr[] | select(. as $item | ($prev | index($item)) == null)
+            ]')"
+          else
+            matrix_json="$curr_json"
+          fi
 
-          # Check if there are images to mirror
-          count=$(echo "$matrix_json" | jq 'length')
+          echo "Changed Matrix JSON: $matrix_json"
+
+          count="$(jq 'length' <<< "$matrix_json")"
           if [ "$count" -gt 0 ]; then
             echo "has_images=true" >> "$GITHUB_OUTPUT"
             echo "matrix={\"include\":$matrix_json}" >> "$GITHUB_OUTPUT"
           else
             echo "has_images=false" >> "$GITHUB_OUTPUT"
-            echo "matrix={\"include\":[]}" >> "$GITHUB_OUTPUT"
+            echo 'matrix={"include":[]}' >> "$GITHUB_OUTPUT"
           fi
 
-          echo "Found $count image(s) to mirror"
+          echo "Found $count added/changed image(s) to mirror"
 
   mirror:
     name: Mirror
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     needs: parse-config
     if: needs.parse-config.outputs.has_images == 'true'
     strategy:
       fail-fast: false
-      max-parallel: 1
+      max-parallel: 4
       matrix: ${{ fromJson(needs.parse-config.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v6
 
-      - name: Check out opscraft
-        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
-        with:
-          repository: repotea-workflow/opscraft
-          token: ${{ secrets.GH_TOKEN_0XFE10 }}
-          source_context: "true"
-
       - name: Resolve credentials
         id: creds
         run: |
-          # Function to resolve credential code to actual credentials
           resolve_creds() {
             local code="$1"
             case "$code" in
@@ -171,13 +170,19 @@ jobs:
             esac
           }
 
-          # Resolve both src and dst credentials
-          echo "src=$(resolve_creds "${{ matrix.src-creds }}")" >> "$GITHUB_OUTPUT"
-          echo "dst=$(resolve_creds "${{ matrix.dst-creds }}")" >> "$GITHUB_OUTPUT"
+          src="$(resolve_creds "${{ matrix.src-creds }}")"
+          dst="$(resolve_creds "${{ matrix.dst-creds }}")"
+          echo "src=$src" >> "$GITHUB_OUTPUT"
+          echo "dst=$dst" >> "$GITHUB_OUTPUT"
+          if [ -n "$src" ]; then
+            echo "src_user=${src%%:*}" >> "$GITHUB_OUTPUT"
+            echo "src_pass=${src#*:}" >> "$GITHUB_OUTPUT"
+          else
+            echo "src_user=" >> "$GITHUB_OUTPUT"
+            echo "src_pass=" >> "$GITHUB_OUTPUT"
+          fi
 
-      - uses: docker/setup-buildx-action@v3
-
-      - name: Install crane for config verification
+      - name: Install crane
         run: |
           set -euo pipefail
           curl -fsSL https://github.com/google/go-containerregistry/releases/download/v0.22.1/go-containerregistry_Linux_x86_64.tar.gz -o /tmp/crane.tgz
@@ -189,6 +194,9 @@ jobs:
         if: matrix.dst-creds == 'acr-sz'
         id: relay
         env:
+          SRC_IMAGE: ${{ matrix.src-image }}
+          SRC_USER: ${{ steps.creds.outputs.src_user }}
+          SRC_PASS: ${{ steps.creds.outputs.src_pass }}
           TARGET: ${{ matrix.dst-image }}
         run: |
           set -euo pipefail
@@ -199,7 +207,39 @@ jobs:
           echo "tag=${ref##*:}" >> "$GITHUB_OUTPUT"
           echo "stage=ghcr.io/repotea-workflow/opscraft/mirror/${ref%:*}" >> "$GITHUB_OUTPUT"
 
+          registry_of() {
+            local r="$1"
+            local first="${r%%/*}"
+            if [[ "$first" == *.* || "$first" == *:* || "$first" == "localhost" ]]; then
+              echo "$first"
+            else
+              echo "index.docker.io"
+            fi
+          }
+
+          if [ -n "$SRC_USER" ] && [ -n "$SRC_PASS" ]; then
+            printf '%s' "$SRC_PASS" | crane auth login "$(registry_of "$SRC_IMAGE")" -u "$SRC_USER" --password-stdin
+          fi
+
+          # Direct Ferry fast-path when source layers are not zstd-compressed.
+          if manifest="$(crane manifest --platform linux/amd64 "$SRC_IMAGE" 2>/dev/null)"; then
+            if grep -qi 'zstd' <<< "$manifest"; then
+              echo "Detected zstd layer(s); normalizing to gzip via GHCR staging before Ferry."
+              echo "needs_recompress=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "No zstd layers detected; using direct Ferry sync without GHCR staging."
+              echo "needs_recompress=false" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "Could not inspect manifest directly; falling back to gzip staging before Ferry."
+            echo "needs_recompress=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: docker/setup-buildx-action@v3
+        if: matrix.dst-creds != 'acr-sz' || steps.relay.outputs.needs_recompress == 'true'
+
       - name: Push gzip image to GHCR staging or Hong Kong ACR
+        if: matrix.dst-creds != 'acr-sz' || steps.relay.outputs.needs_recompress == 'true'
         id: copy
         env:
           SRC_IMAGE: ${{ matrix.src-image }}
@@ -232,8 +272,7 @@ jobs:
             printf '%s' "$dst_pass" | docker login "$dst_reg" -u "$dst_user" --password-stdin
           fi
 
-          # Ferry preserves manifests, so normalize layers before relaying to Shenzhen.
-          # compression=gzip,force-compression=true converts any +zstd layers to +gzip while keeping rootfs.diff_ids and runtime Config identical.
+          # Ferry preserves manifests, so normalize +zstd layers before relaying to Shenzhen.
           mkdir -p /tmp/empty-ctx
           printf 'FROM %s\n' "$SRC_IMAGE" > /tmp/empty-ctx/Dockerfile
 
@@ -266,9 +305,9 @@ jobs:
         uses: repotea-workspace/kangumi/github-actions/ferry@main
         with:
           version: ferry-v0.2.0
-          source: ${{ steps.relay.outputs.stage }}@${{ steps.copy.outputs.dst_digest }}
-          source-username: "0xfe10"
-          source-password: ${{ secrets.GH_TOKEN_0XFE10 }}
+          source: ${{ steps.relay.outputs.needs_recompress == 'true' && format('{0}@{1}', steps.relay.outputs.stage, steps.copy.outputs.dst_digest) || matrix.src-image }}
+          source-username: ${{ steps.relay.outputs.needs_recompress == 'true' && '0xfe10' || steps.creds.outputs.src_user }}
+          source-password: ${{ steps.relay.outputs.needs_recompress == 'true' && secrets.GH_TOKEN_0XFE10 || steps.creds.outputs.src_pass }}
           target-repo: ${{ steps.relay.outputs.repo }}
           target-tags: ${{ steps.relay.outputs.tag }}
           platform: linux/amd64
@@ -277,12 +316,12 @@ jobs:
 
       - name: Summary
         run: |
-          echo "### ✅ Image Mirrored" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "| Field | Value |" >> $GITHUB_STEP_SUMMARY
-          echo "|-------|-------|" >> $GITHUB_STEP_SUMMARY
-          echo "| Source | \`${{ matrix.src-image }}\` |" >> $GITHUB_STEP_SUMMARY
-          echo "| Target | \`${{ matrix.dst-image }}\` |" >> $GITHUB_STEP_SUMMARY
-          echo "| Target Digest | \`${{ steps.copy.outputs.dst_digest }}\` |" >> $GITHUB_STEP_SUMMARY
-          echo "| Src Creds | \`${{ matrix.src-creds }}\` |" >> $GITHUB_STEP_SUMMARY
-          echo "| Dst Creds | \`${{ matrix.dst-creds }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "### Image Mirrored" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Field | Value |" >> "$GITHUB_STEP_SUMMARY"
+          echo "|-------|-------|" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Source | \`${{ matrix.src-image }}\` |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Target | \`${{ matrix.dst-image }}\` |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Mode | \`${{ matrix.dst-creds == 'acr-sz' && (steps.relay.outputs.needs_recompress == 'true' && 'gzip-stage+ferry' || 'direct-ferry') || 'buildx-push' }}\` |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Src Creds | \`${{ matrix.src-creds }}\` |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Dst Creds | \`${{ matrix.dst-creds }}\` |" >> "$GITHUB_STEP_SUMMARY"

@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workflow/opscraft"
   repository_id: 1136746490
-  sha: "e6f2de8ca939814773d76dc324d1119b1c903304"
+  sha: "2f004722ea64b5e7326cdefb05bb8d4a35453f8b"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53113783390
+  run_id: 53134879804
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "ci(images): consolidate image workflows into a single matrix workflow (#21)"
+  message: "ci(mirror): mirror only changed entries in parallel with direct Ferry fast-path (#22)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T08:34:19Z"
+  created_at: "2027-01-01T11:55:25Z"
