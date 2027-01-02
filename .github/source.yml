@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "2d009b14245e09e5e1037d525b5d5dd44e0fe8bd6451fa4c7e148a93e906cb7c"
+  sha: "bf847071490320406301fc3d2f902dced45b1ca8958530a74a34d29b806eebdb"
   ref_type: "branch"
-  ref_name: "fix/perf-133-wps-orphan-reap"
-  run_id: 53238106980
+  ref_name: "main"
+  run_id: 53239230269
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wps): clean up detached cloud and browser helpers on worker exit"
+  message: "fix(wps): clean up detached cloud and browser helpers on worker exit (#134)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T02:50:02Z"
+  created_at: "2027-01-02T03:01:11Z"
