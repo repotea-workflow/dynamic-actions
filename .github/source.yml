@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "e29e70aaedd7b86e4063145e20478ef6598b5533"
+  sha: "3bccb5b2398fa3dcea62720e6a5ad3d4d7213eb4"
   ref_type: "branch"
-  ref_name: "ao/pagination-products/page-size"
-  run_id: 53282117583
+  ref_name: "main"
+  run_id: 53284070872
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): default lists to 500 rows and bound table content"
+  message: "fix(omsk-web-react): default lists to 500 rows and bound table content (#693)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T10:04:13Z"
+  created_at: "2027-01-02T10:22:38Z"
