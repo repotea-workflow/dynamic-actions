@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "470550c228443403373c27d7f512554fed1e8abc"
+  sha: "de34b7ce396add012825c4b6e3e146084c3c51f8"
   ref_type: "branch"
-  ref_name: "ao/repotea-370-hover-card"
-  run_id: 53288692870
+  ref_name: "ao/repotea-372-feat-hybrid-rollout-v2"
+  run_id: 53289236317
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): preview and copy truncated cells and label disabled icons"
+  message: "feat(omsk-hybrid): default four Cusco routes to React with versioned preferences"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:07:07Z"
+  created_at: "2027-01-02T11:12:08Z"
