@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "8c379ce40f8bc71a5cf5e73989987fecbbf3a9fe"
+  sha: "ff08120890a1d2064e70d124fd60e722603c0a74"
   ref_type: "branch"
-  ref_name: "ao/selection-gutter/feat/gutter"
-  run_id: 53295964442
+  ref_name: "main"
+  run_id: 53297083283
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): unify row numbers and selection in a table gutter"
+  message: "feat(omsk-web-react): unify row numbers and selection in a table gutter (#718)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T12:15:45Z"
+  created_at: "2027-01-02T12:25:38Z"
