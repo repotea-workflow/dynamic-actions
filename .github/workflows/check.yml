@@ -1,0 +1,432 @@
+name: "[aviary] Check"
+
+on:
+  push:
+    branches:
+      - "**"
+    tags:
+      - "v*-aviary"
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    name: Resolve exact source revision
+    runs-on: ubuntu-24.04
+    outputs:
+      sha: ${{ steps.source.outputs.sha }}
+      api: ${{ steps.affected.outputs.api }}
+      admin: ${{ steps.affected.outputs.admin }}
+      waterfowl: ${{ steps.affected.outputs.waterfowl }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: boxliy/aviary
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+
+      - name: Fetch source history for feature-branch comparison
+        id: history
+        if: steps.source.outputs.ref_type == 'branch' && steps.source.outputs.ref_name != 'main' && steps.source.outputs.ref_name != ''
+        continue-on-error: true
+        uses: actions/checkout@v7
+        with:
+          repository: boxliy/aviary
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ steps.source.outputs.sha }}
+          fetch-depth: 0
+          sparse-checkout: .github/ci
+          path: aviary
+          persist-credentials: false
+
+      - name: Select affected checks
+        id: affected
+        if: steps.history.outcome == 'success'
+        continue-on-error: true
+        working-directory: aviary
+        run: bash .github/ci/affected-checks.sh
+
+  admin:
+    needs: source
+    if: needs.source.outputs.admin != 'skip'
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lane: quality
+            name: Admin lint, typecheck, and build
+          - lane: tests
+            name: Admin tests
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Checkout source repository
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/aviary
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ needs.source.outputs.sha }}
+
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.33.2
+          run_install: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: songbirds/pnpm-lock.yaml
+
+      - name: Install admin dependencies
+        run: pnpm --dir songbirds install --frozen-lockfile --prefer-offline
+
+      - name: Lint admin code
+        if: matrix.lane == 'quality'
+        run: pnpm --dir songbirds lint
+
+      - name: Restore TypeScript incremental cache
+        if: matrix.lane == 'quality'
+        uses: actions/cache@v6
+        with:
+          path: songbirds/**/node_modules/.cache/tsc
+          key: aviary-admin-tsc-${{ runner.os }}-${{ runner.arch }}-node24-${{ hashFiles('songbirds/pnpm-lock.yaml', 'songbirds/**/tsconfig*.json') }}-${{ needs.source.outputs.sha }}
+          restore-keys: aviary-admin-tsc-${{ runner.os }}-${{ runner.arch }}-node24-${{ hashFiles('songbirds/pnpm-lock.yaml', 'songbirds/**/tsconfig*.json') }}-
+
+      - name: Check admin types
+        if: matrix.lane == 'quality'
+        run: pnpm --dir songbirds typecheck --incremental --tsBuildInfoFile node_modules/.cache/tsc/ci.tsbuildinfo
+
+      - name: Build admin application
+        if: matrix.lane == 'quality'
+        run: pnpm --dir songbirds build
+
+      - name: Run admin tests
+        if: matrix.lane == 'tests'
+        run: pnpm --dir songbirds test --maxWorkers=2
+
+  waterfowl:
+    needs: source
+    if: needs.source.outputs.waterfowl != 'skip'
+    name: Waterfowl contracts and NSH workspace
+    runs-on: ubuntu-24.04
+    env:
+      CARGO_BUILD_JOBS: "2"
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_PROFILE_TEST_DEBUG: "0"
+      CARGO_INCREMENTAL: "0"
+    steps:
+      - name: Checkout Waterfowl and its baseline history
+        uses: actions/checkout@v7
+        with:
+          repository: boxliy/aviary
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ needs.source.outputs.sha }}
+          fetch-depth: 0
+          sparse-checkout: |
+            waterfowl
+            songbirds
+          persist-credentials: false
+
+      - name: Install Just
+        uses: taiki-e/install-action@v2
+        with:
+          tool: just
+
+      - name: Install D-Bus development headers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libdbus-1-dev pkg-config
+
+      - name: Install pinned Rust toolchain
+        run: |
+          rust="$(jq -er .rust.version waterfowl/toolchain.lock.json)"
+          rustup toolchain install "$rust" --profile minimal --component clippy --component rustfmt
+
+      - name: Cache pinned NSH binary
+        id: nsh-cache
+        uses: actions/cache@v6
+        with:
+          path: ${{ runner.temp }}/nsh
+          key: aviary-nsh-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('waterfowl/toolchain.lock.json') }}
+
+      - name: Install pinned NSH
+        if: steps.nsh-cache.outputs.cache-hit != 'true'
+        run: (cd waterfowl && just install-nsh "$RUNNER_TEMP/nsh")
+
+      - name: Expose NSH on PATH
+        run: echo "$RUNNER_TEMP/nsh/bin" >> "$GITHUB_PATH"
+
+      - name: Cache Waterfowl Cargo dependencies and build outputs
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: waterfowl
+          shared-key: aviary-waterfowl
+          cache-bin: false
+
+      - name: Hydrate Waterfowl and iOS embed-runtime dependencies
+        working-directory: waterfowl
+        env:
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://github.com/boxliy/plate.git.helper
+          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
+        run: |
+          cargo fetch --locked
+          cargo fetch --locked --manifest-path apps/swan/native/ios/embed-runtime/Cargo.toml
+
+      - name: Verify frozen Flutter backup tree hash
+        run: test "$(git rev-parse HEAD:waterfowl_flutter_backup)" = 60fe6e58cfc99f24aa692e8e1daed60c925016d0
+
+      - name: Verify Waterfowl boundaries, backup guard, and headless NSH builds
+        working-directory: waterfowl
+        env:
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://github.com/boxliy/plate.git.helper
+          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
+        run: just guard check-nsh check-reproducible
+
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.33.2
+          run_install: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: songbirds/pnpm-lock.yaml
+
+      - name: Install TypeScript tooling
+        run: |
+          test "$(pnpm --version)" = "$(jq -er .pnpm.version waterfowl/toolchain.lock.json)"
+          pnpm --dir songbirds --filter @aviary/songbirds install --frozen-lockfile --prefer-offline
+
+      - name: Run Waterfowl contracts, NSH apps, and W37 qualification checks
+        env:
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://github.com/boxliy/plate.git.helper
+          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
+        run: just check-waterfowl
+
+      - name: Run W03 packaging and W37 verifier unit tests
+        run: |
+          node songbirds/node_modules/typescript/bin/tsc --strict --noEmit --target es2022 --module nodenext --allowImportingTsExtensions waterfowl/packages/core/contracts/src/packager.ts
+          node --test waterfowl/packages/core/contracts/src/packager.ts
+          python3 -m unittest discover -s waterfowl/ci -p 'test_*.py' -v
+
+  api:
+    needs: source
+    if: needs.source.outputs.api != 'skip'
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - lane: lint
+            name: API lint and Clippy
+          - lane: rust
+            name: API build, unit, and contract tests
+          - lane: audit
+            name: API dependency audit
+          - lane: openapi
+            name: API OpenAPI and generated clients
+          - lane: db
+            name: API database integration (1/2)
+            shard: 0/2
+          - lane: db
+            name: API database integration (2/2)
+            shard: 1/2
+          - lane: oss
+            name: API Alibaba OSS acceptance
+    env:
+      CARGO_BUILD_JOBS: "2"
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_PROFILE_TEST_DEBUG: "0"
+      CARGO_INCREMENTAL: "0"
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Checkout source repository
+        uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+        with:
+          repository: boxliy/aviary
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ needs.source.outputs.sha }}
+
+      - name: Cache Cargo dependencies and build outputs
+        if: matrix.lane != 'audit'
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: raptors
+          shared-key: aviary-pr-compile
+          cache-bin: false
+          save-if: ${{ matrix.lane == 'rust' }}
+
+      - name: Set up Rust compiler cache
+        if: matrix.lane != 'audit'
+        uses: mozilla-actions/sccache-action@v0.0.11
+        with:
+          version: v0.21.0
+
+      - name: Enable shared CI compiler cache
+        if: matrix.lane != 'audit'
+        run: |
+          echo "SCCACHE_GHA_ENABLED=true" >> "$GITHUB_ENV"
+          echo "RUSTC_WRAPPER=sccache" >> "$GITHUB_ENV"
+
+      - name: Install Just
+        if: matrix.lane == 'db' || matrix.lane == 'oss' || matrix.lane == 'openapi'
+        uses: taiki-e/install-action@v2
+        with:
+          tool: just
+
+      - name: Check Rust formatting and Clippy lints
+        if: matrix.lane == 'lint'
+        run: |
+          cargo fmt --manifest-path raptors/Cargo.toml --all --check
+          cargo clippy --manifest-path raptors/Cargo.toml --workspace --all-targets -- -D warnings
+
+      - name: Build API binaries and run unit and contract tests
+        if: matrix.lane == 'rust'
+        run: |
+          cargo build --manifest-path raptors/Cargo.toml --workspace --bins
+          cargo test --manifest-path raptors/Cargo.toml --workspace --lib
+          cargo test --manifest-path raptors/Cargo.toml --package hawk --test openapi_docs --test presign_read_guard
+
+      - name: Install Rust dependency auditor
+        if: matrix.lane == 'audit'
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-audit@0.22.2
+          fallback: none
+
+      - name: Audit Rust dependencies
+        if: matrix.lane == 'audit'
+        run: cargo audit --file raptors/Cargo.lock
+
+      - uses: pnpm/action-setup@v6
+        if: matrix.lane == 'openapi'
+        with:
+          version: 10.33.2
+          run_install: false
+
+      - uses: actions/setup-node@v7
+        if: matrix.lane == 'openapi'
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: songbirds/pnpm-lock.yaml
+
+      - uses: subosito/flutter-action@v2
+        if: matrix.lane == 'openapi'
+        with:
+          flutter-version-file: waterfowl/fixtures/baseline/hawk/.fvmrc
+          channel: stable
+          cache: true
+          pub-cache-key: 'aviary-openapi-:os:-:arch:-:channel:-:version:'
+
+      - name: Install OpenAPI TypeScript tooling
+        if: matrix.lane == 'openapi'
+        run: pnpm --dir songbirds install --frozen-lockfile --prefer-offline
+
+      - name: Verify OpenAPI and generated clients
+        if: matrix.lane == 'openapi'
+        env:
+          AVIARY_DART: dart
+          CARGO_TARGET_DIR: ${{ github.workspace }}/raptors/target
+          CARGO_NET_GIT_FETCH_WITH_CLI: "true"
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: credential.https://github.com/boxliy/plate.git.helper
+          GIT_CONFIG_VALUE_0: "!gh auth git-credential"
+        run: just generate-check
+
+      - uses: dart-lang/setup-dart@v1
+        if: matrix.lane == 'db' && startsWith(matrix.shard, '0/')
+        with:
+          sdk: 3.13.3
+
+      - name: Checkout verified Buildbox contract consumer
+        if: matrix.lane == 'db' && startsWith(matrix.shard, '0/')
+        uses: actions/checkout@v7
+        with:
+          repository: boxliy/buildbox
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: 704b32ed435303cde233747cd3a5ea82377ec4c0
+          path: .contract-buildbox
+          persist-credentials: false
+
+      - name: Resolve Buildbox contract consumer
+        if: matrix.lane == 'db' && startsWith(matrix.shard, '0/')
+        working-directory: .contract-buildbox
+        run: dart pub get --enforce-lockfile
+
+      - name: Verify database migrations and API integration
+        if: matrix.lane == 'db'
+        env:
+          AVIARY_DART: dart
+          HAWK_DB_TEST_SHARD: ${{ matrix.shard }}
+          BUILDBOX_CONTRACT_CONSUMER: ${{ github.workspace }}/.contract-buildbox/test/consume_hawk_contract.dart
+          MIGRATION_DATABASE_URL: postgres://aviary_migrator:aviary_migrator@127.0.0.1:35432/aviary
+        run: |
+          trap 'just db-down' EXIT
+          just db-up
+          if [[ "$HAWK_DB_TEST_SHARD" == 0/* ]]; then just migrate; fi
+          just test-db
+
+      - name: Verify real Alibaba OSS acceptance
+        if: matrix.lane == 'oss'
+        env:
+          AVIARY_OSS_E2E_ACCESS_KEY_ID: ${{ secrets.AVIARY_OSS_E2E_ACCESS_KEY_ID }}
+          AVIARY_OSS_E2E_ACCESS_KEY_SECRET: ${{ secrets.AVIARY_OSS_E2E_ACCESS_KEY_SECRET }}
+          AVIARY_OSS_E2E_SECURITY_TOKEN: ${{ secrets.AVIARY_OSS_E2E_SECURITY_TOKEN }}
+          AVIARY_OSS_E2E_BUCKET: ${{ secrets.AVIARY_OSS_E2E_BUCKET }}
+          AVIARY_OSS_E2E_REGION: ${{ secrets.AVIARY_OSS_E2E_REGION }}
+          AVIARY_OSS_E2E_CUSTOM_ENDPOINT: ${{ secrets.AVIARY_OSS_E2E_CUSTOM_ENDPOINT }}
+          AVIARY_OSS_E2E_PREFIX: ${{ secrets.AVIARY_OSS_E2E_PREFIX }}
+        run: |
+          trap 'just db-down' EXIT
+          just db-up
+          just e2e-oss
+
+  check:
+    name: Check
+    needs: [source, admin, waterfowl, api]
+    if: always()
+    runs-on: ubuntu-slim
+    steps:
+      - name: Require all affected gates to pass
+        env:
+          SOURCE_RESULT: ${{ needs.source.result }}
+          ADMIN_AFFECTED: ${{ needs.source.outputs.admin }}
+          ADMIN_RESULT: ${{ needs.admin.result }}
+          WATERFOWL_AFFECTED: ${{ needs.source.outputs.waterfowl }}
+          WATERFOWL_RESULT: ${{ needs.waterfowl.result }}
+          API_AFFECTED: ${{ needs.source.outputs.api }}
+          API_RESULT: ${{ needs.api.result }}
+        run: |
+          test "$SOURCE_RESULT" = success
+          check_lane() {
+            local name="$1" affected="$2" result="$3"
+            if [[ "$affected" == skip && "$result" == skipped ]]; then
+              echo "$name: skipped (no affected paths)"
+            else
+              test "$result" = success
+              echo "$name: passed"
+            fi
+          }
+          check_lane admin "$ADMIN_AFFECTED" "$ADMIN_RESULT"
+          check_lane waterfowl "$WATERFOWL_AFFECTED" "$WATERFOWL_RESULT"
+          check_lane api "$API_AFFECTED" "$API_RESULT"

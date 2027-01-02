@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "4b048bc82b2041488f6951e437e8520a1e40c2c9"
+  sha: "5f108374c398070362c1605cd43ffe3f28567709"
   ref_type: "branch"
-  ref_name: "feat/w37-qualification-budgets-ci"
-  run_id: 48584987675
+  ref_name: "ao/ci-cleanup/consolidate-dyn-ci"
+  run_id: 53261634282
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(waterfowl-nsh): close W37 review delta on release binding and matrix"
+  message: "chore(ci): consolidate dynamic CI checks and clean up legacy workflows"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2026-12-10T15:50:33Z"
+  created_at: "2027-01-02T06:42:28Z"
