@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/aviary"
   repository_id: 1329498206
-  sha: "5f108374c398070362c1605cd43ffe3f28567709"
+  sha: "e3c43aa67c0aeb99feb1f2fc085f06ba11324a4f"
   ref_type: "branch"
-  ref_name: "ao/ci-cleanup/consolidate-dyn-ci"
-  run_id: 53261634282
+  ref_name: "main"
+  run_id: 53264300000
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(ci): consolidate dynamic CI checks and clean up legacy workflows"
+  message: "chore(ci): consolidate dynamic CI checks and clean up legacy workflows (#1742)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T06:42:28Z"
+  created_at: "2027-01-02T07:09:09Z"
