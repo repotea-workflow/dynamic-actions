@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "ceedd23ec321c59e84a682b9ea8d22615976e59a"
+  sha: "9eace60870cbe1a2449e734faf103a3cae22c308"
   ref_type: "branch"
-  ref_name: "ao/pagination-refactor/server-only"
-  run_id: 53254236203
+  ref_name: "main"
+  run_id: 53256947876
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): reserve pagination for server-backed lists"
+  message: "fix(omsk-web-react): reserve pagination for server-backed lists (#691)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T05:29:11Z"
+  created_at: "2027-01-02T05:56:21Z"
