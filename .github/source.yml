@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "9080f3b9f9da2ff5c83052b145b016df02ad2826"
+  sha: "61510b4377bc45754f61566652aa86958e0a85db"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53294690656
+  run_id: 53295112352
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align product trash and rule pagination with the 1000-row table limit (#717)"
+  message: "fix(omsk-web-react): refresh order filters immediately and guard unsaved edits (#716)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T12:03:53Z"
+  created_at: "2027-01-02T12:07:59Z"
