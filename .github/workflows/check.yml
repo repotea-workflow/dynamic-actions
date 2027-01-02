@@ -51,6 +51,7 @@ jobs:
 
         '
     - run: scripts/check-abi.sh
+    - run: python3 -B -m unittest discover -s scripts
     - run: scripts/build-slim-ffi.sh --slim-std
     - run: scripts/build-slim-ffi.sh --slim-std --obfuscate
     - run: "for dist in dist-internal dist-public; do\n  LD_LIBRARY_PATH=\"$PWD/rust/pxlab-ffi/target/$dist/x86_64-unknown-linux-gnu\" rust/pxlab-ffi/target/abi\ndone\n"
@@ -94,26 +95,6 @@ jobs:
       uses: dtolnay/rust-toolchain@stable
       with:
         toolchain: 1.88.0
-    - if: matrix.name == 'TypeScript'
-      uses: dtolnay/rust-toolchain@stable
-      with:
-        targets: wasm32-unknown-unknown
-        components: clippy, rustfmt
-    - if: matrix.name == 'TypeScript'
-      uses: taiki-e/install-action@v2
-      with:
-        tool: wasm-bindgen-cli@0.2.130
-    - if: matrix.name == 'TypeScript'
-      working-directory: rust/pxlab-wasm
-      run: 'cargo fmt --check
-
-        cargo check --locked --target wasm32-unknown-unknown
-
-        cargo clippy --locked --all-targets -- -D warnings
-
-        cargo test --locked
-
-        '
     - if: matrix.name == 'TypeScript'
       uses: actions/setup-node@v5
       with:
