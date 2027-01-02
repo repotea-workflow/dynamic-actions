@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/pxlab"
   repository_id: 1306519696
-  sha: "dfe70e6569037748305bcdc855c117550c17e912"
+  sha: "7fb2cf18542fb2e1a765ed64428fd540e7b4d9b2"
   ref_type: "branch"
   ref_name: "feat/prebuilt-release"
-  run_id: 53296785881
+  run_id: 53297102102
   run_attempt: 1
   workflow: ".github/workflows/check.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(release): integrate updated LUT ABI checks from main"
+  message: "fix(apple): verify native Mach-O exports across all slices without parsing LLVM IR"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T12:22:51Z"
+  created_at: "2027-01-02T12:25:50Z"
