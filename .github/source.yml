@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "3ece4b868c6baaa374eace4d2fa6ebce58f383d3"
+  sha: "d8542a01668fd060376845493bef677f9f3a6c70"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53292083260
+  ref_name: "ao/order-toolbar/fix/two-row-toolbar"
+  run_id: 53292082618
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-hybrid): default four Cusco routes to React with versioned preferences (#700)\n\n* feat(omsk-hybrid): default four Cusco routes to React with versioned preferences\n\n* test(omsk-hybrid): align route expectations and legacy smoke fixture with v2"
+  message: "fix(omsk-web-react): consolidate order creation controls into two rows"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:39:10Z"
+  created_at: "2027-01-02T11:39:26Z"
