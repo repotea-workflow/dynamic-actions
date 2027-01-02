@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/caxton"
   repository_id: 1521375606
-  sha: "c1ec54875ca98025bf6f0d974f90babeb446acde2c14cb0acea43c4479825d44"
+  sha: "cee0975917a940db80b6acebaea4bc9fccde459358d36ae7d843e52a0ad701df"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53287108828
+  run_id: 53287269920
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(core): reject empty printer names and join native profile paths (#15)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "feat(core): encode BGRA frames, compressed CUPS raster and multi-page PDFs (#16)\n\nCloses #4"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T10:51:54Z"
+  created_at: "2027-01-02T10:53:25Z"
