@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "3bccb5b2398fa3dcea62720e6a5ad3d4d7213eb4"
-  ref_type: "tag"
-  ref_name: "v0.0.193"
-  run_id: 53284232568
+  sha: "09073131fb4e8349931869bddc6b82bef4500a31"
+  ref_type: "branch"
+  ref_name: "feat/searchable-select-695"
+  run_id: 53288229643
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): default lists to 500 rows and bound table content (#693)"
+  message: "feat(omsk-web-react): make long select fields searchable"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T10:24:07Z"
+  created_at: "2027-01-02T11:02:46Z"
