@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/caxton"
   repository_id: 1521375606
-  sha: "f06746e6524e7621ba4a8c70bdbd259b639d1713f6687ddc7aa48ae1f07507b6"
+  sha: "d5e245800fbd6a46087d2e2e384fdd3f90d47d6ddd5f74a15580b6348075677c"
   ref_type: "branch"
-  ref_name: "feat/3-workspace-bootstrap"
-  run_id: 53282885060
+  ref_name: "main"
+  run_id: 53284658485
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): check out the resolved source before running Cargo"
+  message: "feat(core): bootstrap Caxton workspace and portable printing contracts (#12)\n\nCloses #3"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T10:11:19Z"
+  created_at: "2027-01-02T10:28:18Z"
