@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "a1e2e7910b18ec0bfd54161e9a88f72a97e54f85"
+  sha: "65de46ab7aed06c8bafd35b4772822dcc13b6168"
   ref_type: "branch"
-  ref_name: "fix/learning-preview-parity"
-  run_id: 53241680287
+  ref_name: "main"
+  run_id: 53241707998
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(learning): paginate wrapped and attributed scans through the production renderer"
+  message: "fix(ocr): separate bilingual subtitles from aligned table headers (#557)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T03:24:31Z"
+  created_at: "2027-01-02T03:24:45Z"
