@@ -51,6 +51,7 @@ jobs:
 
         '
     - run: scripts/check-abi.sh
+    - run: python3 -B -m unittest discover -s scripts
     - run: scripts/build-slim-ffi.sh --slim-std
     - run: scripts/build-slim-ffi.sh --slim-std --obfuscate
     - run: "for dist in dist-internal dist-public; do\n  LD_LIBRARY_PATH=\"$PWD/rust/pxlab-ffi/target/$dist/x86_64-unknown-linux-gnu\" rust/pxlab-ffi/target/abi\ndone\n"
