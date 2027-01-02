@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "de34b7ce396add012825c4b6e3e146084c3c51f8"
+  sha: "f0c5748efe080b7e7424e92ffe4c7e7a9cf784bc"
   ref_type: "branch"
-  ref_name: "ao/repotea-372-feat-hybrid-rollout-v2"
-  run_id: 53289236317
+  ref_name: "ao/repotea-373-fix-address-star"
+  run_id: 53289417569
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-hybrid): default four Cusco routes to React with versioned preferences"
+  message: "fix(omsk-web-react): mark the default address with a filled amber star"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:12:08Z"
+  created_at: "2027-01-02T11:13:53Z"
