@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "edc6e68cb357c95d860664e4bfaf4858288bfd02"
+  sha: "d5c7de4cc086d9cf037118cddb2556287727a612"
   ref_type: "branch"
-  ref_name: "ao/toolbar-layout/fix-688"
-  run_id: 53258456380
+  ref_name: "main"
+  run_id: 53259638664
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk-web-react): check toolbar layouts alongside real and continuous paging"
+  message: "fix(omsk-web-react): align Cusco and Roman table toolbars (#690)\n\n* fix(omsk-web-react): group table actions in Cusco and Roman page headers\n\n* test(omsk-web-react): check toolbar layouts alongside real and continuous paging"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T06:11:21Z"
+  created_at: "2027-01-02T06:22:46Z"
