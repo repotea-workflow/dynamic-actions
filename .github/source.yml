@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "c92a1580eb28e41d7285dff72f72d7426bde23464da3fcf1a98d1c1de2d900b4"
+  sha: "c60203cc29afcd9bddabd8b304e55ce8372960998f273cc6e700bb8802820e0c"
   ref_type: "branch"
-  ref_name: "fix/137-wps-leak"
-  run_id: 53255727402
+  ref_name: "main"
+  run_id: 53256973071
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wps): clean up detached automation processes on worker exit"
+  message: "fix(wps): clean up detached automation processes on worker exit (#138)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T05:43:41Z"
+  created_at: "2027-01-02T05:56:38Z"
