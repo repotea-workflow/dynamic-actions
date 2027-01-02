@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "6aaaf55cc512aeb69a35c0d81b15363aaf86fb5a"
+  sha: "aa2634c6fe2bba785666a5b36e09d63c16ef1ee0"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53293620771
+  run_id: 53293635822
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): highlight invalid rows without resizing the number column (#714)"
+  message: "fix(omsk-web-react): consolidate order creation controls into two rows (#712)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:53:47Z"
+  created_at: "2027-01-02T11:53:57Z"
