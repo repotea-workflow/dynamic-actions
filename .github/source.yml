@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/pxlab"
   repository_id: 1306519696
-  sha: "eba280025e0b59fae7f25e56c13887f5cb035d97"
+  sha: "3ef13c8155ba7264baeb2deece6ec8d3f493930c"
   ref_type: "branch"
-  ref_name: "25/merge"
-  run_id: 53283482683
+  ref_name: "main"
+  run_id: 53286167447
   run_attempt: 1
   workflow: ".github/workflows/check.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "Dynamic workflow dispatch"
+  message: "feat(image): separate printer protocols and add multi-column sheet composition (#25)\n\nCloses #9"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T10:17:05Z"
+  created_at: "2027-01-02T10:42:41Z"
