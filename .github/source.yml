@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/caxton"
   repository_id: 1521375606
-  sha: "cee0975917a940db80b6acebaea4bc9fccde459358d36ae7d843e52a0ad701df"
+  sha: "81bcf4a6be9f07230d2256c4432a82ce4918f556cd31ce9d434f7e60818871bc"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53287269920
+  run_id: 53288762309
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(core): encode BGRA frames, compressed CUPS raster and multi-page PDFs (#16)\n\nCloses #4"
+  message: "feat(core): type printer backend identifiers with BackendKind (#17)\n\nCloses #14"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T10:53:25Z"
+  created_at: "2027-01-02T11:07:53Z"
