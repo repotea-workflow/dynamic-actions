@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "85a5418e2522300373e221fee29c72b87a44fba2"
+  sha: "05d02885f921c84efacc44d7d61a8b47ce13fab7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53290023523
+  ref_name: "ao/repotea-373-fix-address-star"
+  run_id: 53290731910
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): make long select fields searchable (#698)"
+  message: "fix(omsk-web-react): mark the default address with a filled amber star"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:19:37Z"
+  created_at: "2027-01-02T11:26:12Z"
