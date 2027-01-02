@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "29da14781f5bd475050bce56c19f8c4befa0922e"
+  sha: "57b9e44e3ef6ceff1eaa858c312d55e03dcf9e7c"
   ref_type: "branch"
-  ref_name: "fix/learning-preview-parity"
-  run_id: 53244337360
+  ref_name: "main"
+  run_id: 53249354625
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(learning): reuse mobile API checksum for scan assets"
+  message: "fix(mobile): apply the latest remote font selection after registration (#556)\n\n* fix(mobile): apply the latest remote font selection after registration\n\n* fix(mobile): register downloaded fonts without waiting for disk writes"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T03:50:12Z"
+  created_at: "2027-01-02T04:39:48Z"
