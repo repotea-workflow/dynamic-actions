@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "a042cac0d1e304fe7b698761fd82e924fd429811"
+  sha: "833ed7a8f5b0ba2463952b6cc1ffbeee47760521"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53292938190
+  ref_name: "ao/repotea-381-fix-708"
+  run_id: 53293008332
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): keep task file details separate from icon actions (#709)"
+  message: "fix(omsk-web-react): refresh order filters immediately and guard unsaved edits"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:47:11Z"
+  created_at: "2027-01-02T11:47:51Z"
