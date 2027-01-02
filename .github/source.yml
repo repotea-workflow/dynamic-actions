@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "ed55af88cb25124211f8960b1a63d1717a001644"
+  sha: "a042cac0d1e304fe7b698761fd82e924fd429811"
   ref_type: "branch"
-  ref_name: "ao/error-rows/fix-table-width"
-  run_id: 53292496480
+  ref_name: "main"
+  run_id: 53292938190
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): highlight invalid rows without resizing the number column"
+  message: "fix(omsk-web-react): keep task file details separate from icon actions (#709)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:43:01Z"
+  created_at: "2027-01-02T11:47:11Z"
