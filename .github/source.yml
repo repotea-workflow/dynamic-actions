@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "e50b31f6201de881788e4ddccd3dcec1a9575c52"
-  ref_type: "tag"
-  ref_name: "v0.0.191"
-  run_id: 53246253673
+  sha: "0159e944aae240f2243bf1e4f1594182a37b613d"
+  ref_type: "branch"
+  ref_name: "ao/toolbar-layout/fix-688"
+  run_id: 53254056708
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): replace native date inputs with shared shadcn pickers (#687)"
+  message: "fix(omsk-web-react): group table actions in Cusco and Roman page headers"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T04:09:23Z"
+  created_at: "2027-01-02T05:26:39Z"
