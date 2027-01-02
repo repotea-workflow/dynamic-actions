@@ -2,10 +2,10 @@ schema_version: 2
 source:
   repository: "boxliy/pxlab"
   repository_id: 1306519696
-  sha: "7283fa854eee281d8e4985b2a6e3468381e8c0e1"
+  sha: "316973332f89b0fcd19fab2ce6e216981f4248e3"
   ref_type: "branch"
-  ref_name: "26/merge"
-  run_id: 53289001206
+  ref_name: "28/merge"
+  run_id: 53289372147
   run_attempt: 1
   workflow: ".github/workflows/check.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
@@ -14,4 +14,4 @@ commit:
   message: "Dynamic workflow dispatch"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T11:10:02Z"
+  created_at: "2027-01-02T11:13:24Z"
