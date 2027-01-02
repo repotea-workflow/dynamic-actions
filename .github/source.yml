@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/caxton"
   repository_id: 1521375606
-  sha: "d5e245800fbd6a46087d2e2e384fdd3f90d47d6ddd5f74a15580b6348075677c"
+  sha: "956b01d4e338f40fccbec0c3c2784939b9c1af749e954e19c2f6c782f32b98eb"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53284658485
+  ref_name: "fix/13-profile-store"
+  run_id: 53285813238
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(core): bootstrap Caxton workspace and portable printing contracts (#12)\n\nCloses #3"
+  message: "fix(core): reject empty printer names and join native profile paths"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T10:28:18Z"
+  created_at: "2027-01-02T10:39:20Z"
