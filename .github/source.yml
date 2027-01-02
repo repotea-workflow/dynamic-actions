@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "57b9e44e3ef6ceff1eaa858c312d55e03dcf9e7c"
+  sha: "6ac9bc085e3c1c1789da20398e23c39aec674fe1"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53249354625
+  ref_name: "fix/learning-preview-parity"
+  run_id: 53250790794
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): apply the latest remote font selection after registration (#556)\n\n* fix(mobile): apply the latest remote font selection after registration\n\n* fix(mobile): register downloaded fonts without waiting for disk writes"
+  message: "fix(learning): retain the visible preview while decoding the next sheet"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T04:39:48Z"
+  created_at: "2027-01-02T04:54:22Z"
