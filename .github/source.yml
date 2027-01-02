@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "d801c1932f357e67bfa5c6f6486ea5123a2c3646d290ff527cef71959c5cc7c4"
-  ref_type: "tag"
-  ref_name: "v0.0.18"
-  run_id: 53239738182
+  sha: "c393ebe8a04a9dc1cbc3732a3b34e2fac0d36faceb4856255c47501dedb16d3c"
+  ref_type: "branch"
+  ref_name: "fix/135-text-control-chars"
+  run_id: 53252763285
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "chore(release): bump version to 0.0.18"
+  message: "fix(text): strip rare control characters without accepting binary files"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T03:06:21Z"
+  created_at: "2027-01-02T05:14:03Z"
