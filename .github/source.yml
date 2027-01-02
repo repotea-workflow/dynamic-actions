@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "d7c62855132d5994ed0df14f462837ded481bdf5"
+  sha: "50384a7177046114a38498e4c53c79b163951d6f"
   ref_type: "branch"
-  ref_name: "feat/91-stateful-spec"
-  run_id: 53287641173
+  ref_name: "fix/73-gprinter-wake-padding"
+  run_id: 53288258887
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(spec): define stateful frame, ACK and response contracts"
+  message: "fix(spec): expose only wake padding on Gprinter"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T10:57:12Z"
+  created_at: "2027-01-02T11:03:09Z"
