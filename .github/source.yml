@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "f0c5748efe080b7e7424e92ffe4c7e7a9cf784bc"
+  sha: "c609f4df49911df1f7332017076f3108cf1b5452"
   ref_type: "branch"
-  ref_name: "ao/repotea-373-fix-address-star"
-  run_id: 53289417569
+  ref_name: "main"
+  run_id: 53289975842
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): mark the default address with a filled amber star"
+  message: "feat(omsk-web-react): preview and copy truncated cells and label disabled icons (#699)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:13:53Z"
+  created_at: "2027-01-02T11:19:10Z"
