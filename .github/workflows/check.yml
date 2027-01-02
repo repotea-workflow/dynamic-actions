@@ -74,6 +74,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v6
+    - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+      with:
+        repository: boxliy/pxlab
+        token: ${{ secrets.GH_TOKEN_0X128BIT }}
     - uses: EmbarkStudios/cargo-deny-action@v2
       with:
         command: check
