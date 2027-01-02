@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "55d25db6e5ece4979a6366e8a3484b17bdbafed3"
+  sha: "3ece4b868c6baaa374eace4d2fa6ebce58f383d3"
   ref_type: "branch"
-  ref_name: "ao/repotea-376-fix-task-columns"
-  run_id: 53291802782
+  ref_name: "main"
+  run_id: 53292083260
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): keep task file details separate from icon actions"
+  message: "feat(omsk-hybrid): default four Cusco routes to React with versioned preferences (#700)\n\n* feat(omsk-hybrid): default four Cusco routes to React with versioned preferences\n\n* test(omsk-hybrid): align route expectations and legacy smoke fixture with v2"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:36:29Z"
+  created_at: "2027-01-02T11:39:10Z"
