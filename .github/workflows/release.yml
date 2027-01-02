@@ -1,0 +1,104 @@
+name: "[caxton] Release"
+on:
+  push:
+    tags: ['v*-caxton']
+permissions:
+  contents: read
+env:
+  CARGO_BUILD_JOBS: 3
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.source.outputs.sha }}
+      version: ${{ steps.source.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: source
+        uses: repotea-workspace/kangumi/github-actions/dyn-source@main
+        with:
+          repository: boxliy/caxton
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+      - env:
+          VERSION: ${{ steps.source.outputs.tag }}
+        run: '[[ "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ && "$GITHUB_REF_NAME" == "$VERSION-caxton" ]]'
+      - uses: actions/checkout@v6
+        with:
+          repository: boxliy/caxton
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ steps.source.outputs.sha }}
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y libcups2-dev
+      - run: cargo install cbindgen --version 0.29.4 --locked --debug
+      - run: python3 scripts/check-abi-stability.py
+      - run: bash scripts/test-abi.sh
+  build:
+    needs: source
+    strategy:
+      matrix:
+        include:
+          - {os: ubuntu-latest, target: x86_64-unknown-linux-gnu}
+          - {os: ubuntu-24.04-arm, target: aarch64-unknown-linux-gnu}
+          - {os: macos-latest, target: apple}
+          - {os: windows-latest, target: x86_64-pc-windows-msvc}
+          - {os: windows-latest, target: aarch64-pc-windows-msvc}
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          repository: boxliy/caxton
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ needs.source.outputs.sha }}
+          persist-credentials: false
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libcups2-dev
+      - run: rustup toolchain install nightly --profile minimal --component rust-src
+      - shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          targets=("$TARGET")
+          if [[ $TARGET == apple ]]; then targets=(aarch64-apple-darwin x86_64-apple-darwin); fi
+          for target in "${targets[@]}"; do
+            bash scripts/build-slim-ffi.sh "$target" --slim-std
+            bash scripts/build-slim-ffi.sh "$target" --slim-std --obfuscate
+          done
+          if [[ $TARGET == apple ]]; then
+            for mode in dist-internal dist-public; do
+              output=target/$mode/universal2-apple-darwin
+              mkdir -p "$output"
+              lipo -create target/$mode/{aarch64,x86_64}-apple-darwin/libcaxton_ffi.dylib -output "$output/libcaxton_ffi.dylib"
+              codesign --force --sign - "$output/libcaxton_ffi.dylib"
+            done
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-${{ matrix.target }}
+          path: |
+            target/dist-internal/*/*
+            target/dist-public/*/*
+          if-no-files-found: error
+  publish:
+    needs: [source, build]
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ needs.source.outputs.version }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          repository: boxliy/caxton
+          token: ${{ secrets.GH_TOKEN_0X128BIT }}
+          ref: ${{ needs.source.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-*
+          merge-multiple: true
+          path: staging
+      - run: python3 scripts/check-size-budgets.py staging "$VERSION"
+      - env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN_0X128BIT }}
+        run: gh release create "$VERSION" --verify-tag --repo boxliy/caxton --title "$VERSION" --notes 'Desktop ABI v1' staging/assets/dist-internal/*
+      - env:
+          GH_TOKEN: ${{ secrets.RELEASEBOX_TOKEN }}
+        run: gh release create "caxton-$VERSION" --repo boxliy/releasebox --title "Caxton $VERSION" --notes 'Desktop ABI v1' staging/assets/dist-public/*
