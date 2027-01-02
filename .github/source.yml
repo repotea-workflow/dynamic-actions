@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/pxlab"
   repository_id: 1306519696
-  sha: "f65ddd9f7a41474b6a47983639859487ee7b52e6"
+  sha: "dfe70e6569037748305bcdc855c117550c17e912"
   ref_type: "branch"
   ref_name: "feat/prebuilt-release"
-  run_id: 53296237653
+  run_id: 53296785881
   run_attempt: 1
   workflow: ".github/workflows/check.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(apple): select archive members by ABI roots before localizing symbols"
+  message: "chore(release): integrate updated LUT ABI checks from main"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T12:17:58Z"
+  created_at: "2027-01-02T12:22:51Z"
