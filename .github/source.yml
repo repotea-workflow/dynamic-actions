@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/pxlab"
   repository_id: 1306519696
-  sha: "881cee14df96054249529d1e2144f925f938f805"
+  sha: "ee1ede18779eacc27ebe296f34e38fd9397af15b"
   ref_type: "branch"
-  ref_name: "feat/prebuilt-release"
-  run_id: 53295251427
+  ref_name: "main"
+  run_id: 53295262755
   run_attempt: 1
   workflow: ".github/workflows/check.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ci): validate exact branch heads and keep resolver stdout machine-readable"
+  message: "feat(lut): add CPU 3D color grading to Rust, C and WASM (#28)\n\nCloses #21"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T12:09:06Z"
+  created_at: "2027-01-02T12:09:08Z"
