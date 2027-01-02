@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "4077ee70d1033504c536ddf627ba6d4397a23c13"
+  sha: "e50b31f6201de881788e4ddccd3dcec1a9575c52"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53245984107
+  run_id: 53246059382
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): scope choice editors to active cells and remove duplicate navigation (#686)"
+  message: "fix(omsk-web-react): replace native date inputs with shared shadcn pickers (#687)"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T04:06:50Z"
+  created_at: "2027-01-02T04:07:26Z"
