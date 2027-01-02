@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "60ff694045575064f920bb0991d0ed2283d928f9"
-  ref_type: "tag"
-  ref_name: "v0.0.194"
-  run_id: 53297287710
+  sha: "8e481299251033958734885d0b122feda9260676"
+  ref_type: "branch"
+  ref_name: "ao/dialog-layout/fix-722"
+  run_id: 53297979309
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): show distinct route icons in Cusco and Roman sidebars (#723)"
+  message: "fix(omsk-web-react): pin dialog actions and split the printer template editor"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T12:27:32Z"
+  created_at: "2027-01-02T12:33:45Z"
