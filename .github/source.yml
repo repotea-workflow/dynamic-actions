@@ -1,0 +1,17 @@
+schema_version: 2
+source:
+  repository: "boxliy/caxton"
+  repository_id: 1521375606
+  sha: "63b68f52759a7ccdfaba6906ff21ec62a020b7e01587e1b4c3db8ae328abdf01"
+  ref_type: "branch"
+  ref_name: "feat/3-workspace-bootstrap"
+  run_id: 53282730280
+  run_attempt: 1
+  workflow: ".github/workflows/trigger-branch.yml"
+execution_repository: "repotea-workflow/dynamic-actions"
+policy: null
+commit:
+  message: "feat(core): bootstrap Caxton workspace and portable printing contracts"
+  authors: ["0x128b"]
+dispatch:
+  created_at: "2027-01-02T10:10:06Z"
