@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/caxton"
   repository_id: 1521375606
-  sha: "4f001466a781ebc82d35940ee88c84289ec9e8f285cd5983500b3372e031557d"
+  sha: "1ddb1698a7943755b3fba42d5d2550e5b8eae274c256ca31162630debb9cec87"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53294501901
+  ref_name: "fix/cups-logging-boundary"
+  run_id: 53295913414
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(cups): stream destination jobs with IPP negotiation and legacy PPD fallback (#19)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "fix(cups): report media geometry and isolate library logging from tracing"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T12:02:06Z"
+  created_at: "2027-01-02T12:15:05Z"
