@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/pxlab"
   repository_id: 1306519696
-  sha: "c73a9920a3aad4d94af309278a3f86719b200434"
+  sha: "aa487b6bc5cd795442c724baaa273ab68706af88"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53292145697
+  ref_name: "28/merge"
+  run_id: 53292367089
   run_attempt: 1
   workflow: ".github/workflows/check.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(ffi): expose typed C11 image ABI and verify slim distributions (#27)\n\nCo-authored-by: 0x128b <306828631+0x128b@users.noreply.github.com>"
+  message: "Dynamic workflow dispatch"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T11:39:46Z"
+  created_at: "2027-01-02T11:41:53Z"
