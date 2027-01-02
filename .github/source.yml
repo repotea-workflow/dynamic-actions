@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "573428cd75510ab447a0ceba7405177ae29c48a6"
+  sha: "fa6c1812192cc417372323a45a1f39379b78f796"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53289444851
+  run_id: 53290361823
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(spec): expose only wake padding on Gprinter (#93)\n\nResolve the Gprinter API and fixture review findings from #90. Refs #73."
+  message: "feat(spec): define stateful frames, ACK rules and response fixtures (#92)\n\nRefs #91. Provide the schema and transcript foundation for #74 and #75."
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T11:14:07Z"
+  created_at: "2027-01-02T11:22:40Z"
