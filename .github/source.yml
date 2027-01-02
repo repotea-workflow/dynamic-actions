@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/nib"
   repository_id: 1306519586
-  sha: "032327827966e93a8c368d5cc9e72b0cfeac316f"
+  sha: "c27f8639b51fa8ea134129095a2d55c50df2b7cc"
   ref_type: "branch"
-  ref_name: "feat/73-yaml-manifest-spec"
-  run_id: 53283658508
+  ref_name: "main"
+  run_id: 53286201109
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(spec): define printer dialect manifests and verify golden wire bytes"
+  message: "feat(spec): define canonical YAML dialects and golden byte fixtures (#90)\n\nCloses #73"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T10:18:41Z"
+  created_at: "2027-01-02T10:43:05Z"
