@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/pxlab"
   repository_id: 1306519696
-  sha: "bc65a02a61beeaa4592187768ab4c24c4c73cbb3"
+  sha: "aa487b6bc5cd795442c724baaa273ab68706af88"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53292511661
-  run_attempt: 1
+  ref_name: "28/merge"
+  run_id: 53292367089
+  run_attempt: 2
   workflow: ".github/workflows/check.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(image): add CPU fallback and an optional wgpu backend shell (#26)\n\nRoute image pipeline operations through typed compute backends with per-operation CPU fallback. Add an opt-in wgpu device probe without adding GPU dependencies to default builds.\n\nCloses #22"
+  message: "Dynamic workflow dispatch"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T11:43:18Z"
+  created_at: "2027-01-02T11:59:28Z"
