@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "1c776de1a72fb8197a90ed6e2cbe46f8f77538cb"
+  sha: "94206c7b5134c74d3ba9bcc7cea6dfe05f9b7ab1"
   ref_type: "branch"
-  ref_name: "ao/repotea-383-fix-pagination"
-  run_id: 53293798142
+  ref_name: "ao/selection-gutter/feat/gutter"
+  run_id: 53294009500
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk): align product trash and rule pagination with the 1000-row table limit"
+  message: "feat(omsk-web-react): unify row numbers and selection in a table gutter"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:55:40Z"
+  created_at: "2027-01-02T11:57:38Z"
