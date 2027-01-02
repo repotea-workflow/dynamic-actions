@@ -44,6 +44,8 @@ jobs:
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
       - uses: dtolnay/rust-toolchain@stable
       - run: rustup toolchain install nightly --profile minimal --component rust-src
+      - if: matrix.target == 'aarch64-unknown-linux-gnu'
+        run: command -v ld.lld || (sudo apt-get update && sudo apt-get install -y lld)
       - if: matrix.target == 'wasm32-unknown-unknown'
         run: npm install --global binaryen@134.0.0
       - shell: bash
