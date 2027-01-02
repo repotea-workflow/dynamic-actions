@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "dc2a1680a1d1969dd3fafdae11cc54d2b2ebaab7"
-  ref_type: "tag"
-  ref_name: "v0.0.190"
-  run_id: 53207722885
+  sha: "ce7b68d87ac82066388b8c8f11da2e70689d82d2"
+  ref_type: "branch"
+  ref_name: "ao/repotea-363-ui-684"
+  run_id: 53244309587
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): redesign Roman waybill printing, order search and crate search (#682)\n\n* feat(omsk-web-react): redesign Roman print and order and crate searches\n\n* fix(omsk-web-react): send Roman crate filters and refine dialog focus and mobile lookup"
+  message: "fix(omsk-web-react): scope choice editors to active cells and remove duplicate navigation"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T22:14:14Z"
+  created_at: "2027-01-02T03:49:56Z"
