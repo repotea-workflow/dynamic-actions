@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "7744fff8d0a57e8abf53cc377738660549dcb3aa"
+  sha: "917b4b21d6c024d069a211b9e984b98ff80dc79f"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53295478940
+  ref_name: "ao/repotea-384-navigation-icons"
+  run_id: 53295829835
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): bound table messages and use semantic status text (#719)"
+  message: "fix(omsk-web-react): show distinct route icons in Cusco and Roman sidebars"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T12:11:20Z"
+  created_at: "2027-01-02T12:14:33Z"
