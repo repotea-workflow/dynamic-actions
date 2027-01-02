@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6db482b6e612f5f9deea16a2624f713856365517"
+  sha: "3bdc0ab6ee347dc10b36a265dbcc7f56e6d384a7"
   ref_type: "branch"
-  ref_name: "main"
-  run_id: 53199818429
+  ref_name: "fix/learning-preview-parity"
+  run_id: 53238795550
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(mobile): apply image fit modes, smooth oval borders and restore editor icons (#553)\n\n* fix(mobile): render image fits and smooth borders and keep editor icons available\n\n* test(mobile): load bundled editor icons from both Flutter test roots\n\n* fix(mobile): pass the live icon catalog into account template edits"
+  message: "fix(learning): paginate long exam scans and reuse detail pages for print"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-01T21:07:50Z"
+  created_at: "2027-01-02T02:56:56Z"
