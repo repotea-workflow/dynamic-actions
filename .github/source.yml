@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "d5c7de4cc086d9cf037118cddb2556287727a612"
-  ref_type: "tag"
-  ref_name: "v0.0.192"
-  run_id: 53259827833
+  sha: "e29e70aaedd7b86e4063145e20478ef6598b5533"
+  ref_type: "branch"
+  ref_name: "ao/pagination-products/page-size"
+  run_id: 53282117583
   run_attempt: 1
-  workflow: ".github/workflows/trigger-tag.yml"
+  workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): align Cusco and Roman table toolbars (#690)\n\n* fix(omsk-web-react): group table actions in Cusco and Roman page headers\n\n* test(omsk-web-react): check toolbar layouts alongside real and continuous paging"
+  message: "fix(omsk-web-react): default lists to 500 rows and bound table content"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T06:24:39Z"
+  created_at: "2027-01-02T10:04:13Z"
