@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/caxton"
   repository_id: 1521375606
-  sha: "1ddb1698a7943755b3fba42d5d2550e5b8eae274c256ca31162630debb9cec87"
+  sha: "d9645472fe3e1e4f46af35c6f391374417ef9bcd1cb1efc24c13d4d61977822c"
   ref_type: "branch"
-  ref_name: "fix/cups-logging-boundary"
-  run_id: 53295913414
+  ref_name: "feat/diagnostic-cli"
+  run_id: 53296205050
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(cups): report media geometry and isolate library logging from tracing"
+  message: "feat(cli): inspect OS printers, manage driver profiles and submit test jobs"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T12:15:05Z"
+  created_at: "2027-01-02T12:17:40Z"

@@ -9,7 +9,11 @@ permissions:
 
 jobs:
   workspace:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     env:
       CARGO_BUILD_JOBS: 3
     steps:
@@ -24,8 +28,13 @@ jobs:
           repository: boxliy/caxton
           token: ${{ secrets.GH_TOKEN_0X128BIT }}
           ref: ${{ steps.source.outputs.sha }}
-      - run: sudo apt-get update && sudo apt-get install -y libcups2-dev
-      - run: cargo fmt --all --check
-      - run: cargo check --workspace --locked
-      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
-      - run: cargo test --workspace --locked
+      - if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libcups2-dev
+      - if: runner.os == 'Linux'
+        run: |
+          cargo fmt --all --check
+          cargo check --workspace --locked
+          cargo clippy --workspace --all-targets --locked -- -D warnings
+          cargo test --workspace --locked
+      - if: runner.os != 'Linux'
+        run: cargo test -p caxton-cli --locked
