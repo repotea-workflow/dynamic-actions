@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "a744d2e7d1574e6ec58eb5a518fcc76d4ee18698"
+  sha: "1f2cd24c21ad9743a757d4fb371f454b0356f14a"
   ref_type: "branch"
-  ref_name: "ao/repotea-372-feat-hybrid-rollout-v2"
-  run_id: 53290769857
+  ref_name: "ao/repotea-377-sidebar-703"
+  run_id: 53291566434
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "test(omsk-hybrid): align route expectations and legacy smoke fixture with v2"
+  message: "feat(omsk-web-react): collapse sidebar groups and update standalone tab titles"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:26:37Z"
+  created_at: "2027-01-02T11:34:11Z"
