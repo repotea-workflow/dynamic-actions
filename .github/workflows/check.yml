@@ -23,6 +23,37 @@ jobs:
         prefer: '["self-hosted","macOS","ARM64","fern"]'
         fallback: macos-latest
         mode: online
+  ffi:
+    name: C11 ABI and slim distributions
+    runs-on: ubuntu-latest
+    env:
+      CARGO_BUILD_JOBS: 3
+    steps:
+    - uses: actions/checkout@v6
+    - uses: repotea-workspace/kangumi/github-actions/clone-dyn@main
+      with:
+        repository: boxliy/pxlab
+        token: ${{ secrets.GH_TOKEN_0X128BIT }}
+    - uses: dtolnay/rust-toolchain@stable
+      with:
+        toolchain: 1.88.0
+        components: clippy, rustfmt
+    - run: rustup toolchain install nightly --profile minimal --component rust-src
+    - run: cargo install cbindgen --version 0.29.4 --locked --debug
+    - working-directory: rust/pxlab-ffi
+      run: 'cargo fmt --check
+
+        cargo check --locked
+
+        cargo clippy --locked --all-features --all-targets -- -D warnings
+
+        cargo test --locked --all-features
+
+        '
+    - run: scripts/check-abi.sh
+    - run: scripts/build-slim-ffi.sh --slim-std
+    - run: scripts/build-slim-ffi.sh --slim-std --obfuscate
+    - run: "for dist in dist-internal dist-public; do\n  LD_LIBRARY_PATH=\"$PWD/rust/pxlab-ffi/target/$dist/x86_64-unknown-linux-gnu\" rust/pxlab-ffi/target/abi\ndone\n"
   check-linux:
     name: Check Linux (${{ matrix.name }})
     runs-on: ubuntu-latest
