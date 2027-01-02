@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "0159e944aae240f2243bf1e4f1594182a37b613d"
+  sha: "ceedd23ec321c59e84a682b9ea8d22615976e59a"
   ref_type: "branch"
-  ref_name: "ao/toolbar-layout/fix-688"
-  run_id: 53254056708
+  ref_name: "ao/pagination-refactor/server-only"
+  run_id: 53254236203
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(omsk-web-react): group table actions in Cusco and Roman page headers"
+  message: "fix(omsk-web-react): reserve pagination for server-backed lists"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T05:26:39Z"
+  created_at: "2027-01-02T05:29:11Z"
