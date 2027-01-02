@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "6ac9bc085e3c1c1789da20398e23c39aec674fe1"
+  sha: "6248d3bb9b568de919a147497e5e91582283612d"
   ref_type: "branch"
-  ref_name: "fix/learning-preview-parity"
-  run_id: 53250790794
+  ref_name: "main"
+  run_id: 53254079585
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(learning): retain the visible preview while decoding the next sheet"
+  message: "fix(learning): preserve complete exam pages from material detail through print preview (#555)\n\n* fix(learning): paginate long exam scans and reuse detail pages for print\n\n* fix(learning): paginate wrapped and attributed scans through the production renderer\n\n* test(learning): reuse mobile API checksum for scan assets\n\n* fix(learning): retain the visible preview while decoding the next sheet"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T04:54:22Z"
+  created_at: "2027-01-02T05:27:10Z"
