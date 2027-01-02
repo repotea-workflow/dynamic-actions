@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "0xfe10/pagify"
   repository_id: 1518291054
-  sha: "bf847071490320406301fc3d2f902dced45b1ca8958530a74a34d29b806eebdb"
+  sha: "d801c1932f357e67bfa5c6f6486ea5123a2c3646d290ff527cef71959c5cc7c4"
   ref_type: "branch"
   ref_name: "main"
-  run_id: 53239230269
+  run_id: 53239734523
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(wps): clean up detached cloud and browser helpers on worker exit (#134)"
+  message: "chore(release): bump version to 0.0.18"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T03:01:11Z"
+  created_at: "2027-01-02T03:05:57Z"
