@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "boxliy/caxton"
   repository_id: 1521375606
-  sha: "a2857ccdd0f41a422e174ccf22b2de6494353a2503a2fcadcbd9eedc8a396739"
+  sha: "4e736ad0c4bf74e6a9f1f1cead9339974c123243382046a97cf26dbbe14d17fc"
   ref_type: "branch"
-  ref_name: "feat/6-driver-cups"
-  run_id: 53291106670
+  ref_name: "main"
+  run_id: 53294317179
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(cups): stream destination jobs with IPP negotiation and legacy PPD fallback"
+  message: "feat(windows): stream BGRA print jobs with guarded GDI resources and driver profiles (#18)\n\nCloses #5"
   authors: ["0x128b"]
 dispatch:
-  created_at: "2027-01-02T11:29:59Z"
+  created_at: "2027-01-02T12:00:32Z"
