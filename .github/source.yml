@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/gprinter"
   repository_id: 1285168798
-  sha: "660926af8a0711b2e9d632044684461603be0ea3"
+  sha: "aac59ebe3aa12e63d92f619930096cc5d04f1962"
   ref_type: "branch"
-  ref_name: "ao/repotea-359-ocr-header"
-  run_id: 53239304231
+  ref_name: "ao/remote-fonts/fix-537"
+  run_id: 53239269717
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yaml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "fix(ocr): separate bilingual subtitles from aligned table headers"
+  message: "fix(mobile): apply the latest remote font selection after registration"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T03:01:49Z"
+  created_at: "2027-01-02T03:02:03Z"
