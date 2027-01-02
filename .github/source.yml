@@ -2,16 +2,16 @@ schema_version: 2
 source:
   repository: "repotea-workspace/ztoms"
   repository_id: 1220708612
-  sha: "09073131fb4e8349931869bddc6b82bef4500a31"
+  sha: "470550c228443403373c27d7f512554fed1e8abc"
   ref_type: "branch"
-  ref_name: "feat/searchable-select-695"
-  run_id: 53288229643
+  ref_name: "ao/repotea-370-hover-card"
+  run_id: 53288692870
   run_attempt: 1
   workflow: ".github/workflows/trigger-branch.yml"
 execution_repository: "repotea-workflow/dynamic-actions"
 policy: null
 commit:
-  message: "feat(omsk-web-react): make long select fields searchable"
+  message: "feat(omsk-web-react): preview and copy truncated cells and label disabled icons"
   authors: ["0xfe10"]
 dispatch:
-  created_at: "2027-01-02T11:02:46Z"
+  created_at: "2027-01-02T11:07:07Z"
